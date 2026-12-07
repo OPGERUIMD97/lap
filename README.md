@@ -4,6 +4,8 @@
 >
 > 🇬🇧 [English version](https://github.com/OPGERUIMD97/lap/tree/guide-en)
 >
+> 🖥️ Lap uitproberen zonder te installeren: [interactieve demo](https://julyx10.github.io/lap/demos/lap/index.html). Die draait in je browser met voorbeeldfoto's; met **Reset samples** begin je opnieuw. De demo start in het Engels; zet hem op Nederlands via **Settings → General → Language & region**.
+>
 > Lap downloaden: [nieuwste release](https://github.com/julyx10/lap/releases/latest) · Vragen of fouten in Lap: [issues van Lap](https://github.com/julyx10/lap/issues)
 
 ## Inhoud
@@ -118,6 +120,8 @@ Lap kopieert de bestanden met hun originele naam en slaat bestanden over waarvan
 Staan de foto's in een map die nog bij geen enkel album hoort, bijvoorbeeld op een nieuwe schijf? Voeg die map dan toe als **Nieuw album** (zie hoofdstuk 1).
 
 ## 3. Bladeren en bekijken
+
+> **Probeer het in de [demo](https://julyx10.github.io/lap/demos/lap/index.html):** open het voorbeeldalbum onder **Albums**, probeer filteren, groeperen en sorteren in de werkbalk, open een foto met **spatie** en blader met **←** en **→**, en druk op **I** voor het infopaneel (probeer **Velden aanpassen**).
 
 ### Het raster met miniaturen
 
@@ -247,6 +251,8 @@ Let op bij oude gewoontes: **C** (opmerking) bestaat niet meer, gebruik **M** vo
 
 ## 4. Ordenen
 
+> **Probeer het in de [demo](https://julyx10.github.io/lap/demos/lap/index.html):** selecteer een paar foto's en gebruik het **Selectie**-paneel voor favorieten, sterren, tags en collecties; druk op **M** om een foto een titel te geven; open **Slimme albums** voor de voorbeeldalbums *Five-star photos* en *Favorite photos*, of maak er zelf een met **+**. De tagboom en **Wijzig naam** werken ook. Wijzigingen blijven alleen in je browser bewaard.
+
 Alles in dit hoofdstuk — favorieten, sterren, schiften, tags, beschrijvingen, collecties en slimme albums — bewaart Lap in zijn eigen bibliotheek. Favorieten, sterren, schiftmarkeringen, tags en beschrijvingen kun je daarnaast zelf naar XMP-sidecars schrijven, zodat andere programma's ze ook zien (zie hoofdstuk 7 en 8).
 
 ### Favorieten en sterren
@@ -333,6 +339,8 @@ Een **album verwijderen** (rechtsklik → **Verwijderen**) haalt het alleen uit 
 
 ## 5. Zoeken en personen
 
+> **Probeer het in de [demo](https://julyx10.github.io/lap/demos/lap/index.html):** typ een woord bij **Zoeken**; de demo toont vaste voorbeeldresultaten, omdat er geen zoekmodel draait. **Personen** toont een voorbeeldpersoon, en de **Tags**-boom werkt zoals hieronder beschreven.
+
 Alle zoekfuncties draaien op je eigen computer; er gaat niets naar een online dienst.
 
 ### Zoeken door te beschrijven
@@ -375,6 +383,8 @@ Worden verschillende mensen samengevoegd, of één persoon over meerdere groepen
 Klik met rechts op een map onder **Albums** en kies **Uitsluiten van zoeken**, bijvoorbeeld voor een map met schermafbeeldingen. Met **Opnemen in zoeken** draai je dat terug. Ook in grote bibliotheken werkt dat sinds 0.4.0 snel.
 
 ## 6. Duplicaten en vergelijkbare foto's
+
+> **Probeer het in de [demo](https://julyx10.github.io/lap/demos/lap/index.html):** open **Bibliotheek → Alle bestanden** en klik op **Duplicaten**. De voorbeeldfoto's bevatten twee paar duplicaten: wijzig welke kopie op **Behouden** staat en ruim ze op (er wordt niets echt verwijderd). Klik op het tabblad **Vergelijkbare afbeeldingen** op **Vergelijkbare afbeeldingen analyseren**.
 
 Lap vindt twee soorten dubbelen: **duplicaten** zijn exact dezelfde bestanden, ook met een andere naam of in een andere map; **vergelijkbare afbeeldingen** lijken op elkaar, zoals een serie snel achter elkaar genomen foto's.
 
