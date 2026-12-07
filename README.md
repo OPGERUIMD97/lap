@@ -351,6 +351,12 @@ All search features run on your own computer; nothing is sent to an online servi
 
 Searching by description only works once an album has finished *Preparing search*. Too many or too few results? Adjust **Settings → Search → Search similarity**: *Strict* gives fewer but better matches, *Broad* gives more.
 
+### Subjects
+
+Under **Library → Subjects** you'll find fixed categories: Family, Portraits, Kids, Pets, Food, Sports, Landscape and Night. These aren't tags: each subject is a saved search by description that Lap runs on your own computer. That's why **Sports** shows cyclists and runners, while searching for the single word `sports` may find nothing.
+
+Tip: in **Search**, describe what's in the photo, such as `people cycling on a road` or `dog running on the beach`, rather than a single general word.
+
 ### Searching in other languages
 
 The default model understands **English only**. To search in one of 50+ other languages:
@@ -439,6 +445,8 @@ Overwriting can't be undone. If in doubt, save as a new file. **Rotate view** (*
 2. Select one or more files and press **Ctrl+Shift+E** (Mac: **⇧⌘E**), or right-click → **Open in external app…**.
 
 Are the thumbnail or details not updated after you edited a file in another program? Right-click it and choose **Refresh file info**. This also works for several selected files at once.
+
+If Lap reports that refreshing failed for some files, choose **Refresh file info** again; it usually works the second time.
 
 ### Saving metadata to XMP
 
@@ -560,6 +568,8 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 **My album on an external drive or NAS isn't reachable.** You can keep browsing the stored thumbnails. For editing, dragging and other actions on the original, reconnect the drive with the same drive letter or mount point. See chapter 8.
 
+**An album shows as missing, but the photos are still there.** Check that the drive is connected with the same drive letter or mount point. If the folder was moved or renamed, you can't relink the album yet: remove the album and add the folder again. Tags, ratings and descriptions that were only stored in Lap may be lost. So write them out regularly with **Save Metadata to XMP**: when you add the folder again, Lap reads them back in.
+
 **Can I use photos that are only stored online in iCloud or OneDrive?** Yes. Since 0.4.0, Lap shows them with the label **Available online only**, without downloading them. To open, edit or drag them, download them in your cloud app first. When finding duplicates, Lap skips them. See chapter 8.
 
 **Can I run Lap from a USB stick on different computers?** Not yet. Lap stores full paths, so a library doesn't move along to another computer or drive letter.
@@ -571,6 +581,8 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 **Cropping or editing a photo fails.** Often the file's content doesn't match its extension, for example a PNG saved as `.jpg`. Update to 0.4.1: Lap then recognizes the real format.
 
 **I only want to throw away the JPEG of a RAW pair.** Press **Delete** and choose **JPEG / HEIC only**. See chapter 4.
+
+**How do I see the RAW and JPEG of the same photo as one item?** Turn on **Settings → RAW → Group RAW Pairs**. See chapter 3.
 
 **Shortcuts do nothing, or something else, on my AZERTY keyboard.** Update to 0.4.0: shortcuts now follow the letter on the key. Note that a few shortcuts have changed, such as **Ctrl+E** for editing and **Z** for zooming (see the table in chapter 3).
 
@@ -589,6 +601,8 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 **Other programs don't see my tags and ratings.** They are stored in Lap's library. Select the photos and choose right-click → **Save Metadata to XMP**. See chapter 7.
 
 **My tags and ratings from another program don't appear in Lap.** Check that **Settings → Metadata → From EXIF, IPTC and XMP** is on and choose **Scan album**. After updating to 0.4.0, Lap re-reads all files once; with a large library this can take a while.
+
+**Can Lap tag photos automatically?** No, Lap doesn't create tags by itself. You can still find untagged photos with **Subjects**, **People** and searching by description. See chapter 5.
 
 **Where did my tag groups go?** Since 0.4.0, tags are arranged in a tree with child tags. See chapter 4.
 
