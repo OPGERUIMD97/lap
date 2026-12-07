@@ -1,619 +1,619 @@
-# Handleiding Lap (Nederlands)
+# Lap User Guide (English)
 
-> Onofficiële Nederlandstalige handleiding voor [Lap](https://github.com/julyx10/lap), de gratis, lokale fotobeheerder voor Windows, macOS en Linux. Geschreven door [Mc5](https://github.com/OPGERUIMD97), maker van de Nederlandse vertaling van Lap. Deze handleiding is geen onderdeel van het Lap-project zelf.
+> Unofficial English user guide for [Lap](https://github.com/julyx10/lap), the free, local photo manager for Windows, macOS and Linux. Written by [Mc5](https://github.com/OPGERUIMD97), who also made the Dutch translation of Lap. This guide is not part of the Lap project itself.
 >
-> 📄 **[Download deze handleiding als PDF](Handleiding-Lap-NL.pdf)** (A4, om te printen of te delen)
+> 📄 **[Download this guide as a PDF](Lap-User-Guide-EN.pdf)** (A4, for printing or sharing) · 🇳🇱 [Nederlandse versie](https://github.com/OPGERUIMD97/lap/tree/handleiding-nl)
 >
-> Lap downloaden: [nieuwste release](https://github.com/julyx10/lap/releases/latest) · Vragen of fouten in Lap: [issues van Lap](https://github.com/julyx10/lap/issues)
+> Download Lap: [latest release](https://github.com/julyx10/lap/releases/latest) · Questions or bugs in Lap: [Lap issues](https://github.com/julyx10/lap/issues) · [Lap Q&A](https://github.com/julyx10/lap/discussions)
 
-## Inhoud
+## Contents
 
-1. [Eerste stappen](#1-eerste-stappen)
-2. [Foto's later toevoegen](#2-fotos-later-toevoegen)
-3. [Bladeren en bekijken](#3-bladeren-en-bekijken)
-4. [Ordenen](#4-ordenen)
-5. [Zoeken en personen](#5-zoeken-en-personen)
-6. [Duplicaten en vergelijkbare foto's](#6-duplicaten-en-vergelijkbare-fotos)
-7. [Bewerken en externe apps](#7-bewerken-en-externe-apps)
-8. [Bibliotheekgegevens en back-ups](#8-bibliotheekgegevens-en-back-ups)
-9. [Problemen oplossen en veelgestelde vragen](#9-problemen-oplossen-en-veelgestelde-vragen)
+1. [First steps](#1-first-steps)
+2. [Adding photos later](#2-adding-photos-later)
+3. [Browsing and viewing](#3-browsing-and-viewing)
+4. [Organizing](#4-organizing)
+5. [Search and people](#5-search-and-people)
+6. [Duplicates and similar photos](#6-duplicates-and-similar-photos)
+7. [Editing and external apps](#7-editing-and-external-apps)
+8. [Library data and backups](#8-library-data-and-backups)
+9. [Troubleshooting and FAQ](#9-troubleshooting-and-faq)
 
 ---
 
-Lap is een gratis fotobeheerder die rechtstreeks met je eigen mappen werkt: je foto's blijven waar ze staan en alles draait op je eigen computer. Dit stappenplan volgt de volgorde waarin je Lap leert kennen, van het eerste album tot back-ups en veelgestelde vragen.
+Lap is a free photo manager that works directly with your own folders: your photos stay where they are and everything runs on your own computer. This guide follows the order in which you get to know Lap, from your first album to backups and frequently asked questions.
 
-Bijgewerkt voor **Lap 0.4.1**. Sinds versie 0.3.3 is Lap ook in het Nederlands beschikbaar; deze handleiding gebruikt de Nederlandse namen van knoppen en menu's, met de Engelse naam tussen haakjes voor wie Lap in het Engels gebruikt.
+Updated for **Lap 0.4.1**. Button and menu names are given as they appear in Lap's English interface.
 
-**Windows, macOS en Linux.** Lap werkt op alle drie hetzelfde. Toetscombinaties staan in deze handleiding met **Ctrl**; op een Mac gebruik je daarvoor **⌘** (Command). Waar een toets op de Mac anders is, staat dat erbij. *Rechtsklik* betekent op een Mac: Control-klik of met twee vingers klikken. Met *bestandsbeheerder* bedoelen we Verkenner (Windows), Finder (macOS) of de bestandsbeheerder van je Linux-systeem.
+**Windows, macOS and Linux.** Lap works the same on all three. Keyboard shortcuts are written with **Ctrl**; on a Mac, use **⌘** (Command) instead. Where a key is different on a Mac, this is mentioned. *Right-click* on a Mac means Control-click or a two-finger click. *File manager* means File Explorer (Windows), Finder (macOS) or the file manager of your Linux system.
 
-## 1. Eerste stappen
+## 1. First steps
 
-In Lap is een **album** gewoon een map op je computer, externe schijf of NAS. Lap kopieert en verplaatst niets; het houdt die map alleen bij.
+In Lap, an **album** is simply a folder on your computer, external drive or NAS. Lap doesn't copy or move anything; it just keeps track of that folder.
 
-### Taal kiezen
+### Choosing a language
 
-Bij de eerste start kiest Lap automatisch de taal van je computer; staat die op Nederlands, dan start Lap meteen in het Nederlands. Een andere taal kies je op het welkomstscherm, of later via **Instellingen → Algemeen → Taal en regio** (*Settings → General → Language & region*). Daar stel je ook de **Datum- en tijdnotatie** in: **Systeem volgen** (standaard, volgt de regio-instelling van je computer, op Windows ook je eigen datumnotatie) of **App-taal volgen**.
+On first launch, Lap automatically uses your computer's language. You can pick another language on the welcome screen, or later under **Settings → General → Language & region**. This is also where you set the **Date & time format**: **Follow system** (default; follows your computer's region settings, and on Windows also your own custom date format) or **Follow app language**.
 
-### Licht of donker
+### Light or dark
 
-Bij **Instellingen → Algemeen → Weergave → Kleurmodus** kies je **Licht**, **Donker** of **Systeem volgen**. Met *Systeem volgen* wisselt Lap vanzelf mee met de licht- of donkerstand van je computer.
+Under **Settings → General → Appearance → Color mode**, choose **Light**, **Dark** or **Follow system**. With *Follow system*, Lap switches automatically along with your computer's light or dark mode.
 
-### Na een update naar 0.4.0
+### After updating to 0.4.0
 
-Lap zet je bibliotheek bij de eerste start automatisch om. Bestaande albums lezen daarna één keer de metadata van je bestanden opnieuw in, om de nieuwe velden te vullen (titel, maker, copyright en dergelijke). Dat gebeurt op de achtergrond; je kunt gewoon doorwerken.
+Lap converts your library automatically on first launch. Existing albums then re-read the metadata of your files once, to fill in the new fields (title, artist, copyright and so on). This happens in the background; you can keep working.
 
-### Je eerste album toevoegen
+### Adding your first album
 
-1. Klik op het welkomstscherm op **Nieuw album** (*New album*), of open **Albums** in de zijbalk en klik op **+**.
-2. Klik bij **Map** (*Folder*) en kies de map met je foto's en video's. Submappen gaan automatisch mee.
-3. Geef het album eventueel een naam en beschrijving.
-4. Wil je iets overslaan? Gebruik in hetzelfde venster **Bestandstypen uitsluiten**, **Kleine afbeeldingen uitsluiten** of **Mappen uitsluiten** (*Exclude file types / small images / folders*). Het scanvoorbeeld laat zien hoeveel bestanden meedoen.
-5. Klik op **OK**.
+1. On the welcome screen, click **New album**, or open **Albums** in the sidebar and click **+**.
+2. Click **Folder** and choose the folder with your photos and videos. Subfolders are included automatically.
+3. Optionally give the album a name and description.
+4. Want to skip something? In the same window, use **Exclude file types**, **Exclude small images** or **Exclude folders**. The scan preview shows how many files are included.
+5. Click **OK**.
 
-Sneller: sleep een map vanuit je bestandsbeheerder naar **Albums** in de zijbalk en laat los op **Sleep een map om deze toe te voegen**. Lap vraagt je die map nog één keer te kiezen (**Map selecteren: …**) en voegt hem daarna toe.
+Faster: drag a folder from your file manager onto **Albums** in the sidebar and drop it on **Drag a folder to add**. Lap asks you to pick that folder once more (**Select folder: …**) and then adds it.
 
-Later aanpassen: klik met rechts op het album en kies **Album bewerken…** (*Edit album…*). Met **Opslaan en bijwerken** (*Save & Update*) worden de wijzigingen doorgevoerd.
+To change it later: right-click the album and choose **Edit album…**. **Save & Update** applies the changes.
 
-Albums mogen elkaar niet overlappen. Heb je `Afbeeldingen` als album, dan kun je `Afbeeldingen/2024` niet los toevoegen; die map bekijk je binnen het bestaande album.
+Albums can't overlap. If `Pictures` is an album, you can't add `Pictures/2024` separately; browse that folder inside the existing album instead.
 
-### Lap laten scannen
+### Letting Lap scan
 
-Na het toevoegen scant Lap het album op de achtergrond, in drie stappen: bestanden zoeken, miniaturen maken en zoeken voorbereiden. Alles gebeurt op je eigen computer. Lap leest daarbij ook de metadata die al in je bestanden of in XMP-sidecars staat, zoals sterren, tags en beschrijvingen uit een ander fotoprogramma (zie hoofdstuk 8).
+After you add an album, Lap scans it in the background in three steps: finding files, generating thumbnails and preparing search. Everything happens on your own computer. Lap also reads metadata that is already in your files or in XMP sidecars, such as ratings, tags and descriptions from another photo program (see chapter 8).
 
-- Je kunt meteen beginnen met bladeren. De eerste scan van een groot album kan even duren; daarna verwerkt Lap alleen wijzigingen.
-- Pauzeren of hervatten: klik met rechts op het album en kies **Scannen pauzeren** of **Album scannen** (*Pause scanning / Scan album*).
-- Werd Lap tijdens een scan afgesloten, dan vraagt Lap bij de volgende start of je wilt **Doorgaan**. Blijft één bestand problemen geven, kies dan **Dit bestand overslaan en doorgaan**.
+- You can start browsing right away. The first scan of a large album can take a while; after that, Lap only processes changes.
+- Pause or resume: right-click the album and choose **Pause scanning** or **Scan album**.
+- If Lap was closed during a scan, it asks on the next launch whether you want to **Continue**. If one file keeps causing problems, choose **Skip this file and continue**.
 
-### De zijbalk
+### The sidebar
 
-| Onderdeel | Wat je ziet |
+| Section | What you see |
 | --- | --- |
-| **Bibliotheek** (*Library*) | Alle bestanden, Op deze dag, favorieten, beoordelingen, schiften, onderwerpen |
-| **Albums** | Je albums met hun echte mappenstructuur |
-| **Slimme albums** (*Smart albums*) | Opgeslagen weergaven op basis van regels |
-| **Zoeken** (*Search*) | Zoeken op tekst en beschrijving |
-| **Kalender** (*Calendar*) | Foto's per jaar, maand en dag |
-| **Tags** | Je tags, als boom met subtags |
-| **Personen** (*People*) | Herkende gezichten, alleen als gezichtsherkenning aanstaat |
-| **Locaties** (*Locations*) | Foto's per plaats |
-| **Camera's** (*Cameras*) | Foto's per camera en objectief |
+| **Library** | All files, On this day, favorites, ratings, culling, subjects |
+| **Albums** | Your albums with their real folder structure |
+| **Smart albums** | Saved views based on rules |
+| **Search** | Search by text and description |
+| **Calendar** | Photos by year, month and day |
+| **Tags** | Your tags, as a tree with child tags |
+| **People** | Recognized faces, only when face recognition is enabled |
+| **Locations** | Photos by place |
+| **Cameras** | Photos by camera and lens |
 
-Bovenaan de zijbalk staat de naam van je **bibliotheek**, met het aantal bestanden erin. Klik erop om te wisselen of om **Bibliotheken beheren…** te openen. De meeste mensen hebben er maar één nodig.
+At the top of the sidebar is the name of your **library**, with the number of files in it. Click it to switch or to open **Manage libraries…**. Most people only need one.
 
-## 2. Foto's later toevoegen
+## 2. Adding photos later
 
-Een **nieuw album** heb je alleen nodig voor foto's op een compleet nieuwe plek. In alle andere gevallen voeg je ze toe aan een album dat je al hebt, op een van deze manieren.
+You only need a **new album** for photos in a completely new location. In all other cases, add them to an album you already have, in one of these ways.
 
-### A. In een map zetten die al bij een album hoort
+### A. Put them in a folder that already belongs to an album
 
-Kopieer of bewaar de bestanden met je bestandsbeheerder (Verkenner, Finder of de bestandsbeheerder van Linux) of een andere app in die map. Lap ziet ze vanzelf:
+Copy or save the files into that folder with your file manager (File Explorer, Finder or your Linux file manager) or another app. Lap picks them up by itself:
 
-- bij het opstarten controleert Lap alle albummappen op wijzigingen;
-- zodra je die map opent onder **Albums**, wordt hij opnieuw gecontroleerd.
+- on startup, Lap checks all album folders for changes;
+- as soon as you open that folder under **Albums**, it is checked again.
 
-Wil je ze meteen zien? Klik in de werkbalk op **Vernieuwen** (*Refresh*), of klik met rechts op het album en kies **Album scannen**. Een **nieuwe submap** die je buiten Lap hebt gemaakt, verschijnt na rechtsklikken op de bovenliggende map → **Mappen vernieuwen** (*Refresh folders*). Dat controleert nu ook de bestanden direct in die map, dus ook een bestand dat je onder dezelfde naam hebt overschreven.
+Want to see them right away? Click **Refresh** in the toolbar, or right-click the album and choose **Scan album**. A **new subfolder** you created outside Lap appears after right-clicking the parent folder → **Refresh folders**. This now also checks the files directly in that folder, including a file you overwrote under the same name.
 
-Lap herkent ook RAW+JPEG/HEIC-paren, Live Photos en XMP-sidecars die bij een foto horen, VOB-video's (van dvd's) en Affinity-bestanden (`.af`, `.afphoto`, `.afdesign`, `.afpub`), waarvan je een voorbeeld ziet.
+Lap also recognizes RAW+JPEG/HEIC pairs, Live Photos and XMP sidecars that belong to a photo, VOB videos (from DVDs) and Affinity files (`.af`, `.afphoto`, `.afdesign`, `.afpub`), which you can preview.
 
-### B. Slepen of plakken in Lap
+### B. Drag or paste into Lap
 
-1. Open **Albums** en kies het album of de map waar de foto's heen moeten.
-2. Sleep de bestanden vanuit je bestandsbeheerder naar het venster van Lap en laat los zodra **Laat bestanden los om te importeren** verschijnt.
+1. Open **Albums** and select the album or folder the photos should go into.
+2. Drag the files from your file manager into the Lap window and drop them when **Drop files to import** appears.
 
-Lap kopieert de bestanden naar die map. Plakken kan ook: kopieer bestanden in je bestandsbeheerder en plak ze met **Ctrl+V** in de gekozen map. Een afbeelding op het klembord, zoals een schermafbeelding, wordt als nieuw bestand bewaard.
+Lap copies the files into that folder. Pasting works too: copy files in your file manager and paste them into the selected folder with **Ctrl+V**. An image on the clipboard, such as a screenshot, is saved as a new file.
 
-Liever kiezen dan slepen? Klik met rechts op een map onder **Albums** en kies **Bestanden importeren…** (*Import Files…*). Selecteer de bestanden; Lap kopieert ze naar die map en houdt rekening met de uitsluitingen van het album.
+Prefer picking to dragging? Right-click a folder under **Albums** and choose **Import Files…**. Select the files; Lap copies them into that folder and respects the album's exclusions.
 
-### C. Importeren van camera of geheugenkaart, gesorteerd op datum
+### C. Import from a camera or memory card, sorted by date
 
-1. Klik met rechts op het album en kies **Map importeren…** (*Import folder…*).
-2. Kies de **Bron** (*Source*), bijvoorbeeld je SD-kaart, en de **Bestemming** (*Destination*) binnen het album.
-3. Kies een **Mapindeling** (*Folder layout*): per dag (`JJJJ/JJJJ-MM-DD`), per maand, per jaar, of **Mapstructuur behouden** om de mappen van de bron over te nemen.
-4. Klik op **Importeren**.
+1. Right-click the album and choose **Import folder…**.
+2. Choose the **Source**, for example your SD card, and the **Destination** inside the album.
+3. Choose a **Folder layout**: by day (`YYYY/YYYY-MM-DD`), by month, by year, or **Keep folder structure** to copy the source's folders.
+4. Click **Import**.
 
-Lap kopieert de bestanden met hun originele naam en slaat bestanden over waarvan de inhoud al in de bestemming staat. RAW-paren en XMP-sidecars gaan samen mee. De originelen op de bron blijven onaangeroerd.
+Lap copies the files with their original names and skips files whose content is already in the destination. RAW pairs and XMP sidecars are copied together. The originals on the source are left untouched.
 
-### D. Foto's op een nieuwe plek
+### D. Photos in a new location
 
-Staan de foto's in een map die nog bij geen enkel album hoort, bijvoorbeeld op een nieuwe schijf? Voeg die map dan toe als **Nieuw album** (zie hoofdstuk 1).
+Are the photos in a folder that doesn't belong to any album yet, for example on a new drive? Then add that folder as a **New album** (see chapter 1).
 
-## 3. Bladeren en bekijken
+## 3. Browsing and viewing
 
-### Het raster met miniaturen
+### The thumbnail grid
 
-In de werkbalk boven de miniaturen kun je:
+In the toolbar above the thumbnails you can:
 
-- **filteren** op bestandstype: **Alle**, **Afbeeldingen**, **Alleen RAW** of **Video's** (één keuze tegelijk; de aantallen in de zijbalk en de albumomslagen veranderen er niet door). In hetzelfde menu zet je **Alleen favorieten** aan;
-- **groeperen** op map, dag, maand, jaar, beoordeling, locatie, camera, objectief, bestandstype of schiftstatus;
-- **sorteren** op opnamedatum, aanmaakdatum, wijzigingsdatum, naam, grootte, afmetingen, duur, willekeurig of **Toegevoegd** (de volgorde waarin bestanden aan Lap zijn toegevoegd);
-- de **Selectie** openen (zie Selecteren hieronder);
-- **Duplicaten** en vergelijkbare foto's zoeken (hoofdstuk 6);
-- de **Kaart** tonen;
-- **Info** tonen of verbergen voor het infopaneel rechts.
+- **filter** by file type: **All**, **Images**, **RAW only** or **Videos** (one choice at a time; the counts in the sidebar and the album covers don't change). The same menu has **Favorites only**;
+- **group** by folder, day, month, year, rating, location, camera, lens, file type or culling status;
+- **sort** by taken date, created date, modified date, name, size, dimension, duration, random or **Added** (the order in which files were added to Lap);
+- open the **Selection** (see Selecting below);
+- find **Duplicates** and similar photos (chapter 6);
+- show the **Map**;
+- show or hide **Info** for the info panel on the right.
 
-Miniaturen maak je groter of kleiner met **=** en **-**. Stijl, schaling en labels onder de miniaturen stel je in via **Instellingen → Indeling** (*Layout*). Grote bibliotheken bladeren sinds 0.4.0 een stuk sneller: Lap laadt eerst de miniaturen die in beeld zijn.
+Make thumbnails larger or smaller with **=** and **-**. Thumbnail style, scaling and labels are set under **Settings → Layout**. Since 0.4.0, large libraries browse much faster: Lap loads the visible thumbnails first.
 
-Toont een map onder **Albums** geen bestanden terwijl er wel submappen met foto's zijn? Open dan het **⋯**-menu bovenaan **Albums** in de zijbalk en zet **Bestanden uit submappen tonen** aan (*Show files from subfolders*). In hetzelfde menu stel je de **Mapvolgorde** in.
+Does a folder under **Albums** show no files even though it has subfolders with photos? Open the **⋯** menu at the top of **Albums** in the sidebar and turn on **Show files from subfolders**. The same menu sets the **Folder sorting**.
 
-Tags, Locaties en Camera's hebben een eigen zoekveld in de zijbalk, en je kunt de resultaten direct in de weergave sorteren.
+Tags, Locations and Cameras each have their own search box in the sidebar, and you can sort the results directly in the view.
 
-### Selecteren
+### Selecting
 
-- Klik op een miniatuur; met **Ctrl** of **Shift** erbij selecteer je er meer. Lap gaat dan vanzelf in de selectiemodus.
-- **Ctrl+A** selecteert alles, **Ctrl+D** niets, **Ctrl+I** keert de selectie om.
-- In de selectiemodus staat rechtsboven een balkje met het aantal geselecteerde bestanden (bijvoorbeeld *12 geselecteerd*). Klik erop voor het **Selectie**-paneel, met bulkacties: favoriet, taggen, beoordelen, in een collectie zetten, verplaatsen, kopiëren, verwijderen of een collage maken. De statusbalk onderaan toont het aantal items en de totale grootte.
-- Je kunt de selectiemodus ook starten met de knop **Selectie** in de werkbalk. Stoppen doe je met het kruisje in het balkje (**Selectiemodus beëindigen**) of met **Esc**.
-- Een RAW+JPEG/HEIC-paar of een Live Photo telt als één item, ook bij selecteren, slepen, kopiëren en verwijderen.
+- Click a thumbnail; hold **Ctrl** or **Shift** to select more. Lap switches to selection mode automatically.
+- **Ctrl+A** selects all, **Ctrl+D** selects none, **Ctrl+I** inverts the selection.
+- In selection mode, a small bar at the top right shows how many files are selected (for example *12 selected*). Click it for the **Selection** panel with bulk actions: favorite, tag, rate, add to a collection, move, copy, delete or create a collage. The status bar at the bottom shows the number of items and their total size.
+- You can also start selection mode with the **Selection** button in the toolbar. Exit with the cross in the bar (**Exit selection mode**) or with **Esc**.
+- A RAW+JPEG/HEIC pair or a Live Photo counts as one item, also when selecting, dragging, copying and deleting.
 
-### De statusbalk aanpassen
+### Customizing the status bar
 
-Onderaan het venster staat de statusbalk, met het aantal items, de totale grootte en gegevens over het huidige bestand. Sinds 0.4.1 bepaal je zelf welke gegevens daar staan:
+The status bar at the bottom of the window shows the number of items, the total size and details about the current file. Since 0.4.1 you decide which details appear there:
 
-1. Klik met rechts op de statusbalk en kies **Statusbalk aanpassen…** (*Customize Status Bar…*). Dezelfde knop staat bij **Instellingen → Algemeen → Interface**, naast **Statusbalk tonen**.
-2. Vink de velden aan die je wilt zien: **Bestandsnaam (grootte)**, **Afmetingen**, **Map**, **Album**, **Kleurinformatie**, **Opgenomen op**, **Camera**, **Objectief**, **Belichting** en **Locatie**.
-3. Versleep een veld aan het handvat ervoor om de volgorde te wijzigen.
+1. Right-click the status bar and choose **Customize Status Bar…**. The same button is under **Settings → General → Interface**, next to **Show status bar**.
+2. Tick the fields you want to see: **File name (size)**, **Dimension**, **Folder**, **Album**, **Color information**, **Taken at**, **Camera**, **Lens**, **Exposure** and **Location**.
+3. Drag a field by its handle to change the order.
 
-Met **Standaardinstellingen herstellen** zie je weer alleen bestandsnaam, afmetingen en map.
+**Restore Defaults** brings you back to just file name, dimensions and folder.
 
-### Bestanden naar buiten slepen
+### Dragging files out of Lap
 
-Sleep miniaturen uit het raster of de viewer naar je bestandsbeheerder, je bureaublad of een andere app (bijvoorbeeld een e-mail). Lap geeft dan de echte bestanden mee, tot 1000 tegelijk. Bij een album op een losgekoppelde schijf, of bij bestanden die alleen online in de cloud staan, kan dat niet, omdat de originelen nodig zijn.
+Drag thumbnails from the grid or the viewer to your file manager, your desktop or another app (for example an email). Lap hands over the real files, up to 1000 at a time. This doesn't work for an album on a disconnected drive, or for files that are only stored online in the cloud, because the originals are needed.
 
-Alleen het pad nodig, bijvoorbeeld om in een ander programma te plakken? Druk op **Ctrl+Shift+C** (Mac: **⌥⌘C**) of gebruik het knopje **Bestandspad kopiëren** in het infopaneel.
+Only need the path, for example to paste into another program? Press **Ctrl+Shift+C** (Mac: **⌥⌘C**) or use the **Copy file path** button in the info panel.
 
-### Foto's en video's bekijken
+### Viewing photos and videos
 
-1. Dubbelklik op een miniatuur, of selecteer hem en druk op **spatie** voor de snelle weergave. Nog eens **spatie** sluit hem weer.
-2. Met **←** en **→** ga je naar het vorige of volgende bestand, met **Esc** sluit je.
-3. Zoom met **=** en **-** of het muiswiel; **Z** wisselt tussen passend in venster en ware grootte.
-4. Bij een video pauzeert of hervat **spatie** het afspelen.
-5. Start een diavoorstelling met de knop **Diavoorstelling** in de werkbalk van de viewer. Interval en overgang staan bij **Instellingen → Viewer**.
-6. **F11** (Mac: **⌃⌘F**) schakelt volledig scherm in of uit. Ook dan zie je labels met de belangrijkste gegevens, zoals sterren en favoriet.
+1. Double-click a thumbnail, or select it and press **Space** for the quick view. Press **Space** again to close it.
+2. **←** and **→** go to the previous or next file, **Esc** closes.
+3. Zoom with **=** and **-** or the mouse wheel; **Z** toggles between fit to window and actual size.
+4. For a video, **Space** pauses or resumes playback.
+5. Start a slideshow with the **Slide show** button in the viewer's toolbar. Interval and transition are under **Settings → Viewer**.
+6. **F11** (Mac: **⌃⌘F**) toggles fullscreen. Labels with key details, such as rating and favorite, are shown there too.
 
-Houd **Ctrl** of **Shift** ingedrukt tijdens het dubbelklikken om een apart venster te openen. Live Photos en Motion Photos hebben een label *LIVE* of *MOTION* en spelen hun beweging af. Als je de muis boven een knop houdt, zie je ook de sneltoets ervan.
+Hold **Ctrl** or **Shift** while double-clicking to open a separate window. Live Photos and Motion Photos have a *LIVE* or *MOTION* label and play their motion. Hover over a button to see its keyboard shortcut.
 
-**Scherpstelpunt bekijken:** bij veel camera's kan de viewer laten zien waar de autofocus lag. Klik in de werkbalk op **AF-gebieden tonen** of druk op **Alt+A** (Mac: **⌥A**). Heeft de foto geen bruikbare AF-gegevens, dan meldt Lap dat.
+**Viewing the focus point:** for many cameras, the viewer can show where the autofocus was. Click **Show AF areas** in the toolbar or press **Alt+A** (Mac: **⌥A**). If the photo has no usable AF data, Lap tells you.
 
-**Foto's naast elkaar vergelijken:** selecteer twee tot vier foto's, klik met rechts en kies **Vergelijken** (*Compare*). Met **Zoomen en verschuiven koppelen** zoom je in alle foto's op dezelfde plek in.
+**Comparing photos side by side:** select two to four photos, right-click and choose **Compare…**. With **Link zoom and pan**, you zoom into the same spot in all photos.
 
-### Het infopaneel
+### The info panel
 
-Druk op **I** om het infopaneel (**Informatie**) te tonen of te verbergen. Het is ingedeeld in blokken, zoals **Organisatie** (sterren, tags, titel, beschrijving, maker, copyright), **Bestand**, **Opname** (camera, objectief en **Belichting**), **Locatie** en **Overige informatie** (de oorspronkelijke metadata uit het bestand). Klik op een camera, objectief of plaats om alle foto's te zien die dat delen.
+Press **I** to show or hide the info panel (**Information**). It is divided into blocks, such as **Organization** (rating, tags, title, description, artist, copyright), **File**, **Capture** (camera, lens and **Exposure**), **Location** and **Other Details** (the original metadata from the file). Click a camera, lens or place to see all photos that share it.
 
-- Bepaal zelf wat je ziet via **Velden aanpassen**: kies bij **Zichtbare velden** voor **Standaard**, **Alles tonen** of **Aangepast**, en zet eventueel **Lege velden automatisch verbergen** aan.
-- Druk op **M** (of klik op **Metadata bewerken**) om titel, koptekst, beschrijving, maker en copyright in te vullen. Zie hoofdstuk 4.
-- Bij een video klik je op **Miniatuur wijzigen** om een ander beeld uit de video als miniatuur te gebruiken; klik nog eens voor het volgende beeld.
+- Choose what you see with **Customize fields**: under **Visible fields**, choose **Default**, **Show all** or **Custom**, and optionally turn on **Automatically hide empty fields**.
+- Press **M** (or click **Edit metadata**) to fill in title, headline, description, artist and copyright. See chapter 4.
+- For a video, click **Change thumbnail** to use a different frame of the video as its thumbnail; click again for the next frame.
 
-### Kaart
+### Map
 
-1. Klik in de werkbalk op **Kaart** (*Map*). De kaart toont de foto's en video's met locatie uit de huidige weergave, inclusief je filters.
-2. Klik op een groep om de foto's van die plek te bekijken.
-3. Wissel tussen **Standaard**, **Satelliet** en **Hittekaart**.
+1. Click **Map** in the toolbar. The map shows the photos and videos with a location from the current view, including your filters.
+2. Click a cluster to view the photos from that place.
+3. Switch between **Standard**, **Satellite** and **Heatmap**.
 
-De kaart zelf wordt van internet geladen; je foto's worden niet geüpload. Locaties uit foto's van vivo- en andere MediaTek-telefoons staan sinds 0.4.0 ook goed op de kaart.
+The map itself is loaded from the internet; your photos are not uploaded. Since 0.4.0, locations from photos taken with vivo and other MediaTek phones also appear correctly on the map.
 
-### Scherpte controleren
+### Checking sharpness
 
-Zet **Instellingen → Viewer → Scherpteraster in de navigator** aan. De navigator (het kleine overzichtsbeeld in de viewer) markeert dan de scherpe delen van de foto, handig om bij een serie te kiezen welke foto het scherpst is.
+Turn on **Settings → Viewer → Navigator sharpness grid**. The navigator (the small overview image in the viewer) then highlights the sharp areas of the photo, which helps you pick the sharpest shot in a series.
 
-### RAW-foto's
+### RAW photos
 
-Lap kan van een RAW-bestand het **ingesloten voorbeeld** van de camera tonen (snel) of de RAW zelf **renderen** (nauwkeuriger). De instellingen staan bij **Instellingen → RAW**:
+For a RAW file, Lap can show the camera's **embedded preview** (fast) or **render** the RAW itself (more accurate). The settings are under **Settings → RAW**:
 
-| Instelling | Keuzes |
+| Setting | Choices |
 | --- | --- |
-| **RAW-paren groeperen** | Toont bij elkaar horende RAW- en JPEG/HEIC-bestanden (en Live Photos) als één item |
-| **Standaardweergave voor paren** | De RAW of de **JPEG / HEIC** |
-| **Standaardvoorbeeldbron** | **Ingesloten voorbeeld**, **RAW renderen** of **Automatisch oplichten** (gerenderd en lichter gemaakt); ontbreekt de ene, dan gebruikt Lap de andere |
+| **Group RAW Pairs** | Shows matching RAW and JPEG/HEIC files (and Live Photos) as a single item |
+| **Default display for pairs** | The RAW or the **JPEG / HEIC** |
+| **Default preview source** | **Embedded Preview**, **Render RAW** or **Auto Brighten** (rendered and brightened); if one is missing, Lap uses the other |
 
-In de viewer wissel je per foto van voorbeeldmodus via het RAW-label of met **Alt+R** (Mac: **⌥R**), of toon je de gekoppelde JPEG/HEIC. Bij inzoomen rendert Lap de RAW op volle resolutie.
+In the viewer, switch the preview mode per photo with the RAW label or **Alt+R** (Mac: **⌥R**), or show the paired JPEG/HEIC. When you zoom in, Lap renders the RAW at full resolution.
 
-Met **RAW-paren groeperen** aan gedraagt een paar zich overal als één foto: bij bladeren, selecteren, importeren, slepen, kopiëren en bij duplicaten. Bij verwijderen kies je wat er weg moet (zie hoofdstuk 4).
+With **Group RAW Pairs** on, a pair behaves as one photo everywhere: when browsing, selecting, importing, dragging, copying and finding duplicates. When deleting, you choose what to remove (see chapter 4).
 
-### Handige sneltoetsen
+### Useful keyboard shortcuts
 
-Alle sneltoetsen staan in **Instellingen → Sneltoetsen** (*Shortcuts*). Sinds 0.4.0 werken ze op de letter die op de toets staat, dus ook op een AZERTY-, Dvorak- of Colemak-toetsenbord. Een aantal sneltoetsen is in 0.4.0 veranderd; die zijn in de tabel **vet** gezet.
+All shortcuts are listed under **Settings → Shortcuts**. Since 0.4.0 they follow the letter printed on the key, so they also work on AZERTY, Dvorak or Colemak keyboards. Some shortcuts changed in 0.4.0; those are shown in **bold** in the table.
 
-| Actie | Toets | Op een Mac |
+| Action | Key | On a Mac |
 | --- | --- | --- |
-| Snelle weergave openen / sluiten | Spatie of Enter / Esc | Spatie / Esc |
-| Vorige / volgende | ← / → | |
-| **Ware grootte / passend in venster** | **Z** | |
-| **Video pauzeren / hervatten** | **Spatie** | |
-| Info tonen | I | |
-| Favoriet | F | |
-| Sterren geven / wissen | 1 – 5 / 0 | |
-| Gekozen / afgewezen / niet bekeken | P / X / U | |
-| **Hetzelfde en meteen naar de volgende foto** | **Shift + F, 0 – 5, P, X of U** | |
-| Tags / collecties | T / B | |
-| **Metadata bewerken (titel, beschrijving…)** | **M** | |
-| **Foto bewerken** | **Ctrl+E** | **⌘E** |
-| Verwante foto's zoeken | S | |
-| **Openen in externe app** | **Ctrl+Shift+E** | **⇧⌘E** |
-| Naam wijzigen (bij meerdere: batch hernoemen) | F2 | Enter |
-| **Verplaatsen binnen bibliotheek** | **Ctrl+Shift+M** | **⇧⌘M** |
-| **Bestandspad kopiëren** | **Ctrl+Shift+C** | **⌥⌘C** |
-| Naar prullenbak | Delete | ⌘⌫ |
-| **Definitief verwijderen** | **Shift+Delete** | **⌘⌥⌫** |
-| **AF-gebieden tonen / verbergen** | **Alt+A** | **⌥A** |
-| **RAW-voorbeeldmodus wisselen** | **Alt+R** | **⌥R** |
-| **Volledig scherm** | **F11** | **⌃⌘F** |
-| Alles selecteren | Ctrl+A | ⌘A |
-| Zijbalk tonen / verbergen | Ctrl+B | ⌘B |
-| Zoeken | Ctrl+/ | ⌘/ |
-| Instellingen | Ctrl+, | ⌘, |
+| Open / close quick view | Space or Enter / Esc | Space / Esc |
+| Previous / next | ← / → | |
+| **Actual size / fit to window** | **Z** | |
+| **Pause / resume video** | **Space** | |
+| Show info | I | |
+| Favorite | F | |
+| Set / clear rating | 1 – 5 / 0 | |
+| Pick / reject / unreviewed | P / X / U | |
+| **Same, then go straight to the next photo** | **Shift + F, 0 – 5, P, X or U** | |
+| Tags / collections | T / B | |
+| **Edit metadata (title, description…)** | **M** | |
+| **Edit photo** | **Ctrl+E** | **⌘E** |
+| Find related photos | S | |
+| **Open in external app** | **Ctrl+Shift+E** | **⇧⌘E** |
+| Rename (several files: batch rename) | F2 | Enter |
+| **Move in library** | **Ctrl+Shift+M** | **⇧⌘M** |
+| **Copy file path** | **Ctrl+Shift+C** | **⌥⌘C** |
+| Move to trash | Delete | ⌘⌫ |
+| **Delete permanently** | **Shift+Delete** | **⌘⌥⌫** |
+| **Show / hide AF areas** | **Alt+A** | **⌥A** |
+| **Cycle RAW preview mode** | **Alt+R** | **⌥R** |
+| **Fullscreen** | **F11** | **⌃⌘F** |
+| Select all | Ctrl+A | ⌘A |
+| Show / hide sidebar | Ctrl+B | ⌘B |
+| Search | Ctrl+/ | ⌘/ |
+| Settings | Ctrl+, | ⌘, |
 
-Let op bij oude gewoontes: **C** (opmerking) bestaat niet meer, gebruik **M** voor de beschrijving. **Shift+P** start geen diavoorstelling meer, maar markeert een foto als gekozen en gaat naar de volgende; de diavoorstelling start je met de knop **Diavoorstelling** in de viewer. **E** opent de editor niet meer; dat is nu **Ctrl+E**.
+Watch out for old habits: **C** (comment) no longer exists; use **M** for the description. **Shift+P** no longer starts a slideshow, but marks a photo as a pick and moves to the next one; start the slideshow with the **Slide show** button in the viewer. **E** no longer opens the editor; that is now **Ctrl+E**.
 
-## 4. Ordenen
+## 4. Organizing
 
-Alles in dit hoofdstuk — favorieten, sterren, schiften, tags, beschrijvingen, collecties en slimme albums — bewaart Lap in zijn eigen bibliotheek. Favorieten, sterren, schiftmarkeringen, tags en beschrijvingen kun je daarnaast zelf naar XMP-sidecars schrijven, zodat andere programma's ze ook zien (zie hoofdstuk 7 en 8).
+Everything in this chapter — favorites, ratings, culling, tags, descriptions, collections and smart albums — is stored by Lap in its own library. You can also write favorites, ratings, culling marks, tags and descriptions to XMP sidecars yourself, so other programs can see them too (see chapters 7 and 8).
 
-### Favorieten en sterren
+### Favorites and ratings
 
-- Druk op **F** om een foto favoriet te maken, nog eens om dat ongedaan te maken.
-- Druk op **1** tot **5** voor sterren, **0** om de beoordeling te wissen.
+- Press **F** to make a photo a favorite, and again to undo it.
+- Press **1** to **5** for stars, **0** to clear the rating.
 
-Dat werkt in het raster, in de viewer en op een selectie. Houd je **Shift** ingedrukt (bijvoorbeeld **Shift+F** of **Shift+4**), dan springt Lap daarna meteen naar de volgende foto. Je vindt ze terug onder **Bibliotheek** in de zijbalk.
+This works in the grid, in the viewer and on a selection. Hold **Shift** (for example **Shift+F** or **Shift+4**) and Lap jumps straight to the next photo afterwards. You'll find them under **Library** in the sidebar.
 
-### Schiften: kiezen of afwijzen
+### Culling: pick or reject
 
-Hiermee ga je snel door een fotoserie en bepaal je wat je bewaart.
+Culling lets you go through a series of photos quickly and decide what to keep.
 
-1. Open de eerste foto met **spatie**.
-2. Druk per foto op **P** (gekozen), **X** (afgewezen) of **U** (niet bekeken) en daarna op **→**. Sneller: **Shift+P**, **Shift+X** of **Shift+U** markeert en gaat meteen door naar de volgende.
-3. Open daarna **Bibliotheek → Schiften** (*Culling*) voor alle **Gekozen** of **Afgewezen** foto's.
-4. Afgewezen foto's weggooien: open **Afgewezen**, selecteer alles met **Ctrl+A** en druk op **Delete** (Mac: **⌘⌫**).
+1. Open the first photo with **Space**.
+2. For each photo press **P** (pick), **X** (reject) or **U** (unreviewed), then **→**. Faster: **Shift+P**, **Shift+X** or **Shift+U** marks the photo and moves straight on to the next one.
+3. Then open **Library → Culling** for all **Picks** or **Rejected** photos.
+4. To throw away rejected photos: open **Rejected**, select everything with **Ctrl+A** and press **Delete** (Mac: **⌘⌫**).
 
 ### Tags
 
-1. Selecteer een of meer bestanden en druk op **T** (of rechtsklik → **Tags…**).
-2. Vink bestaande tags aan of typ een nieuwe naam. Met **Alleen geselecteerde tags tonen** zie je in een lange lijst alleen wat al is aangevinkt.
-3. Bekijk je tags onder **Tags** in de zijbalk.
+1. Select one or more files and press **T** (or right-click → **Tags…**).
+2. Tick existing tags or type a new name. **Show selected tags only** shows just the ticked tags in a long list.
+3. View your tags under **Tags** in the sidebar.
 
-Sinds 0.4.0 staan tags in een **boom** in plaats van in groepen. Een tag kan subtags hebben, bijvoorbeeld *Familie → Opa en oma* of *Vakanties → 2025 → Frankrijk*.
+Since 0.4.0, tags are arranged in a **tree** instead of groups. A tag can have child tags, for example *Family → Grandparents* or *Holidays → 2025 → France*.
 
-- In het tagvenster (**T**) verschijnen knopjes als je de muis boven een tag houdt: **Nieuwe subtag** maakt een tag eronder, **Wijzig naam** past de naam direct in de lijst aan. Tagnamen mogen geen `,` `;` of `|` bevatten.
-- Sleep in de zijbalk een tag om hem van volgorde te wisselen of onder een andere tag te hangen; zijn subtags gaan mee. Sleep hem naar **Hoofdniveau** om hem weer bovenaan de boom te zetten.
-- Zoeken en tellen gebeurt inclusief subtags: klik je op *Vakanties*, dan zie je ook de foto's met *Frankrijk*.
-- **Verwijderen** van een tag verwijdert ook zijn subtags. Je foto's blijven bestaan, en een verwijderde tag komt niet terug als je een album opnieuw scant.
+- In the tag window (**T**), small buttons appear when you hover over a tag: **New child tag** creates a tag underneath it, **Rename** edits the name directly in the list. Tag names can't contain `,` `;` or `|`.
+- In the sidebar, drag a tag to change its order or to move it under another tag; its child tags move with it. Drag it to **Root level** to put it back at the top of the tree.
+- Searching and counting include child tags: click *Holidays* and you also see the photos tagged *France*.
+- **Delete** on a tag also deletes its child tags. Your photos stay, and a deleted tag doesn't come back when you rescan an album.
 
-Hiërarchische trefwoorden uit een ander programma, zoals digiKam, neemt Lap als boom over, zonder dubbele tags.
+Hierarchical keywords from another program, such as digiKam, are imported as a tree, without duplicate tags.
 
-### Beschrijving, titel en andere metadata
+### Description, title and other metadata
 
-Wat vroeger *opmerking* heette, heet nu **Beschrijving**. Je vult hem in via rechtsklik → **Beschrijving…**. Beschrijvingen zijn doorzoekbaar.
+What used to be called a *comment* is now called **Description**. Fill it in via right-click → **Description…**. Descriptions are searchable.
 
-Meer velden tegelijk invullen? Druk op **M** of klik in het infopaneel op **Metadata bewerken**. Je kunt dan **Titel**, **Koptekst**, **Beschrijving**, **Maker** (één per regel) en **Copyright** invullen. Welke velden je ziet, bepaal je met **Velden aanpassen** onder **Organisatie** in het infopaneel.
+Want to fill in several fields at once? Press **M** or click **Edit metadata** in the info panel. You can then fill in **Title**, **Headline**, **Description**, **Artist** (one per line) and **Copyright**. Choose which fields you see with **Customize fields** under **Organization** in the info panel.
 
-Deze gegevens staan eerst alleen in Lap. Wil je ze in de bestanden zelf hebben, gebruik dan **Metadata opslaan in XMP** (hoofdstuk 7).
+At first, this information is stored only in Lap. If you want it in the files themselves, use **Save Metadata to XMP** (chapter 7).
 
-### Collecties
+### Collections
 
-Een collectie is een zelfgekozen set bestanden van overal uit je bibliotheek, bijvoorbeeld voor een fotoboek. Er wordt niets gekopieerd of verplaatst.
+A collection is a hand-picked set of files from anywhere in your library, for example for a photo book. Nothing is copied or moved.
 
-1. Open onderaan de zijbalk **Collecties** en klik op **Nieuwe collectie**.
-2. Sleep bestanden op de collectie, of selecteer ze en druk op **B**.
-3. Klik op een collectie om hem te bekijken. **Uit collectie halen** haalt het bestand alleen uit de collectie; het bestand zelf blijft bestaan.
+1. Open **Collections** at the bottom of the sidebar and click **New collection**.
+2. Drag files onto the collection, or select them and press **B**.
+3. Click a collection to view it. **Remove from Collection** only removes the file from the collection; the file itself stays.
 
-Andere volgorde? Open het **⋯**-menu bovenaan **Collecties**, kies **Volgorde wijzigen** (*Reorder*) en versleep de collecties aan hun handvat. Klik buiten de lijst als je klaar bent.
+Different order? Open the **⋯** menu at the top of **Collections**, choose **Reorder** and drag the collections by their handles. Click outside the list when you're done.
 
-### Slimme albums
+### Smart albums
 
-Een slim album is een opgeslagen zoekopdracht die zichzelf bijwerkt, bijvoorbeeld *5 sterren, dit jaar gemaakt, met GPS*.
+A smart album is a saved search that updates itself, for example *5 stars, taken this year, with GPS*.
 
-1. Open **Slimme albums** in de zijbalk en klik op **+** (**Nieuw slim album**).
-2. Geef een naam en kies of bestanden aan **Alle regels** of **Een van de regels** moeten voldoen.
-3. Voeg regels toe met **Regel toevoegen**: **Mapnaam**, **Bestandsnaam**, bestandstype, beoordeling, favoriet, schiften, datums, grootte, afmetingen, oriëntatie, GPS, tag, persoon, album, collectie, camera, objectief of locatie. Bij lange lijsten (tags, personen, camera's, objectieven…) typ je in het vak **Filteren…** om snel de juiste waarde te vinden.
-4. Stel eventueel **Groeperen**, **Sorteren** en **Volgorde** in en sla op.
+1. Open **Smart albums** in the sidebar and click **+** (**New smart album**).
+2. Enter a name and choose whether files must match **All rules** or **Any rule**.
+3. Add rules with **Add rule**: **Folder name**, **File name**, file type, rating, favorite, culling, dates, size, dimensions, orientation, GPS, tag, person, album, collection, camera, lens or location. For long lists (tags, people, cameras, lenses…), type in the **Filter…** box to find the right value quickly.
+4. Optionally set **Group**, **Sort** and **Order**, and save.
 
-Je slimme albums zet je in een andere volgorde via het **⋯**-menu bovenaan **Slimme albums** → **Volgorde wijzigen**; versleep ze daarna aan hun handvat en klik buiten de lijst als je klaar bent. Dat kan vanaf twee eigen slimme albums, en niet terwijl je in de lijst zoekt.
+To reorder your smart albums, use the **⋯** menu at the top of **Smart albums** → **Reorder**; then drag them by their handles and click outside the list when you're done. This works once you have at least two smart albums of your own, and not while you're searching the list.
 
-### Bestanden hernoemen, verplaatsen en verwijderen
+### Renaming, moving and deleting files
 
-Doe dit in Lap in plaats van in je bestandsbeheerder. Lap werkt dan meteen zijn catalogus bij, houdt tags en beoordelingen aan het bestand gekoppeld en houdt bij elkaar horende bestanden samen, zoals Live Photo-video's, RAW+JPEG-paren en XMP-sidecars.
+Do this in Lap rather than in your file manager. Lap then updates its catalog right away, keeps tags and ratings attached to the file, and keeps related files together, such as Live Photo videos, RAW+JPEG pairs and XMP sidecars.
 
-| Actie | Hoe |
+| Action | How |
 | --- | --- |
-| Naam wijzigen | **F2** (Mac: **Enter**), of rechtsklik → **Wijzig naam** |
-| Meerdere bestanden tegelijk hernoemen | selecteer ze en druk op **F2** (Mac: **Enter**): zie *Batch hernoemen* hieronder |
-| Verplaatsen binnen je bibliotheek | **Ctrl+Shift+M** (Mac: **⇧⌘M**), of rechtsklik → **Verplaatsen / kopiëren → Verplaatsen binnen bibliotheek…** |
-| Verplaatsen of kopiëren naar een map buiten je bibliotheek | rechtsklik → **Verplaatsen / kopiëren → Verplaatsen naar map…** of **Kopiëren naar map…** |
-| Nieuwe map | rechtsklik op een map onder **Albums** → **Nieuwe map** |
-| Naar de prullenbak | **Delete** (Mac: **⌘⌫**) |
-| Definitief verwijderen | **Shift+Delete** (Mac: **⌘⌥⌫**); Lap vraagt altijd eerst om bevestiging |
+| Rename | **F2** (Mac: **Enter**), or right-click → **Rename…** |
+| Rename several files at once | select them and press **F2** (Mac: **Enter**): see *Batch rename* below |
+| Move within your library | **Ctrl+Shift+M** (Mac: **⇧⌘M**), or right-click → **Move / Copy → Move in library…** |
+| Move or copy to a folder outside your library | right-click → **Move / Copy → Move to folder…** or **Copy to folder…** |
+| New folder | right-click a folder under **Albums** → **New folder** |
+| Move to trash | **Delete** (Mac: **⌘⌫**) |
+| Delete permanently | **Shift+Delete** (Mac: **⌘⌥⌫**); Lap always asks for confirmation first |
 
-**Batch hernoemen:** typ bij **Naam** een nieuwe naam, kies bij **Begin bij** het eerste nummer en bij **Cijfers** hoeveel cijfers het nummer krijgt (bijvoorbeeld `001`), of **Geen nullen**. Het **Voorbeeld** toont per bestand de **Huidige naam** en de **Nieuwe naam**; de eerste 100 worden getoond, maar alle geselecteerde bestanden worden hernoemd.
+**Batch rename:** type a new name under **Name**, choose the first number under **Start at** and how many digits the number gets under **Digits** (for example `001`), or **No padding**. The **Preview** shows the **Current name** and the **New name** for each file; the first 100 are shown, but all selected files are renamed.
 
-**Verwijderen van een RAW-paar:** Lap vraagt welke bestanden van het paar weg moeten: **Beide bestanden**, **Alleen RAW** of **Alleen JPEG / HEIC**.
+**Deleting a RAW pair:** Lap asks which files of the pair should go: **Both files**, **RAW only** or **JPEG / HEIC only**.
 
-Wat de **Delete**-toets standaard doet, stel je in bij **Instellingen → Geavanceerd → Bestanden verwijderen → Bij het verwijderen van bestanden**: **Naar prullenbak** (één bestand gaat dan zonder vraag naar de prullenbak) of **Definitief verwijderen** (altijd met bevestiging). Lap onthoudt die keuze. Kan een bestand niet naar de prullenbak, bijvoorbeeld op een netwerkschijf zonder prullenbak, dan vraagt Lap of het definitief verwijderd mag worden.
+What the **Delete** key does by default is set under **Settings → Advanced → File deletion → When deleting files**: **Move to trash** (a single file then goes to the trash without asking) or **Delete permanently** (always with confirmation). Lap remembers this choice. If a file can't be moved to the trash, for example on a network drive without a trash, Lap asks whether it may be deleted permanently.
 
-Een **album verwijderen** (rechtsklik → **Verwijderen**) haalt het alleen uit Lap. De map en de bestanden blijven gewoon op je schijf staan. **Map verwijderen** verwijdert wel de map met alle bestanden en submappen erin; Lap controleert vlak voor het verwijderen nog eens of het om de juiste map gaat, en weigert een albummap zelf of de map waarin je bibliotheek staat.
+**Removing an album** (right-click → **Remove**) only removes it from Lap. The folder and its files stay on your drive. **Delete folder**, on the other hand, deletes the folder with all files and subfolders in it; just before deleting, Lap checks again that it is the right folder, and refuses to delete an album folder itself or the folder that contains your library.
 
-## 5. Zoeken en personen
+## 5. Search and people
 
-Alle zoekfuncties draaien op je eigen computer; er gaat niets naar een online dienst.
+All search features run on your own computer; nothing is sent to an online service.
 
-### Zoeken door te beschrijven
+### Searching by description
 
-1. Open **Zoeken** in de zijbalk, of druk op **Ctrl+/**.
-2. Typ wat je zoekt, bijvoorbeeld `dog on the beach` of `red car`.
-3. Lap toont **Visuele overeenkomsten** (foto's die op je beschrijving lijken) en **Tekstovereenkomsten** (bestandsnamen, beschrijvingen en metadata zoals maker, copyright en software met je woorden).
+1. Open **Search** in the sidebar, or press **Ctrl+/**.
+2. Type what you're looking for, for example `dog on the beach` or `red car`.
+3. Lap shows **Visual matches** (photos that look like your description) and **Text matches** (file names, descriptions and metadata such as artist, copyright and software containing your words).
 
-Zoeken op beschrijving werkt pas als een album klaar is met *Zoeken voorbereiden*. Te veel of te weinig resultaten? Pas **Instellingen → Zoeken → Zoekovereenkomst** aan: *Strikt* geeft minder maar betere treffers, *Ruim* geeft er meer.
+Searching by description only works once an album has finished *Preparing search*. Too many or too few results? Adjust **Settings → Search → Search similarity**: *Strict* gives fewer but better matches, *Broad* gives more.
 
-### Zoeken in het Nederlands
+### Searching in other languages
 
-Het standaardmodel begrijpt **alleen Engels**. Zo zoek je in het Nederlands of een van de 50+ andere talen:
+The default model understands **English only**. To search in one of 50+ other languages:
 
-1. Open **Instellingen → Zoeken** (*Settings → Search*).
-2. Kies bij **Kies model** voor **Meertalig** (*Multilingual*).
-3. Bevestig de download; dat is eenmalig een paar honderd megabyte. Valt je verbinding weg of sluit je Lap, dan gaat de download later verder waar hij gebleven was.
-4. Start Lap opnieuw zodra het model klaar is.
+1. Open **Settings → Search**.
+2. Under **Choose model**, select **Multilingual**.
+3. Confirm the download; this is a one-time download of a few hundred megabytes. If your connection drops or you close Lap, the download resumes later where it left off.
+4. Restart Lap once the model is ready.
 
-### Zoeken op tags
+### Searching by tag
 
-Klik onder **Tags** in de zijbalk op een tag om de foto's te zien. Een tag met subtags toont ook de foto's van alle subtags, en het getal erachter telt die mee. Met het zoekveld boven de lijst (**Tags zoeken**) vind je een tag snel terug; houd de muis boven een lange tagnaam om het hele pad te zien.
+Click a tag under **Tags** in the sidebar to see its photos. A tag with child tags also shows the photos of all its child tags, and the number next to it includes them. Use the search box above the list (**Search tags**) to find a tag quickly; hover over a long tag name to see its full path.
 
-### Verwante foto's zoeken
+### Finding related photos
 
-Selecteer een foto en druk op **S** (of rechtsklik → **Verwante foto's zoeken**) voor foto's die erop lijken: dezelfde plek, een serie of bewerkte versies.
+Select a photo and press **S** (or right-click → **Find related photos**) for photos that resemble it: the same place, a series or edited versions.
 
-### Personen (gezichtsherkenning)
+### People (face recognition)
 
-Gezichtsherkenning staat **standaard uit** en is nog in bèta.
+Face recognition is **off by default** and still in beta.
 
-1. Open **Instellingen → Zoeken** en zet onder **Personen zoeken** de optie **Gezichtsherkenning inschakelen** aan (*People search → Enable face recognition*). **Personen** verschijnt nu in de zijbalk.
-2. Open **Personen**, klik bovenaan op het **⋯**-menu en kies **Gezichten indexeren** (*Index faces*). Bij grote bibliotheken duurt dat even; je kunt gewoon doorwerken.
-3. Klik op een persoon om zijn of haar foto's te zien. Via het **⋯**-menu bij een persoon geef je een naam.
+1. Open **Settings → Search** and, under **People search**, turn on **Enable face recognition**. **People** now appears in the sidebar.
+2. Open **People**, click the **⋯** menu at the top and choose **Index faces**. For large libraries this takes a while; you can keep working.
+3. Click a person to see their photos. Use the **⋯** menu next to a person to give them a name.
 
-Worden verschillende mensen samengevoegd, of één persoon over meerdere groepen verdeeld? Pas dan **Groeperingsdrempel** aan onder **Personen zoeken** en begin opnieuw met **Index resetten** en daarna **Gezichten indexeren**.
+Are different people being merged, or is one person split across several groups? Adjust the **Clustering threshold** under **People search** and start again with **Reset index**, then **Index faces**.
 
-### Mappen uitsluiten van zoeken
+### Excluding folders from search
 
-Klik met rechts op een map onder **Albums** en kies **Uitsluiten van zoeken**, bijvoorbeeld voor een map met schermafbeeldingen. Met **Opnemen in zoeken** draai je dat terug. Ook in grote bibliotheken werkt dat sinds 0.4.0 snel.
+Right-click a folder under **Albums** and choose **Exclude from search**, for example for a folder of screenshots. **Include in search** reverses this. Since 0.4.0 this is fast even in large libraries.
 
-## 6. Duplicaten en vergelijkbare foto's
+## 6. Duplicates and similar photos
 
-Lap vindt twee soorten dubbelen: **duplicaten** zijn exact dezelfde bestanden, ook met een andere naam of in een andere map; **vergelijkbare afbeeldingen** lijken op elkaar, zoals een serie snel achter elkaar genomen foto's.
+Lap finds two kinds of doubles: **duplicates** are exactly the same files, even with a different name or in a different folder; **similar images** look alike, such as a burst of photos taken in quick succession.
 
-Lap zoekt altijd in de huidige weergave. Open **Bibliotheek → Alle bestanden** om je hele bibliotheek te controleren, of één album, map of collectie voor alleen dat deel. Heb je bestanden geselecteerd, dan wordt alleen de selectie gecontroleerd. Bestanden die alleen online in de cloud staan, slaat Lap over; dat aantal staat in de resultaten.
+Lap always searches the current view. Open **Library → All files** to check your whole library, or a single album, folder or collection to check only that part. If you have files selected, only the selection is checked. Files that are only stored online in the cloud are skipped; the number is shown in the results.
 
-### Bewaarregels instellen
+### Setting keep rules
 
-Met **Bewaarregels** bepaal je vooraf welke kopie Lap automatisch op **Behouden** zet. Je opent ze in het duplicatenpaneel. De regels gelden in alle vensters van Lap en worden in deze **Prioriteitsvolgorde** toegepast:
+With **Keep rules** you decide in advance which copy Lap automatically marks as **Keep**. You open them in the duplicates panel. The rules apply in all Lap windows and are applied in this **Priority order**:
 
-| Regel | Keuzes |
+| Rule | Choices |
 | --- | --- |
-| **Voorkeursmappen** | Klik op **Map toevoegen** voor mappen waarin je de originelen wilt houden. Submappen tellen mee; wat hoger in de lijst staat, gaat voor. Versleep mappen om de volgorde te wijzigen. |
-| **Voorkeursformaat** (alleen vergelijkbare afbeeldingen) | **RAW eerst**, **JPEG / HEIC eerst** of **Negeren** |
-| **Voorkeursgrootte** (alleen vergelijkbare afbeeldingen) | **Hoogste resolutie**, **Laagste resolutie**, **Grootste bestandsgrootte**, **Kleinste bestandsgrootte** of **Negeren** |
-| **Voorkeursdatum** | **Oudste aanmaakdatum**, **Nieuwste aanmaakdatum**, **Oudste wijzigingsdatum** of **Nieuwste wijzigingsdatum** |
+| **Preferred folders** | Click **Add folder** for folders where you want to keep the originals. Subfolders count too; folders higher in the list take precedence. Drag folders to change the order. |
+| **Preferred format** (similar images only) | **RAW first**, **JPEG / HEIC first** or **Ignore** |
+| **Preferred size** (similar images only) | **Highest resolution**, **Lowest resolution**, **Largest file size**, **Smallest file size** or **Ignore** |
+| **Preferred date** | **Created earliest**, **Created latest**, **Modified earliest** or **Modified latest** |
 
-De twee helften van een RAW+JPEG-paar worden nooit als elkaars duplicaat behandeld.
+The two halves of a RAW+JPEG pair are never treated as duplicates of each other.
 
-### Duplicaten opruimen
+### Cleaning up duplicates
 
-1. Open de weergave en klik in de werkbalk op **Duplicaten**.
-2. Blijf op het tabblad **Duplicaten** en wacht tot de scan klaar is. Je ziet de duplicaatsets en hoeveel ruimte **vrij te maken** is.
-3. Klik op een set. In elke set is één bestand gemarkeerd als **Behouden** (het slotje), volgens je bewaarregels.
-4. Liever een andere kopie? Klik op het slotje bij dat bestand. Met **Vergelijken** zie je de kopieën naast elkaar.
-5. Opruimen: **Selectie verwijderen** verwijdert de geselecteerde kopieën in deze set; **Alles naar de prullenmand verplaatsen** doet dat in alle sets tegelijk voor elke kopie die niet op *Behouden* staat.
+1. Open the view and click **Duplicates** in the toolbar.
+2. Stay on the **Duplicates** tab and wait for the scan to finish. You'll see the duplicate sets and how much space is **Reclaimable**.
+3. Click a set. In each set, one file is marked **Keep** (the lock icon), according to your keep rules.
+4. Prefer a different copy? Click the lock next to that file. **Compare** shows the copies side by side.
+5. Clean up: **Delete Selected** deletes the selected copies in this set; **Move all to trash** does this for every copy not marked *Keep*, in all sets at once.
 
-De bestanden gaan naar de prullenbak van je computer, dus je kunt ze nog terugzetten. Heb je bij **Instellingen → Geavanceerd** gekozen voor definitief verwijderen, dan heet de knop **Alles verwijderen** en gaan de bestanden niet naar de prullenbak.
+The files go to your computer's trash, so you can still restore them. If you chose permanent deletion under **Settings → Advanced**, the button is called **Delete all** and the files do not go to the trash.
 
-### Vergelijkbare foto's bekijken
+### Reviewing similar photos
 
-1. Open het tabblad **Vergelijkbare afbeeldingen** en klik op **Vergelijkbare afbeeldingen analyseren**. Lap analyseert alleen als jij daarom vraagt. Bij veel foto's kan dat enkele minuten duren.
-2. Loop de **Vergelijkbare sets** door. Lap heeft volgens je bewaarregels al een foto op *Behouden* gezet; pas dat zo nodig aan met het slotje, selecteer de rest en klik op **Selectie verwijderen**.
+1. Open the **Similar Images** tab and click **Analyze similar images**. Lap only analyzes when you ask it to. With many photos this can take a few minutes.
+2. Go through the **Similar Sets**. Lap has already marked one photo as *Keep* according to your keep rules; change that with the lock if needed, select the rest and click **Delete Selected**.
 
-Hoe sterk foto's moeten lijken om in dezelfde set te komen, stel je in via **Instellingen → Zoeken → Vergelijkbare afbeeldingen → Strengheid groeperen**. Voor het kiezen van de beste foto's uit een serie is schiften met **P** en **X** (hoofdstuk 4) vaak sneller.
+How closely photos must match to end up in the same set is set under **Settings → Search → Similar images → Grouping strictness**. For picking the best shots from a series, culling with **P** and **X** (chapter 4) is often faster.
 
-## 7. Bewerken en externe apps
+## 7. Editing and external apps
 
-### Snel bewerken in Lap
+### Quick edits in Lap
 
-Lap heeft een eenvoudige editor voor snelle correcties; voor zwaarder werk gebruik je je eigen fotoprogramma.
+Lap has a simple editor for quick corrections; for heavier work, use your own photo editor.
 
-1. Selecteer één foto en druk op **Ctrl+E** (Mac: **⌘E**), of rechtsklik → **Bewerken…**.
-2. Op het tabblad **Algemeen** kun je **Bijsnijden** (vrij of met een beeldverhouding), rechtzetten met **Hoek** (een liniaal voor elke gewenste hoek, die naar 0° terugspringt en met de pijltjestoetsen fijn bij te stellen is), **Linksom** / **Rechtsom draaien**, **Horizontaal** / **Verticaal spiegelen** en **Formaat wijzigen**.
-3. Op het tabblad **Aanpassen** kies je een voorinstelling (zoals *Levendig*, *Warm* of *Zwart-wit*) of stel je helderheid, contrast, verzadiging, tint en vervaging zelf in. Met **Origineel bekijken** vergelijk je met het origineel.
-4. Klik op **Opslaan** en kies **Origineel bestand overschrijven** of **Opslaan als nieuw bestand**, met een nieuwe naam, formaat (JPEG, PNG of WEBP) en kwaliteit.
+1. Select one photo and press **Ctrl+E** (Mac: **⌘E**), or right-click → **Edit…**.
+2. On the **General** tab you can **Crop** (free or with an aspect ratio), straighten with **Angle** (a ruler for any angle, which snaps back to 0° and can be fine-tuned with the arrow keys), **Rotate left** / **Rotate right**, **Flip horizontal** / **Flip vertical** and **Resize**.
+3. On the **Adjust** tab, choose a preset (such as *Vivid*, *Warm* or *Black & White*) or set brightness, contrast, saturation, hue and blur yourself. **View original** compares with the original.
+4. Click **Save** and choose **Overwrite original file** or **Save as a new file**, with a new name, format (JPEG, PNG or WEBP) and quality.
 
-Overschrijven kan niet ongedaan worden gemaakt. Twijfel je, sla dan op als nieuw bestand. **Weergave draaien** (**R** / **Shift+R**) draait de foto alleen op het scherm, niet het bestand zelf.
+Overwriting can't be undone. If in doubt, save as a new file. **Rotate view** (**R** / **Shift+R**) only rotates the photo on screen, not the file itself.
 
-### Openen in een ander programma
+### Opening in another program
 
-1. Kies bij **Instellingen → Geavanceerd → Externe apps** een programma voor **Foto openen in** en **Video openen in**. Via **Externe apps beheren** voeg je er meer toe en kies je een standaard.
-2. Selecteer een of meer bestanden en druk op **Ctrl+Shift+E** (Mac: **⇧⌘E**), of rechtsklik → **Openen in externe app…**.
+1. Under **Settings → Advanced → External apps**, choose a program for **Open photo in** and **Open video in**. Use **Manage external apps** to add more and choose a default.
+2. Select one or more files and press **Ctrl+Shift+E** (Mac: **⇧⌘E**), or right-click → **Open in external app…**.
 
-Worden miniatuur of gegevens niet bijgewerkt nadat je een bestand in een ander programma hebt bewerkt? Klik er met rechts op en kies **Bestandsinfo vernieuwen**. Dat werkt ook voor meerdere geselecteerde bestanden tegelijk.
+Are the thumbnail or details not updated after you edited a file in another program? Right-click it and choose **Refresh file info**. This also works for several selected files at once.
 
-### Metadata opslaan in XMP
+### Saving metadata to XMP
 
-Lap kan je favorieten, sterren, schiftmarkeringen, tags en de velden uit **Metadata bewerken** (titel, koptekst, beschrijving, maker, copyright) in een **XMP-sidecar** schrijven: een klein `.xmp`-bestand naast de foto. Andere fotoprogramma's die XMP-sidecars lezen, zien die gegevens dan ook.
+Lap can write your favorites, ratings, culling marks, tags and the fields from **Edit metadata** (title, headline, description, artist, copyright) to an **XMP sidecar**: a small `.xmp` file next to the photo. Other photo programs that read XMP sidecars can then see this information too.
 
-1. Selecteer een of meer bestanden.
-2. Klik met rechts en kies **Metadata opslaan in XMP**.
+1. Select one or more files.
+2. Right-click and choose **Save Metadata to XMP**.
 
-Lap past alleen zijn eigen gegevens aan en laat de rest van een bestaande sidecar ongemoeid. De fotobestanden zelf worden niet gewijzigd. Hernoem, verplaats, kopieer of verwijder je een bestand in Lap, dan gaat de sidecar mee.
+Lap only changes its own data and leaves the rest of an existing sidecar untouched. The photo files themselves are not modified. When you rename, move, copy or delete a file in Lap, its sidecar goes along with it.
 
-### Collage maken
+### Creating a collage
 
-Maak van een selectie foto's één afbeelding om te delen of af te drukken.
+Turn a selection of photos into a single image to share or print.
 
-1. Selecteer minstens twee foto's, klik met rechts en kies **Collage maken** (*Create collage*). De collage opent in een eigen venster.
-2. Kies bij **Indeling** een stijl: **Kaartweergave**, **Tegelweergave**, **Uitgevulde weergave** (mozaïek), **Metselweergave** of **Vrije collage** (een stapel foto's zoals in Picasa). In een vrije collage kun je foto's verslepen, draaien, groter of kleiner maken en naar voren halen; **Willekeurige collage** schudt de indeling.
-3. Stel bij **Pagina** het **Formaat** in (A4, 10 × 15 cm, **Scherm 16:9** of **Vierkant**) en de **Oriëntatie**.
-4. Kies bij **Stijl** de **Achtergrond**, **Tussenruimte**, **Rand** en eventueel **Schaduwen tekenen** of **Willekeurig draaien**.
-5. Klik op **Afdrukken** of **Opslaan als**. Lap maakt de collage op volle resolutie uit de originele foto's.
+1. Select at least two photos, right-click and choose **Create collage…**. The collage opens in its own window.
+2. Under **Layout**, choose a style: **Card view**, **Tile view**, **Justified view** (mosaic), **Masonry view** or **Freeform** (a pile of photos, Picasa style). In a freeform collage you can drag, rotate, resize and bring photos to the front; **Random collage** shuffles the layout.
+3. Under **Page**, set the **Size** (A4, 10 × 15 cm, **Screen 16:9** or **Square**) and the **Orientation**.
+4. Under **Style**, choose the **Background**, **Spacing**, **Border** and optionally **Draw shadows** or **Random rotation**.
+5. Click **Print** or **Save as**. Lap builds the collage at full resolution from the original photos.
 
-Je instellingen worden onthouden voor de volgende collage.
+Your settings are remembered for the next collage.
 
-## 8. Bibliotheekgegevens en back-ups
+## 8. Library data and backups
 
-Je foto's en video's blijven altijd gewone bestanden in hun eigen mappen. Daarnaast houdt Lap een **bibliotheek** bij: een lokale database met alles wat Lap over je bestanden weet.
+Your photos and videos always remain ordinary files in their own folders. In addition, Lap keeps a **library**: a local database with everything Lap knows about your files.
 
-| Staat in het fotobestand (of de XMP-sidecar) | Staat in de bibliotheek van Lap |
+| Stored in the photo file (or the XMP sidecar) | Stored in Lap's library |
 | --- | --- |
-| De foto of video zelf | Favorieten, sterren, gekozen en afgewezen |
-| EXIF-gegevens: opnamedatum, camera, objectief, GPS, oriëntatie | Tags, beschrijvingen, titels en andere metadata |
-| Bewerkingen die je in de editor hebt **opgeslagen** | Collecties en slimme albums |
-| Wat je met **Metadata opslaan in XMP** hebt weggeschreven | Gezichten, zoekgegevens en miniaturen |
+| The photo or video itself | Favorites, ratings, picks and rejects |
+| EXIF data: date taken, camera, lens, GPS, orientation | Tags, descriptions, titles and other metadata |
+| Edits you **saved** in the editor | Collections and smart albums |
+| Whatever you wrote with **Save Metadata to XMP** | Faces, search data and thumbnails |
 
-### Metadata van andere programma's
+### Metadata from other programs
 
-Lap leest bij elke scan en vernieuwing de metadata die al in je bestanden zit (EXIF en IPTC) en in XMP-sidecars ernaast: favorieten, sterren, tags, schiftmarkeringen, GPS, opnamedatum, titel, koptekst, beschrijving, maker en copyright. Staat iets zowel in het bestand als in de sidecar, dan wint de sidecar. Wat je zelf in Lap hebt aangepast, blijft behouden.
+On every scan and refresh, Lap reads the metadata already in your files (EXIF and IPTC) and in XMP sidecars next to them: favorites, ratings, tags, culling marks, GPS, date taken, title, headline, description, artist and copyright. If something is in both the file and the sidecar, the sidecar wins. Changes you made yourself in Lap are kept.
 
-Dit staat standaard aan. Je zet het uit bij **Instellingen → Metagegevens → Metagegevens importeren → Uit EXIF, IPTC en XMP**.
+This is on by default. Turn it off under **Settings → Metadata → Import metadata → From EXIF, IPTC and XMP**.
 
-Dat betekent:
+This means:
 
-- Wat je in Lap verandert, staat eerst alleen in de bibliotheek van Lap. Andere programma's zien het pas nadat je **Metadata opslaan in XMP** hebt gebruikt (hoofdstuk 7). Doe dat ook als je foto's naar een andere computer meeneemt.
-- Hernoem of verplaats je bestanden **buiten** Lap, dan herkent Lap ze mogelijk niet als dezelfde bestanden en kunnen tags of sterren verloren gaan, tenzij ze ook in een XMP-sidecar staan. Doe dit dus in Lap (hoofdstuk 4).
-- Lap verwijderen of de bibliotheek wissen verwijdert nooit je foto's.
+- What you change in Lap is at first stored only in Lap's library. Other programs only see it after you use **Save Metadata to XMP** (chapter 7). Do this too if you take your photos to another computer.
+- If you rename or move files **outside** Lap, Lap may not recognize them as the same files, and tags or ratings can be lost unless they are also in an XMP sidecar. So do this in Lap (chapter 4).
+- Uninstalling Lap or clearing the library never deletes your photos.
 
-### Back-up maken
+### Making a backup
 
-1. Open **Instellingen → Geavanceerd** en klik onder **Onderhoud bibliotheekgegevens** op **Back-up**.
-2. Kies de bibliotheken en bewaar het ZIP-bestand, bijvoorbeeld op je back-upschijf of NAS.
+1. Open **Settings → Advanced** and, under **Library data maintenance**, click **Backup**.
+2. Choose the libraries and save the ZIP file, for example on your backup drive or NAS.
 
-Terugzetten gaat via **Terugzetten** op dezelfde plek. Bibliotheken met een bestaande naam worden hernoemd; bestaande gegevens worden niet overschreven.
+Restoring is done with **Restore** in the same place. Libraries with an existing name are renamed; existing data is not overwritten.
 
-Extra zekerheid: schrijf je tags, sterren en beschrijvingen met **Metadata opslaan in XMP** naar sidecars (hoofdstuk 7). Die gaan mee in de gewone back-up van je fotomappen en zijn ook zonder Lap te lezen.
+For extra safety: write your tags, ratings and descriptions to sidecars with **Save Metadata to XMP** (chapter 7). They are included in the regular backup of your photo folders and can be read without Lap.
 
-### Opslaglocatie wijzigen
+### Changing the storage location
 
-Standaard bewaart Lap zijn bibliotheek in de gewone app-gegevensmap van je systeem. Een andere plek kiezen:
+By default, Lap stores its library in your system's standard app data folder. To choose another location:
 
-1. Klik bij **Instellingen → Geavanceerd** onder **Gegevenslocatie wijzigen** op **Wijzigen**.
-2. Kies een map, bij voorkeur op een **lokale** schijf voor de beste snelheid.
+1. Under **Settings → Advanced**, click **Change** next to **Change data location**.
+2. Choose a folder, preferably on a **local** drive for the best speed.
 
-Met **Standaardlocatie herstellen** zet je het terug. Tijdens het indexeren van een album of gezichten kan de locatie niet worden gewijzigd.
+**Reset default location** reverts this. The location can't be changed while an album or faces are being indexed.
 
-Lap verplaatst de gegevens veilig: kunnen sommige oude bestanden niet worden verwijderd, dan meldt Lap welke dat zijn, zodat je ze zelf kunt opruimen.
+Lap moves the data safely: if some old files can't be removed, Lap tells you which ones, so you can clean them up yourself.
 
-### Miniaturencache verplaatsen
+### Moving the thumbnail cache
 
-De miniaturen kunnen veel ruimte innemen. Je kunt ze naar een andere schijf verplaatsen, los van de bibliotheek:
+Thumbnails can take up a lot of space. You can move them to another drive, separately from the library:
 
-1. Klik bij **Instellingen → Geavanceerd → Miniaturencache** naast **Cachelocatie wijzigen** op de knop en kies een map.
-2. Klik op **Starten**. Lap verplaatst de miniaturen van alle bibliotheken; de nieuwe plek wordt pas gebruikt als dat gelukt is. Breek je het af, dan blijft alles bij het oude.
+1. Under **Settings → Advanced → Thumbnail cache**, click the button next to **Change cache location** and choose a folder.
+2. Click **Start**. Lap moves the thumbnails of all libraries; the new location is only used once that has succeeded. If you cancel, everything stays as it was.
 
-Is die schijf later niet aangesloten, dan meldt Lap dat. Je kunt dan doorgaan met **Doorgaan en opnieuw maken**: Lap maakt de miniaturen zo nodig op de nieuwe plek opnieuw, en je foto's en bibliotheekgegevens blijven ongewijzigd. Op dezelfde plek kies je bij **Resolutie van miniaturen wijzigen** voor **Laag (256 px)**, **Standaard (512 px)** of **Hoog (1024 px)**.
+If that drive is later not connected, Lap tells you. You can then carry on with **Continue and regenerate**: Lap recreates the thumbnails in the new location as needed, and your photos and library data stay unchanged. In the same place, **Change thumbnail resolution** lets you choose **Low (256 px)**, **Standard (512 px)** or **High (1024 px)**.
 
-### Ongebruikte miniaturen opruimen
+### Cleaning up unused thumbnails
 
-Na het verwijderen of verplaatsen van foto's blijven er soms miniaturen achter die niemand meer gebruikt. Sinds 0.4.1 ruim je die voor alle bibliotheken in één keer op:
+After you delete or move photos, thumbnails that nothing uses any more are sometimes left behind. Since 0.4.1 you can clean them up for all libraries at once:
 
-1. Open **Instellingen → Geavanceerd → Miniaturencache**.
-2. Klik naast **Clean unused cache** op **Clean**. Deze teksten zijn in 0.4.1 nog niet in het Nederlands vertaald.
+1. Open **Settings → Advanced → Thumbnail cache**.
+2. Click **Clean** next to **Clean unused cache**.
 
-Lap toont de voortgang per bibliotheek en meldt daarna hoeveel ruimte is vrijgekomen. Je foto's en bibliotheekgegevens blijven ongewijzigd.
+Lap shows the progress per library and then reports how much space was freed. Your photos and library data stay unchanged.
 
-### Meerdere bibliotheken
+### Multiple libraries
 
-Extra bibliotheken zijn handig voor volledig gescheiden verzamelingen, zoals *Familie* en *Werk*, elk met eigen albums, tags en instellingen. Klik op de bibliotheeknaam bovenaan de zijbalk om te wisselen, of kies **Bibliotheken beheren…** om ze toe te voegen, te hernoemen, te verbergen of te verwijderen. Een bibliotheek verwijderen wist de database (albums, tags, sterren), maar nooit je foto's.
+Extra libraries are useful for completely separate collections, such as *Family* and *Work*, each with its own albums, tags and settings. Click the library name at the top of the sidebar to switch, or choose **Manage libraries…** to add, rename, hide or delete them. Deleting a library erases its database (albums, tags, ratings), but never your photos.
 
-In **Bibliotheken beheren** zie je per bibliotheek hoeveel ruimte de miniaturencache inneemt. Opruimen doe je sinds 0.4.1 bij **Instellingen → Geavanceerd → Miniaturencache** (zie hierboven).
+**Manage libraries** shows how much space each library's thumbnail cache takes up. Since 0.4.1, cleanup is done under **Settings → Advanced → Thumbnail cache** (see above).
 
-### Externe schijven en NAS
+### External drives and NAS
 
-- Koppel de schijf of netwerkmap eerst (op Windows met een stationsletter, op macOS onder `/Volumes`, op Linux meestal onder `/media` of `/mnt`) en voeg de map daarna toe als album.
-- Is de schijf niet aangesloten, dan blijft het album zichtbaar met een waarschuwingsteken. Je kunt gewoon blijven bladeren door de opgeslagen miniaturen en gegevens, ook in **Alle bestanden**. Acties die het originele bestand nodig hebben (zoals bewerken en naar buiten slepen) zijn uitgeschakeld tot je de schijf weer aansluit.
-- Gebruik steeds dezelfde koppeling of stationsletter. Lap bewaart volledige paden en kan de bestanden anders niet vinden.
-- Scannen over het netwerk is trager dan lokaal, vooral de eerste keer.
-- Sluit je de schijf weer aan, dan pakt Lap het album vanzelf weer op.
+- Mount the drive or network share first (on Windows with a drive letter, on macOS under `/Volumes`, on Linux usually under `/media` or `/mnt`) and then add the folder as an album.
+- If the drive isn't connected, the album stays visible with a warning icon. You can keep browsing the stored thumbnails and details, including in **All files**. Actions that need the original file (such as editing and dragging out) are disabled until you reconnect the drive.
+- Always use the same mount point or drive letter. Lap stores full paths and otherwise can't find the files.
+- Scanning over the network is slower than locally, especially the first time.
+- When you reconnect the drive, Lap picks the album up again automatically.
 
-### Bestanden in iCloud of OneDrive
+### Files in iCloud or OneDrive
 
-Mappen die met iCloud Drive (macOS) of OneDrive (*Bestanden op aanvraag*) worden gesynchroniseerd, kun je gewoon als album toevoegen. Bestanden die alleen online staan, neemt Lap op zonder ze te downloaden; ze krijgen het label **Alleen online beschikbaar**. Lap downloadt ze nooit vanzelf. Acties die het originele bestand nodig hebben, zoals openen op volle grootte, bewerken en naar buiten slepen, werken pas als het bestand op je computer staat: download het daarvoor in je cloud-app (bijvoorbeeld met *Altijd op dit apparaat bewaren*).
+Folders synced with iCloud Drive (macOS) or OneDrive (*Files On-Demand*) can be added as albums as usual. Files that are only stored online are included without being downloaded; they get the label **Available online only**. Lap never downloads them on its own. Actions that need the original file, such as opening at full size, editing and dragging out, only work once the file is on your computer: download it first in your cloud app (for example with *Always keep on this device*).
 
-## 9. Problemen oplossen en veelgestelde vragen
+## 9. Troubleshooting and FAQ
 
-Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) en van gebruikers.
+These questions come from the [GitHub issues](https://github.com/julyx10/lap/issues) and from users.
 
-### Foto's en albums
+### Photos and albums
 
-**Ik heb foto's toegevoegd, maar ze verschijnen niet.** Klik op **Vernieuwen** of kies met rechts op het album **Album scannen**. Voor een nieuwe submap: rechtsklik op de bovenliggende map → **Mappen vernieuwen**. Zie hoofdstuk 2.
+**I added photos, but they don't show up.** Click **Refresh**, or right-click the album and choose **Scan album**. For a new subfolder: right-click the parent folder → **Refresh folders**. See chapter 2.
 
-**Moet ik voor nieuwe foto's steeds een nieuw album maken?** Nee, alleen voor foto's op een compleet nieuwe plek. Zie hoofdstuk 2 voor de andere manieren.
+**Do I need to create a new album for new photos every time?** No, only for photos in a completely new location. See chapter 2 for the other ways.
 
-**Ik kan een map niet als album toevoegen.** Albums mogen elkaar niet overlappen. Bekijk de map binnen het album waar hij al in zit.
+**I can't add a folder as an album.** Albums can't overlap. Browse the folder inside the album it already belongs to.
 
-**Een map toont geen bestanden, maar heeft wel submappen met foto's.** Zet **Bestanden uit submappen tonen** aan in het **⋯**-menu bovenaan **Albums** in de zijbalk.
+**A folder shows no files, but it has subfolders with photos.** Turn on **Show files from subfolders** in the **⋯** menu at the top of **Albums** in the sidebar.
 
-**Bestanden die ik buiten Lap (in mijn bestandsbeheerder) heb hernoemd of verwijderd, staan nog in Lap.** Kies **Mappen vernieuwen** op de bovenliggende map of **Album scannen**. Voorkom het door dit in Lap te doen.
+**Files I renamed or deleted outside Lap (in my file manager) still appear in Lap.** Choose **Refresh folders** on the parent folder, or **Scan album**. Avoid this by doing it in Lap.
 
-**De scan is onderbroken.** Kies bij de volgende start **Doorgaan**. Blijft één bestand vastlopen, kies dan **Dit bestand overslaan en doorgaan**.
+**The scan was interrupted.** Choose **Continue** on the next launch. If one file keeps getting stuck, choose **Skip this file and continue**.
 
-**Mijn album op een externe schijf of NAS is niet bereikbaar.** Je kunt gewoon blijven bladeren door de opgeslagen miniaturen. Voor bewerken, slepen en andere acties met het origineel koppel je de schijf opnieuw, met dezelfde stationsletter of koppeling. Zie hoofdstuk 8.
+**My album on an external drive or NAS isn't reachable.** You can keep browsing the stored thumbnails. For editing, dragging and other actions on the original, reconnect the drive with the same drive letter or mount point. See chapter 8.
 
-**Kan ik foto's gebruiken die alleen online in iCloud of OneDrive staan?** Ja, sinds 0.4.0 toont Lap ze met het label **Alleen online beschikbaar**, zonder ze te downloaden. Om ze te openen, te bewerken of te slepen moet je ze eerst in je cloud-app downloaden. Bij het zoeken naar duplicaten slaat Lap ze over. Zie hoofdstuk 8.
+**Can I use photos that are only stored online in iCloud or OneDrive?** Yes. Since 0.4.0, Lap shows them with the label **Available online only**, without downloading them. To open, edit or drag them, download them in your cloud app first. When finding duplicates, Lap skips them. See chapter 8.
 
-**Kan ik Lap vanaf een USB-stick op verschillende computers gebruiken?** Nog niet. Lap bewaart volledige paden, dus een bibliotheek verhuist niet mee naar een andere computer of stationsletter.
+**Can I run Lap from a USB stick on different computers?** Not yet. Lap stores full paths, so a library doesn't move along to another computer or drive letter.
 
-**Datums staan in een andere notatie dan ik verwacht.** Lap volgt standaard de regio-instelling van je computer. Op Windows volgt Lap sinds 0.4.0 ook je eigen datumnotatie uit de regio-instellingen. Kies bij **Instellingen → Algemeen → Datum- en tijdnotatie** voor **App-taal volgen** als je de notatie van de gekozen taal wilt.
+**Dates are shown in a different format than I expect.** By default, Lap follows your computer's region settings. Since 0.4.0, on Windows Lap also follows your own custom date format from the region settings. Choose **Follow app language** under **Settings → General → Date & time format** if you want the format of the selected language.
 
-**Mijn RAW-foto's zien er donkerder of anders uit dan in de camera.** Kies bij **Instellingen → RAW** een andere **Standaardvoorbeeldbron**: het **Ingesloten voorbeeld** lijkt het meest op de camera, **Automatisch oplichten** maakt een gerenderde RAW lichter. In de viewer wissel je per foto via het RAW-label of met **Alt+R** (Mac: **⌥R**).
+**My RAW photos look darker or different than on the camera.** Choose a different **Default preview source** under **Settings → RAW**: the **Embedded Preview** looks most like the camera, **Auto Brighten** brightens a rendered RAW. In the viewer, switch per photo with the RAW label or **Alt+R** (Mac: **⌥R**).
 
-**Bijsnijden of bewerken van een foto mislukt.** Vaak past de inhoud van het bestand niet bij de extensie, bijvoorbeeld een PNG die als `.jpg` is opgeslagen. Werk bij naar 0.4.1: Lap herkent dan het echte formaat.
+**Cropping or editing a photo fails.** Often the file's content doesn't match its extension, for example a PNG saved as `.jpg`. Update to 0.4.1: Lap then recognizes the real format.
 
-**Ik wil alleen de JPEG van een RAW-paar weggooien.** Druk op **Delete** en kies **Alleen JPEG / HEIC**. Zie hoofdstuk 4.
+**I only want to throw away the JPEG of a RAW pair.** Press **Delete** and choose **JPEG / HEIC only**. See chapter 4.
 
-**Sneltoetsen doen niets of iets anders op mijn AZERTY-toetsenbord.** Werk bij naar 0.4.0: sneltoetsen volgen nu de letter op de toets. Let op: een paar sneltoetsen zijn veranderd, zoals **Ctrl+E** voor bewerken en **Z** voor zoomen (zie de tabel in hoofdstuk 3).
+**Shortcuts do nothing, or something else, on my AZERTY keyboard.** Update to 0.4.0: shortcuts now follow the letter on the key. Note that a few shortcuts have changed, such as **Ctrl+E** for editing and **Z** for zooming (see the table in chapter 3).
 
-### Zoeken en personen
+### Search and people
 
-**Zoeken in het Nederlands geeft rare of geen resultaten.** Het standaardmodel begrijpt alleen Engels. Kies **Meertalig** bij **Instellingen → Zoeken → Kies model** en start Lap opnieuw.
+**Searching in my own language gives odd results or none at all.** The default model only understands English. Choose **Multilingual** under **Settings → Search → Choose model** and restart Lap.
 
-**Het downloaden van het meertalige model mislukt.** Start de download opnieuw; sinds 0.4.0 gaat hij verder waar hij gebleven was, ook na een herstart van Lap.
+**Downloading the multilingual model fails.** Start the download again; since 0.4.0 it resumes where it left off, even after restarting Lap.
 
-**Ik zie geen Personen in de zijbalk.** Gezichtsherkenning staat standaard uit. Zet hem aan bij **Instellingen → Zoeken → Personen zoeken** en kies daarna **Gezichten indexeren**.
+**I don't see People in the sidebar.** Face recognition is off by default. Turn it on under **Settings → Search → People search**, then choose **Index faces**.
 
-**Zoeken op beschrijving vindt mijn nieuwste foto's niet.** Wacht tot de scan klaar is met *Zoeken voorbereiden*.
+**Searching by description doesn't find my newest photos.** Wait until the scan has finished *Preparing search*.
 
-### Tags en gegevens
+### Tags and data
 
-**Andere programma's zien mijn tags en sterren niet.** Die staan in de bibliotheek van Lap. Selecteer de foto's en kies rechtsklik → **Metadata opslaan in XMP**. Zie hoofdstuk 7.
+**Other programs don't see my tags and ratings.** They are stored in Lap's library. Select the photos and choose right-click → **Save Metadata to XMP**. See chapter 7.
 
-**Mijn tags en sterren uit een ander programma verschijnen niet in Lap.** Controleer of **Instellingen → Metagegevens → Uit EXIF, IPTC en XMP** aanstaat en kies **Album scannen**. Na een update naar 0.4.0 leest Lap alle bestanden één keer opnieuw in; dat kan bij een grote bibliotheek even duren.
+**My tags and ratings from another program don't appear in Lap.** Check that **Settings → Metadata → From EXIF, IPTC and XMP** is on and choose **Scan album**. After updating to 0.4.0, Lap re-reads all files once; with a large library this can take a while.
 
-**Waar zijn mijn taggroepen gebleven?** Sinds 0.4.0 staan tags in een boom met subtags. Zie hoofdstuk 4.
+**Where did my tag groups go?** Since 0.4.0, tags are arranged in a tree with child tags. See chapter 4.
 
-**Waar is de opmerking (C) gebleven?** Die heet nu **Beschrijving**: rechtsklik → **Beschrijving…** of **M** voor **Metadata bewerken**.
+**Where did the comment (C) go?** It is now called **Description**: right-click → **Description…**, or **M** for **Edit metadata**.
 
-**Waar is Ongebruikte cache opschonen gebleven?** Sinds 0.4.1 staat het niet meer in **Bibliotheken beheren**, maar bij **Instellingen → Geavanceerd → Miniaturencache** (nog als **Clean unused cache**). Zie hoofdstuk 8.
+**Where did "Clean unused cache" go?** Since 0.4.1 it is no longer in **Manage libraries**, but under **Settings → Advanced → Thumbnail cache**. See chapter 8.
 
-**Ik heb een eigen opslaglocatie gekozen, maar de oude map bestaat nog.** Sinds versie 0.3.3 meldt Lap na het verplaatsen welke oude bestanden niet konden worden verwijderd. Controleer eerst of Lap goed werkt met de nieuwe locatie en maak een back-up. Verwijder de genoemde oude bestanden pas daarna, met Lap afgesloten.
+**I chose a custom storage location, but the old folder still exists.** Since version 0.3.3, Lap tells you after moving which old files couldn't be removed. First check that Lap works properly with the new location and make a backup. Only then delete the old files it listed, with Lap closed.
 
-### Installatie
+### Installation
 
-**Hoe zet ik Lap in het Nederlands?** Sinds 0.4.0 start Lap de eerste keer vanzelf in de taal van je computer. Anders: **Settings → General → Language & region → Select language → Nederlands**.
+**How do I change Lap's language?** Since 0.4.0, Lap starts in your computer's language the first time. Otherwise: **Settings → General → Language & region → Select language**.
 
-**Windows SmartScreen blokkeert de installatie.** De Windows-installer is nog niet ondertekend. Kies **Meer informatie → Toch uitvoeren**, of **Toch behouden** als de browser de download blokkeert.
+**Windows SmartScreen blocks the installation.** The Windows installer isn't signed yet. Choose **More info → Run anyway**, or **Keep anyway** if your browser blocks the download.
 
-**Windows zet na elke update een snelkoppeling op het bureaublad.** Dat is een bekende beperking van de installer; verwijder de snelkoppeling gewoon.
+**Windows puts a shortcut on the desktop after every update.** This is a known limitation of the installer; just delete the shortcut.
 
-**Hoe werk ik de AppImage-versie bij?** Download de nieuwe AppImage van de [releasepagina](https://github.com/julyx10/lap/releases/latest) in plaats van de ingebouwde updater te gebruiken. Wie AppImageUpdate of AppImageLauncher gebruikt, kan daarmee ook alleen de wijzigingen downloaden.
+**How do I update the AppImage version?** Download the new AppImage from the [releases page](https://github.com/julyx10/lap/releases/latest) instead of using the built-in updater. If you use AppImageUpdate or AppImageLauncher, you can also download just the changes with those.
 
-**Video's spelen niet af op Linux.** Installeer de GStreamer-plug-ins: `sudo apt install gstreamer1.0-libav gstreamer1.0-plugins-good`.
+**Videos don't play on Linux.** Install the GStreamer plugins: `sudo apt install gstreamer1.0-libav gstreamer1.0-plugins-good`.
 
-**Lap sluit vanzelf af als ik een video open (macOS).** Dat gebeurde in 0.4.0 bij het openen van een video of het wisselen tussen video's met de pijltjestoetsen, vooral in mappen met foto's én video's. Werk bij naar 0.4.1. Meldt Lap daarna *De originele foto's en video's konden niet worden geladen*, start Lap dan opnieuw.
+**Lap quits when I open a video (macOS).** This happened in 0.4.0 when opening a video or switching between videos with the arrow keys, especially in folders with both photos and videos. Update to 0.4.1. If Lap then says *Original photos and videos could not be loaded*, restart Lap.
 
-**Het venster van Lap is doorzichtig (Linux).** Werk bij naar 0.4.1. Daarin is het venster weer gewoon dicht, en heeft het bij de eerste start dezelfde grootte als op Windows en macOS.
+**Lap's window is transparent (Linux).** Update to 0.4.1. The window is solid again there, and on first launch it has the same size as on Windows and macOS.
 
-**Een videoformaat wordt niet ondersteund.** Stel een externe speler in bij **Instellingen → Geavanceerd → Externe apps** en open de video met **Ctrl+Shift+E** (Mac: **⇧⌘E**).
+**A video format isn't supported.** Set up an external player under **Settings → Advanced → External apps** and open the video with **Ctrl+Shift+E** (Mac: **⇧⌘E**).
 
-### Kom je er niet uit?
+### Still stuck?
 
-Zoek in de [bestaande issues](https://github.com/julyx10/lap/issues) of maak een nieuwe aan (in het Engels). Vermeld je besturingssysteem, je Lap-versie (**Instellingen → Over**) en de stappen om het probleem na te doen.
+Search the [existing issues](https://github.com/julyx10/lap/issues) or ask in [Lap Q&A](https://github.com/julyx10/lap/discussions). Mention your operating system, your Lap version (**Settings → About**) and the steps to reproduce the problem.
 
 ---
 
-## Licentie
+## License
 
-© 2026 Mc5. Deze handleiding valt onder de licentie [Creative Commons Naamsvermelding 4.0 Internationaal (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.nl). Je mag de tekst delen en bewerken, ook voor commerciële doeleinden, zolang je Mc5 als maker vermeldt, naar deze licentie linkt en aangeeft of je iets hebt veranderd.
+© 2026 Mc5. This guide is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may share and adapt it, even commercially, as long as you credit Mc5 as the author, link to this license and indicate whether you made changes.
 
-Lap zelf is een project van [julyx10](https://github.com/julyx10/lap) en valt onder een eigen licentie (GPL-3.0-or-later).
+Lap itself is a project by [julyx10](https://github.com/julyx10/lap) and has its own license (GPL-3.0-or-later).
