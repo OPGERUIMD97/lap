@@ -2,7 +2,7 @@
 
 > Onofficiële Nederlandstalige handleiding voor [Lap](https://github.com/julyx10/lap), de gratis, lokale fotobeheerder voor Windows, macOS en Linux. Geschreven door [Mc5](https://github.com/OPGERUIMD97), maker van de Nederlandse vertaling van Lap. Deze handleiding is geen onderdeel van het Lap-project zelf.
 >
-> 📄 **[Download deze handleiding als PDF](Handleiding-Lap-NL.pdf)** (A4, om te printen of te delen)
+> 🇬🇧 [English version](https://github.com/OPGERUIMD97/lap/tree/guide-en)
 >
 > Lap downloaden: [nieuwste release](https://github.com/julyx10/lap/releases/latest) · Vragen of fouten in Lap: [issues van Lap](https://github.com/julyx10/lap/issues)
 
@@ -102,7 +102,7 @@ Lap herkent ook RAW+JPEG/HEIC-paren, Live Photos en XMP-sidecars die bij een fot
 
 Lap kopieert de bestanden naar die map. Plakken kan ook: kopieer bestanden in je bestandsbeheerder en plak ze met **Ctrl+V** in de gekozen map. Een afbeelding op het klembord, zoals een schermafbeelding, wordt als nieuw bestand bewaard.
 
-Liever kiezen dan slepen? Klik met rechts op een map onder **Albums** en kies **Bestanden importeren…** (*Import Files…*). Selecteer de bestanden; Lap kopieert ze naar die map en houdt rekening met de uitsluitingen van het album.
+Liever kiezen dan slepen? Klik met rechts op een map onder **Albums** en kies **Bestanden importeren…** (*Import Files…*). Selecteer de bestanden; Lap kopieert ze naar die map en houdt rekening met de uitsluitingen van het album. Staat er al een bestand met dezelfde naam, dan krijgt de kopie een nummer, bijvoorbeeld `IMG_0001(1).jpg`; bestaande bestanden worden nooit overschreven. **Bestanden importeren…** vergelijkt de inhoud niet, dus foto's importeren die al in die map staan, levert alleen dubbele kopieën op.
 
 ### C. Importeren van camera of geheugenkaart, gesorteerd op datum
 
@@ -111,7 +111,7 @@ Liever kiezen dan slepen? Klik met rechts op een map onder **Albums** en kies **
 3. Kies een **Mapindeling** (*Folder layout*): per dag (`JJJJ/JJJJ-MM-DD`), per maand, per jaar, of **Mapstructuur behouden** om de mappen van de bron over te nemen.
 4. Klik op **Importeren**.
 
-Lap kopieert de bestanden met hun originele naam en slaat bestanden over waarvan de inhoud al in de bestemming staat. RAW-paren en XMP-sidecars gaan samen mee. De originelen op de bron blijven onaangeroerd.
+Lap kopieert de bestanden met hun originele naam en slaat bestanden over waarvan de inhoud al in de bestemmingsmap staat. Staat daar al een ander bestand met dezelfde naam, dan krijgt de kopie een nummer, bijvoorbeeld `IMG_0001(1).jpg`; er wordt niets overschreven. RAW-paren en XMP-sidecars gaan samen mee. De originelen op de bron blijven onaangeroerd.
 
 ### D. Foto's op een nieuwe plek
 
