@@ -351,6 +351,12 @@ Alle zoekfuncties draaien op je eigen computer; er gaat niets naar een online di
 
 Zoeken op beschrijving werkt pas als een album klaar is met *Zoeken voorbereiden*. Te veel of te weinig resultaten? Pas **Instellingen → Zoeken → Zoekovereenkomst** aan: *Strikt* geeft minder maar betere treffers, *Ruim* geeft er meer.
 
+### Onderwerpen
+
+Onder **Bibliotheek → Onderwerpen** staan vaste categorieën: Familie, Portretten, Kinderen, Huisdieren, Eten, Sport, Landschap en Nacht. Dit zijn geen tags: elk onderwerp is een opgeslagen zoekopdracht op beschrijving, die Lap op je eigen computer uitvoert. Daarom toont **Sport** wel fietsers en hardlopers, terwijl zoeken op het losse woord `sports` soms niets oplevert.
+
+Tip: beschrijf bij **Zoeken** wat er op de foto te zien is, zoals `people cycling on a road` of `dog running on the beach`, in plaats van één algemeen woord.
+
 ### Zoeken in het Nederlands
 
 Het standaardmodel begrijpt **alleen Engels**. Zo zoek je in het Nederlands of een van de 50+ andere talen:
@@ -439,6 +445,8 @@ Overschrijven kan niet ongedaan worden gemaakt. Twijfel je, sla dan op als nieuw
 2. Selecteer een of meer bestanden en druk op **Ctrl+Shift+E** (Mac: **⇧⌘E**), of rechtsklik → **Openen in externe app…**.
 
 Worden miniatuur of gegevens niet bijgewerkt nadat je een bestand in een ander programma hebt bewerkt? Klik er met rechts op en kies **Bestandsinfo vernieuwen**. Dat werkt ook voor meerdere geselecteerde bestanden tegelijk.
+
+Meldt Lap dat het vernieuwen voor een deel is mislukt, kies dan nog een keer **Bestandsinfo vernieuwen**; meestal lukt het dan wel.
 
 ### Metadata opslaan in XMP
 
@@ -560,6 +568,8 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 **Mijn album op een externe schijf of NAS is niet bereikbaar.** Je kunt gewoon blijven bladeren door de opgeslagen miniaturen. Voor bewerken, slepen en andere acties met het origineel koppel je de schijf opnieuw, met dezelfde stationsletter of koppeling. Zie hoofdstuk 8.
 
+**Een album staat als ontbrekend, terwijl de foto's er nog zijn.** Controleer of de schijf is aangesloten met dezelfde stationsletter of koppeling. Is de map verplaatst of hernoemd, dan kun je het album nog niet opnieuw koppelen: verwijder het album en voeg de map opnieuw toe. Tags, sterren en beschrijvingen die alleen in Lap stonden, kunnen daarbij verloren gaan. Schrijf ze daarom regelmatig weg met **Metadata opslaan in XMP**: bij het opnieuw toevoegen leest Lap ze weer in.
+
 **Kan ik foto's gebruiken die alleen online in iCloud of OneDrive staan?** Ja, sinds 0.4.0 toont Lap ze met het label **Alleen online beschikbaar**, zonder ze te downloaden. Om ze te openen, te bewerken of te slepen moet je ze eerst in je cloud-app downloaden. Bij het zoeken naar duplicaten slaat Lap ze over. Zie hoofdstuk 8.
 
 **Kan ik Lap vanaf een USB-stick op verschillende computers gebruiken?** Nog niet. Lap bewaart volledige paden, dus een bibliotheek verhuist niet mee naar een andere computer of stationsletter.
@@ -571,6 +581,8 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 **Bijsnijden of bewerken van een foto mislukt.** Vaak past de inhoud van het bestand niet bij de extensie, bijvoorbeeld een PNG die als `.jpg` is opgeslagen. Werk bij naar 0.4.1: Lap herkent dan het echte formaat.
 
 **Ik wil alleen de JPEG van een RAW-paar weggooien.** Druk op **Delete** en kies **Alleen JPEG / HEIC**. Zie hoofdstuk 4.
+
+**Hoe zie ik RAW en JPEG van dezelfde foto als één item?** Zet **Instellingen → RAW → RAW-paren groeperen** aan. Zie hoofdstuk 3.
 
 **Sneltoetsen doen niets of iets anders op mijn AZERTY-toetsenbord.** Werk bij naar 0.4.0: sneltoetsen volgen nu de letter op de toets. Let op: een paar sneltoetsen zijn veranderd, zoals **Ctrl+E** voor bewerken en **Z** voor zoomen (zie de tabel in hoofdstuk 3).
 
@@ -589,6 +601,8 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 **Andere programma's zien mijn tags en sterren niet.** Die staan in de bibliotheek van Lap. Selecteer de foto's en kies rechtsklik → **Metadata opslaan in XMP**. Zie hoofdstuk 7.
 
 **Mijn tags en sterren uit een ander programma verschijnen niet in Lap.** Controleer of **Instellingen → Metagegevens → Uit EXIF, IPTC en XMP** aanstaat en kies **Album scannen**. Na een update naar 0.4.0 leest Lap alle bestanden één keer opnieuw in; dat kan bij een grote bibliotheek even duren.
+
+**Kan Lap foto's automatisch taggen?** Nee, Lap maakt zelf geen tags. Foto's zonder tags vind je wel via **Onderwerpen**, **Personen** en zoeken op beschrijving. Zie hoofdstuk 5.
 
 **Waar zijn mijn taggroepen gebleven?** Sinds 0.4.0 staan tags in een boom met subtags. Zie hoofdstuk 4.
 
