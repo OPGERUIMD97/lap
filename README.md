@@ -2,7 +2,7 @@
 
 > Unofficial English user guide for [Lap](https://github.com/julyx10/lap), the free, local photo manager for Windows, macOS and Linux. Written by [Mc5](https://github.com/OPGERUIMD97), who also made the Dutch translation of Lap. This guide is not part of the Lap project itself.
 >
-> 📄 **[Download this guide as a PDF](Lap-User-Guide-EN.pdf)** (A4, for printing or sharing) · 🇳🇱 [Nederlandse versie](https://github.com/OPGERUIMD97/lap/tree/handleiding-nl)
+> 🇳🇱 [Nederlandse versie](https://github.com/OPGERUIMD97/lap/tree/handleiding-nl)
 >
 > Download Lap: [latest release](https://github.com/julyx10/lap/releases/latest) · Questions or bugs in Lap: [Lap issues](https://github.com/julyx10/lap/issues) · [Lap Q&A](https://github.com/julyx10/lap/discussions)
 
@@ -102,7 +102,7 @@ Lap also recognizes RAW+JPEG/HEIC pairs, Live Photos and XMP sidecars that belon
 
 Lap copies the files into that folder. Pasting works too: copy files in your file manager and paste them into the selected folder with **Ctrl+V**. An image on the clipboard, such as a screenshot, is saved as a new file.
 
-Prefer picking to dragging? Right-click a folder under **Albums** and choose **Import Files…**. Select the files; Lap copies them into that folder and respects the album's exclusions.
+Prefer picking to dragging? Right-click a folder under **Albums** and choose **Import Files…**. Select the files; Lap copies them into that folder and respects the album's exclusions. If a file with the same name is already there, the copy gets a number, for example `IMG_0001(1).jpg`; existing files are never overwritten. **Import Files…** does not compare content, so importing photos that are already in that folder only creates duplicate copies.
 
 ### C. Import from a camera or memory card, sorted by date
 
@@ -111,7 +111,7 @@ Prefer picking to dragging? Right-click a folder under **Albums** and choose **I
 3. Choose a **Folder layout**: by day (`YYYY/YYYY-MM-DD`), by month, by year, or **Keep folder structure** to copy the source's folders.
 4. Click **Import**.
 
-Lap copies the files with their original names and skips files whose content is already in the destination. RAW pairs and XMP sidecars are copied together. The originals on the source are left untouched.
+Lap copies the files with their original names and skips files whose content is already in the destination folder. If a different file with the same name is already there, the copy gets a number, for example `IMG_0001(1).jpg`; nothing is overwritten. RAW pairs and XMP sidecars are copied together. The originals on the source are left untouched.
 
 ### D. Photos in a new location
 
