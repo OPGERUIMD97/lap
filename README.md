@@ -42,7 +42,7 @@ Under **Settings → General → Appearance → Color mode**, choose **Light**, 
 
 ### After updating to 0.4.0
 
-Lap converts your library automatically on first launch. Existing albums then re-read the metadata of your files once, to fill in the new fields (title, artist, copyright and so on). This happens in the background; you can keep working.
+Lap converts your library automatically on first launch. Existing albums then re-read the metadata of your files once, to fill in the new fields (title, creator, copyright and so on). This happens in the background; you can keep working.
 
 ### Adding your first album
 
@@ -77,10 +77,12 @@ After you add an album, Lap scans it in the background in three steps: finding f
 | **Calendar** | Photos by year, month and day |
 | **Tags** | Your tags, as a tree with child tags |
 | **People** | Recognized faces, only when face recognition is enabled |
-| **Locations** | Photos by place |
+| **Locations** | Photos by place, based on GPS |
 | **Cameras** | Photos by camera and lens |
 
 At the top of the sidebar is the name of your **library**, with the number of files in it. Click it to switch or to open **Manage libraries…**. Most people only need one.
+
+Press **Ctrl+B** (on a Mac, **⌘B**) to collapse or expand the panel next to the icons. The icons stay visible. Clicking the icon that is already active does the same. In **Settings → Shortcuts** this is called **Toggle sidebar**.
 
 ## 2. Adding photos later
 
@@ -182,10 +184,10 @@ Hold **Ctrl** or **Shift** while double-clicking to open a separate window. Live
 
 ### The info panel
 
-Press **I** to show or hide the info panel (**Information**). It is divided into blocks, such as **Organization** (rating, tags, title, description, artist, copyright), **File**, **Capture** (camera, lens and **Exposure**), **Location** and **Other Details** (the original metadata from the file). Click a camera, lens or place to see all photos that share it.
+Press **I** to show or hide the info panel (**Information**). It is divided into blocks, such as **Organization** (rating, tags, title, description, creator, copyright), **File**, **Capture** (camera, lens and **Exposure**), **Location** and **Other Details** (the original metadata from the file). Click a camera, lens or place to see all photos that share it.
 
 - Choose what you see with **Customize fields**: under **Visible fields**, choose **Default**, **Show all** or **Custom**, and optionally turn on **Automatically hide empty fields**.
-- Press **M** (or click **Edit metadata**) to fill in title, headline, description, artist and copyright. See chapter 4.
+- Press **M** (or click **Edit metadata**) to fill in title, headline, description, creator and copyright. See chapter 4.
 - For a video, click **Change thumbnail** to use a different frame of the video as its thumbnail; click again for the next frame.
 
 ### Map
@@ -243,7 +245,7 @@ All shortcuts are listed under **Settings → Shortcuts**. Since 0.4.0 they foll
 | **Cycle RAW preview mode** | **Alt+R** | **⌥R** |
 | **Fullscreen** | **F11** | **⌃⌘F** |
 | Select all | Ctrl+A | ⌘A |
-| Show / hide sidebar | Ctrl+B | ⌘B |
+| Toggle sidebar | Ctrl+B | ⌘B |
 | Search | Ctrl+/ | ⌘/ |
 | Settings | Ctrl+, | ⌘, |
 
@@ -290,7 +292,9 @@ Hierarchical keywords from another program, such as digiKam, are imported as a t
 
 What used to be called a *comment* is now called **Description**. Fill it in via right-click → **Description…**. Descriptions are searchable.
 
-Want to fill in several fields at once? Press **M** or click **Edit metadata** in the info panel. You can then fill in **Title**, **Headline**, **Description**, **Artist** (one per line) and **Copyright**. Choose which fields you see with **Customize fields** under **Organization** in the info panel.
+Want to fill in several fields at once? Press **M** or click **Edit metadata** in the info panel. You can then fill in **Title**, **Headline**, **Description**, **Creator** (one per line) and **Copyright**. Choose which fields you see with **Customize fields** under **Organization** in the info panel. This works for one photo or for a selection: only the fields you change are updated on every selected photo, and the rest stay as they are. If the photos differ in a field, that box is empty; leave it as it is, and Lap does not change that field. For more than 1000 files, Lap first asks **Confirm bulk operation**. There are no metadata templates.
+
+**Credit**, **Source**, **Usage terms** and **Copyright URL** show under **Other Details** in the info panel when they are already in the file and you enable them with **Customize fields**. You cannot fill in or change these four in Lap, and **Save Metadata to XMP** does not include them.
 
 At first, this information is stored only in Lap. If you want it in the files themselves, use **Save Metadata to XMP** (chapter 7).
 
@@ -347,7 +351,7 @@ All search features run on your own computer; nothing is sent to an online servi
 
 1. Open **Search** in the sidebar, or press **Ctrl+/**.
 2. Type what you're looking for, for example `dog on the beach` or `red car`.
-3. Lap shows **Visual matches** (photos that look like your description) and **Text matches** (file names, descriptions and metadata such as artist, copyright and software containing your words).
+3. Lap shows **Visual matches** (photos that look like your description) and **Text matches** (file names, descriptions and metadata such as creator, copyright and software containing your words).
 
 Searching by description only works once an album has finished *Preparing search*. Too many or too few results? Adjust **Settings → Search → Search similarity**: *Strict* gives fewer but better matches, *Broad* gives more.
 
@@ -450,7 +454,7 @@ If Lap reports that refreshing failed for some files, choose **Refresh file info
 
 ### Saving metadata to XMP
 
-Lap can write your favorites, ratings, culling marks, tags and the fields from **Edit metadata** (title, headline, description, artist, copyright) to an **XMP sidecar**: a small `.xmp` file next to the photo. Other photo programs that read XMP sidecars can then see this information too.
+Lap can write your favorites, ratings, culling marks, tags and the fields from **Edit metadata** (title, headline, description, creator, copyright) to an **XMP sidecar**: a small `.xmp` file next to the photo. Other photo programs that read XMP sidecars can then see this information too.
 
 1. Select one or more files.
 2. Right-click and choose **Save Metadata to XMP**.
@@ -482,7 +486,7 @@ Your photos and videos always remain ordinary files in their own folders. In add
 
 ### Metadata from other programs
 
-On every scan and refresh, Lap reads the metadata already in your files (EXIF and IPTC) and in XMP sidecars next to them: favorites, ratings, tags, culling marks, GPS, date taken, title, headline, description, artist and copyright. If something is in both the file and the sidecar, the sidecar wins. Changes you made yourself in Lap are kept.
+On every scan and refresh, Lap reads the metadata already in your files (EXIF and IPTC) and in XMP sidecars next to them: favorites, ratings, tags, culling marks, GPS, date taken, title, headline, description, creator and copyright. If something is in both the file and the sidecar, the sidecar wins. Changes you made yourself in Lap are kept.
 
 This is on by default. Turn it off under **Settings → Metadata → Import metadata → From EXIF, IPTC and XMP**.
 
@@ -576,6 +580,8 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 **Dates are shown in a different format than I expect.** By default, Lap follows your computer's region settings. Since 0.4.0, on Windows Lap also follows your own custom date format from the region settings. Choose **Follow app language** under **Settings → General → Date & time format** if you want the format of the selected language.
 
+**Can I fill in city, state and country as IPTC?** No. **Locations** in the sidebar comes from the GPS in the photo, not from IPTC fields such as city or country. You cannot fill in those fields in Lap.
+
 **My RAW photos look darker or different than on the camera.** Choose a different **Default preview source** under **Settings → RAW**: the **Embedded Preview** looks most like the camera, **Auto Brighten** brightens a rendered RAW. In the viewer, switch per photo with the RAW label or **Alt+R** (Mac: **⌥R**).
 
 **Cropping or editing a photo fails.** Often the file's content doesn't match its extension, for example a PNG saved as `.jpg`. Update to 0.4.1: Lap then recognizes the real format.
@@ -607,6 +613,8 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 **Where did my tag groups go?** Since 0.4.0, tags are arranged in a tree with child tags. See chapter 4.
 
 **Where did the comment (C) go?** It is now called **Description**: right-click → **Description…**, or **M** for **Edit metadata**.
+
+**Can I use a metadata template for creator and copyright?** No. Select the photos and press **M**. Only the fields you fill in are changed. You cannot edit **Credit**, **Source**, **Usage terms** or **Copyright URL** in Lap. See chapter 4.
 
 **Where did "Clean unused cache" go?** Since 0.4.1 it is no longer in **Manage libraries**, but under **Settings → Advanced → Thumbnail cache**. See chapter 8.
 
