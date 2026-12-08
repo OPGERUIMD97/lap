@@ -77,10 +77,12 @@ Na het toevoegen scant Lap het album op de achtergrond, in drie stappen: bestand
 | **Kalender** (*Calendar*) | Foto's per jaar, maand en dag |
 | **Tags** | Je tags, als boom met subtags |
 | **Personen** (*People*) | Herkende gezichten, alleen als gezichtsherkenning aanstaat |
-| **Locaties** (*Locations*) | Foto's per plaats |
+| **Locaties** (*Locations*) | Foto's per plaats, op basis van GPS |
 | **Camera's** (*Cameras*) | Foto's per camera en objectief |
 
 Bovenaan de zijbalk staat de naam van je **bibliotheek**, met het aantal bestanden erin. Klik erop om te wisselen of om **Bibliotheken beheren…** te openen. De meeste mensen hebben er maar één nodig.
+
+Met **Ctrl+B** (Mac: **⌘B**) klap je het paneel naast de pictogrammen in of uit. De pictogrammen blijven staan. Op het pictogram dat al actief is klikken doet hetzelfde. In **Instellingen → Sneltoetsen** heet dit **Zijbalk tonen/verbergen**.
 
 ## 2. Foto's later toevoegen
 
@@ -243,7 +245,7 @@ Alle sneltoetsen staan in **Instellingen → Sneltoetsen** (*Shortcuts*). Sinds 
 | **RAW-voorbeeldmodus wisselen** | **Alt+R** | **⌥R** |
 | **Volledig scherm** | **F11** | **⌃⌘F** |
 | Alles selecteren | Ctrl+A | ⌘A |
-| Zijbalk tonen / verbergen | Ctrl+B | ⌘B |
+| Zijbalk tonen/verbergen | Ctrl+B | ⌘B |
 | Zoeken | Ctrl+/ | ⌘/ |
 | Instellingen | Ctrl+, | ⌘, |
 
@@ -290,7 +292,9 @@ Hiërarchische trefwoorden uit een ander programma, zoals digiKam, neemt Lap als
 
 Wat vroeger *opmerking* heette, heet nu **Beschrijving**. Je vult hem in via rechtsklik → **Beschrijving…**. Beschrijvingen zijn doorzoekbaar.
 
-Meer velden tegelijk invullen? Druk op **M** of klik in het infopaneel op **Metadata bewerken**. Je kunt dan **Titel**, **Koptekst**, **Beschrijving**, **Maker** (één per regel) en **Copyright** invullen. Welke velden je ziet, bepaal je met **Velden aanpassen** onder **Organisatie** in het infopaneel.
+Meer velden tegelijk invullen? Druk op **M** of klik in het infopaneel op **Metadata bewerken**. Je kunt dan **Titel**, **Koptekst**, **Beschrijving**, **Maker** (één per regel) en **Copyright** invullen. Welke velden je ziet, bepaal je met **Velden aanpassen** onder **Organisatie** in het infopaneel. Dat werkt voor één foto of voor een selectie: alleen de velden die je wijzigt, worden bij alle geselecteerde foto's aangepast, de rest blijft staan. Verschillen de foto's in een veld, dan is dat vak leeg; laat je het zo, dan verandert Lap dat veld niet. Bij meer dan 1000 bestanden vraagt Lap eerst **Bulkbewerking bevestigen**. Er zijn geen metadata-sjablonen.
+
+**Naamsvermelding**, **Bron**, **Gebruiksvoorwaarden** en **Copyright-URL** zie je onder **Overige informatie** in het infopaneel, als ze al in het bestand staan en je ze aanzet via **Velden aanpassen**. Die vier kun je in Lap niet invullen of wijzigen, en **Metadata opslaan in XMP** neemt ze niet mee.
 
 Deze gegevens staan eerst alleen in Lap. Wil je ze in de bestanden zelf hebben, gebruik dan **Metadata opslaan in XMP** (hoofdstuk 7).
 
@@ -576,6 +580,8 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 **Datums staan in een andere notatie dan ik verwacht.** Lap volgt standaard de regio-instelling van je computer. Op Windows volgt Lap sinds 0.4.0 ook je eigen datumnotatie uit de regio-instellingen. Kies bij **Instellingen → Algemeen → Datum- en tijdnotatie** voor **App-taal volgen** als je de notatie van de gekozen taal wilt.
 
+**Kan ik stad, provincie en land als IPTC invullen?** Nee. **Locaties** in de zijbalk komt van de GPS in de foto, niet van IPTC-velden zoals stad of land. Die velden kun je in Lap niet invullen.
+
 **Mijn RAW-foto's zien er donkerder of anders uit dan in de camera.** Kies bij **Instellingen → RAW** een andere **Standaardvoorbeeldbron**: het **Ingesloten voorbeeld** lijkt het meest op de camera, **Automatisch oplichten** maakt een gerenderde RAW lichter. In de viewer wissel je per foto via het RAW-label of met **Alt+R** (Mac: **⌥R**).
 
 **Bijsnijden of bewerken van een foto mislukt.** Vaak past de inhoud van het bestand niet bij de extensie, bijvoorbeeld een PNG die als `.jpg` is opgeslagen. Werk bij naar 0.4.1: Lap herkent dan het echte formaat.
@@ -607,6 +613,8 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 **Waar zijn mijn taggroepen gebleven?** Sinds 0.4.0 staan tags in een boom met subtags. Zie hoofdstuk 4.
 
 **Waar is de opmerking (C) gebleven?** Die heet nu **Beschrijving**: rechtsklik → **Beschrijving…** of **M** voor **Metadata bewerken**.
+
+**Kan ik een metadata-sjabloon gebruiken voor maker en copyright?** Nee. Selecteer de foto's en druk op **M**. Alleen de velden die je invult, worden aangepast. **Naamsvermelding**, **Bron**, **Gebruiksvoorwaarden** en **Copyright-URL** kun je in Lap niet bewerken. Zie hoofdstuk 4.
 
 **Waar is Ongebruikte cache opschonen gebleven?** Sinds 0.4.1 staat het niet meer in **Bibliotheken beheren**, maar bij **Instellingen → Geavanceerd → Miniaturencache** (nog als **Clean unused cache**). Zie hoofdstuk 8.
 
