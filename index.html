@@ -3,182 +3,610 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lap-handleiding — demotest</title>
+  <title>Handleiding Lap</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js" defer></script>
   <style>
     :root {
-      --bg: #f4f5f7;
+      --bg: #eceff3;
       --surface: #ffffff;
       --text: #1b1f24;
-      --muted: #5b6570;
-      --line: #d8dde3;
+      --muted: #5c6570;
+      --line: #d0d7de;
       --accent: #1f6feb;
-      --accent-text: #ffffff;
+      --accent-soft: #e8f0fe;
+      --quote: #f6f8fa;
+      --demo-bg: #f0f3f7;
+      --shadow: transparent;
+      --top-h: 52px;
+    }
+    html[data-theme="dark"] {
+      --bg: #0f141a;
+      --surface: #171d25;
+      --text: #e6edf3;
+      --muted: #9aa7b5;
+      --line: #30363d;
+      --accent: #6cb6ff;
+      --accent-soft: #1a2838;
+      --quote: #121820;
+      --demo-bg: #121820;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.45;
+      line-height: 1.5;
+      font-size: 16px;
     }
-    main {
-      max-width: 1100px;
-      margin: 0 auto;
-      padding: 28px 20px 48px;
-    }
-    h1 {
-      font-size: 1.6rem;
-      font-weight: 650;
-      margin: 0 0 8px;
-    }
-    .lead, .hint {
-      color: var(--muted);
-      margin: 0 0 16px;
-      max-width: 62ch;
-    }
-    .hint { font-size: 0.92rem; }
-    .links {
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      height: var(--top-h);
       display: flex;
-      flex-wrap: wrap;
-      gap: 10px 16px;
-      margin: 0 0 20px;
-      font-size: 0.95rem;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 0 14px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--line);
     }
-    .links a { color: var(--accent); }
-    .toolbar {
+    .topbar .brand {
+      font-weight: 650;
+      font-size: 0.95rem;
+      white-space: nowrap;
+    }
+    .topbar .brand span { color: var(--muted); font-weight: 500; }
+    .controls {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin: 0 0 12px;
+      align-items: center;
+      justify-content: flex-end;
     }
-    button {
+    .seg {
+      display: inline-flex;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg);
+    }
+    .seg button {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      padding: 6px 10px;
+      font: inherit;
+      font-size: 0.85rem;
+      cursor: pointer;
+    }
+    .seg button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fff;
+    }
+    html[data-theme="dark"] .seg button[aria-pressed="true"] {
+      color: #0b1220;
+    }
+    main {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+    }
+    #status {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin: 8px 0 0;
+    }
+    #content {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 18px 18px 28px;
+      margin-top: 12px;
+    }
+    #content > :first-child { margin-top: 0; }
+    #content h1 {
+      font-size: 1.55rem;
+      margin: 0 0 10px;
+      line-height: 1.25;
+    }
+    #content h2 {
+      font-size: 1.22rem;
+      margin: 1.6rem 0 0.55rem;
+      padding-top: 0.4rem;
+      border-top: 1px solid var(--line);
+    }
+    #content h2:first-of-type { border-top: 0; padding-top: 0; }
+    #content h3 {
+      font-size: 1.05rem;
+      margin: 1.15rem 0 0.4rem;
+    }
+    #content p, #content li { margin: 0.45rem 0; }
+    #content ul, #content ol { padding-left: 1.25rem; }
+    #content a { color: var(--accent); }
+    #content code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.86em;
+      background: var(--bg);
+      padding: 0.05em 0.35em;
+      border-radius: 4px;
+    }
+    #content pre {
+      overflow: auto;
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px 12px;
+    }
+    #content table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+      margin: 0.6rem 0;
+    }
+    #content th, #content td {
+      border: 1px solid var(--line);
+      padding: 6px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+    #content blockquote {
+      margin: 0.75rem 0;
+      padding: 10px 12px;
+      background: var(--quote);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+    }
+    #content blockquote p { margin: 0.35rem 0; }
+    #content hr {
+      border: 0;
+      border-top: 1px solid var(--line);
+      margin: 1.2rem 0;
+    }
+    .demo-panel {
+      margin: 0.35rem 0 0.9rem;
+      padding: 10px;
+      background: var(--demo-bg);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+    }
+    .demo-panel .demo-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .demo-panel .demo-label {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .demo-panel button, .demo-panel .demo-ext {
       appearance: none;
       border: 1px solid var(--line);
       background: var(--surface);
       color: var(--text);
       border-radius: 8px;
-      padding: 8px 12px;
+      padding: 7px 11px;
       font: inherit;
+      font-size: 0.88rem;
       cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
     }
-    button:hover { border-color: #afb7c0; }
-    button[aria-pressed="true"] {
-      background: var(--accent);
+    .demo-panel button[aria-pressed="true"] {
+      background: var(--accent-soft);
       border-color: var(--accent);
-      color: var(--accent-text);
+      color: var(--accent);
     }
-    .meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin: 0 0 10px;
-      word-break: break-all;
-    }
-    .meta code {
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      font-size: 0.84em;
-    }
-    .frame-wrap {
+    .demo-panel .demo-frame-wrap {
+      display: none;
+      margin-top: 10px;
       border: 1px solid var(--line);
-      border-radius: 10px;
+      border-radius: 8px;
       overflow: hidden;
-      background: var(--surface);
-      min-height: 720px;
-    }
-    iframe {
+      background: #111;
       width: 100%;
-      height: 720px;
+      aspect-ratio: 16 / 10;
+      min-height: 420px;
+      max-height: min(72vh, 820px);
+    }
+    .demo-panel .demo-frame-wrap.is-open { display: block; }
+    .demo-panel iframe {
+      width: 100%;
+      height: 100%;
       border: 0;
       display: block;
       background: #fff;
     }
-    footer {
-      margin-top: 18px;
-      font-size: 0.85rem;
-      color: var(--muted);
+    #content details.faq {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 0.35rem 0.7rem;
+      margin: 0.4rem 0;
+      background: var(--bg);
+    }
+    #content details.faq summary {
+      cursor: pointer;
+      font-weight: 600;
+      padding: 0.35rem 0;
+    }
+    #content details.faq[open] summary { margin-bottom: 0.25rem; }
+    .mobile-only { display: none; }
+    .desktop-only { display: inline-flex; }
+    @media (max-width: 800px) {
+      .desktop-only { display: none !important; }
+      .mobile-only { display: inline-flex !important; }
+      .demo-panel .demo-frame-wrap { display: none !important; }
+      main { padding: 12px 10px 36px; }
+      #content { padding: 14px 12px 22px; }
+      .topbar { padding: 0 10px; }
+      .brand .full { display: none; }
     }
   </style>
 </head>
 <body>
+  <header class="topbar">
+    <div class="brand">Lap <span class="full">· handleiding</span></div>
+    <div class="controls">
+      <div class="seg" role="group" aria-label="Taal">
+        <button type="button" id="lang-nl" aria-pressed="true">NL</button>
+        <button type="button" id="lang-en" aria-pressed="false">EN</button>
+      </div>
+      <div class="seg" role="group" aria-label="Thema">
+        <button type="button" id="theme-light" aria-pressed="true">Light</button>
+        <button type="button" id="theme-dark" aria-pressed="false">Dark</button>
+      </div>
+    </div>
+  </header>
+
   <main>
-    <h1>Lap-demo in een pagina</h1>
-    <p class="lead">
-      Startpagina op de fork om knoppen + iframe te testen (canvas-voorbeeld 2),
-      vóór we dat in de handleidingen zetten. De echte handleidingen blijven op
-      de branches <code>handleiding-nl</code> en <code>guide-en</code>.
-    </p>
-
-    <div class="links">
-      <a href="https://github.com/OPGERUIMD97/lap/tree/handleiding-nl">Handleiding NL</a>
-      <a href="https://github.com/OPGERUIMD97/lap/tree/guide-en">Handleiding EN</a>
-      <a href="https://github.com/julyx10/lap/discussions/639">Discussie #639</a>
-    </div>
-
-    <p class="hint">
-      Deep links gelden alleen bij laden. Elke knop herlaadt de demo in het kader.
-      Op GitHub-README’s mag zo’n iframe niet; hier op Pages wel.
-    </p>
-
-    <div class="toolbar" role="toolbar" aria-label="Demoknoppen">
-      <button type="button" data-hash="panel=albums&amp;lang=nl" aria-pressed="true">Albums</button>
-      <button type="button" data-hash="panel=smart-albums&amp;lang=nl">Slimme albums</button>
-      <button type="button" data-hash="panel=tags&amp;lang=nl">Tags</button>
-      <button type="button" data-hash="panel=people&amp;lang=nl">Personen</button>
-      <button type="button" data-hash="settings=search&amp;lang=nl">Zoekinstellingen</button>
-      <button type="button" data-hash="panel=library&amp;view=duplicates&amp;lang=nl">Duplicaten</button>
-    </div>
-
-    <p class="meta">Actief: <code id="hash-label">#panel=albums&amp;lang=nl</code>
-      · <a id="open-external" href="https://julyx10.github.io/lap/demos/lap/index.html#panel=albums&amp;lang=nl" target="_blank" rel="noopener">open buiten het kader</a>
-    </p>
-
-    <div class="frame-wrap">
-      <iframe
-        id="demo-frame"
-        title="Lap interactieve demo"
-        src="https://julyx10.github.io/lap/demos/lap/index.html#panel=albums&amp;lang=nl"
-      ></iframe>
-    </div>
-
-    <footer>
-      Onofficiële demotest · Mc5 · demo van
-      <a href="https://github.com/julyx10/lap">julyx10/lap</a>
-    </footer>
+    <p id="status">Handleiding laden…</p>
+    <article id="content" hidden></article>
   </main>
 
   <script>
     (function () {
-      var base = "https://julyx10.github.io/lap/demos/lap/index.html";
-      var wrap = document.querySelector(".frame-wrap");
-      var label = document.getElementById("hash-label");
-      var external = document.getElementById("open-external");
-      var buttons = document.querySelectorAll(".toolbar button");
+      var DEMO_BASE = "https://julyx10.github.io/lap/demos/lap/index.html";
+      var SOURCES = {
+        nl: "https://raw.githubusercontent.com/OPGERUIMD97/lap/handleiding-nl/README.md",
+        en: "https://raw.githubusercontent.com/OPGERUIMD97/lap/guide-en/README.md",
+      };
+      var LABELS = {
+        nl: {
+          demo: "Demo",
+          open: "Toon in kader",
+          hide: "Verberg kader",
+          external: "Open demo",
+          mobileNote: "Op een smal scherm opent de demo buiten deze pagina.",
+          loading: "Handleiding laden…",
+          error: "Kon de handleiding niet laden. Probeer later opnieuw of open de README op GitHub.",
+        },
+        en: {
+          demo: "Demo",
+          open: "Show in frame",
+          hide: "Hide frame",
+          external: "Open demo",
+          mobileNote: "On a narrow screen the demo opens outside this page.",
+          loading: "Loading guide…",
+          error: "Could not load the guide. Try again later or open the README on GitHub.",
+        },
+      };
 
-      function setDemo(hash) {
-        // Alleen # wijzigen herlaadt het iframe niet. Nieuw element + unieke
-        // query dwingt een verse start, zodat de demo de hash opnieuw leest.
-        var clean = base + "#" + hash;
-        var load = base + "?t=" + Date.now() + "#" + hash;
-        var frame = document.createElement("iframe");
-        frame.id = "demo-frame";
-        frame.title = "Lap interactieve demo";
-        frame.src = load;
-        wrap.replaceChildren(frame);
-        label.textContent = "#" + hash;
-        external.href = clean;
-        buttons.forEach(function (btn) {
-          btn.setAttribute(
-            "aria-pressed",
-            btn.getAttribute("data-hash") === hash ? "true" : "false"
+      var statusEl = document.getElementById("status");
+      var contentEl = document.getElementById("content");
+      var lang = localStorage.getItem("lap-guide-lang") || "nl";
+      var theme = localStorage.getItem("lap-guide-theme") || "light";
+
+      function isMobile() {
+        return window.matchMedia("(max-width: 800px)").matches;
+      }
+
+      function setTheme(next) {
+        theme = next;
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("lap-guide-theme", next);
+        document.getElementById("theme-light").setAttribute("aria-pressed", next === "light" ? "true" : "false");
+        document.getElementById("theme-dark").setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+      }
+
+      function setLangButtons() {
+        document.getElementById("lang-nl").setAttribute("aria-pressed", lang === "nl" ? "true" : "false");
+        document.getElementById("lang-en").setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+        document.documentElement.lang = lang;
+        document.title = lang === "nl" ? "Handleiding Lap" : "Lap User Guide";
+      }
+
+      function hashFromHref(href) {
+        try {
+          var u = new URL(href, location.href);
+          return (u.hash || "").replace(/^#/, "");
+        } catch (e) {
+          return "";
+        }
+      }
+
+      function withLang(hash, guideLang) {
+        var params = new URLSearchParams(hash || "");
+        params.set("lang", guideLang);
+        return params.toString();
+      }
+
+      function demoUrl(hash, guideLang) {
+        return DEMO_BASE + "#" + withLang(hash, guideLang);
+      }
+
+      function demoLoadUrl(hash, guideLang) {
+        // ?t= forces a real iframe reload; #lang= overrides the demo's localStorage language.
+        return DEMO_BASE + "?t=" + Date.now() + "#" + withLang(hash, guideLang);
+      }
+
+      function labelForHash(hash, guideLang) {
+        var p = new URLSearchParams(hash);
+        var panel = p.get("panel");
+        var settings = p.get("settings");
+        var view = p.get("view");
+        if (guideLang === "nl") {
+          if (panel === "albums") return "Albums";
+          if (panel === "smart-albums") return "Slimme albums";
+          if (panel === "tags") return "Tags";
+          if (panel === "people") return "Personen";
+          if (panel === "library" && view === "duplicates") return "Duplicaten";
+          if (panel === "library") return "Bibliotheek";
+          if (settings === "search") return "Zoekinstellingen";
+          if (view === "duplicates") return "Duplicaten";
+          if (view === "map") return "Kaart";
+          if (view === "filmstrip") return "Filmstrip";
+          return "Demo";
+        }
+        if (panel === "albums") return "Albums";
+        if (panel === "smart-albums") return "Smart albums";
+        if (panel === "tags") return "Tags";
+        if (panel === "people") return "People";
+        if (panel === "library" && view === "duplicates") return "Duplicates";
+        if (panel === "library") return "Library";
+        if (settings === "search") return "Search settings";
+        if (view === "duplicates") return "Duplicates";
+        if (view === "map") return "Map";
+        if (view === "filmstrip") return "Filmstrip";
+        return "Demo";
+      }
+
+      function uniqueHashes(links) {
+        var seen = {};
+        var out = [];
+        links.forEach(function (a) {
+          var hash = hashFromHref(a.href);
+          var key = withLang(hash, lang);
+          if (seen[key]) return;
+          seen[key] = true;
+          out.push({ hash: hash, anchor: a });
+        });
+        return out;
+      }
+
+      function enhanceDemoBlocks() {
+        var t = LABELS[lang];
+        contentEl.querySelectorAll("blockquote").forEach(function (bq) {
+          var links = Array.prototype.slice.call(
+            bq.querySelectorAll('a[href*="julyx10.github.io/lap/demos"]')
           );
+          if (!links.length) return;
+
+          var items = uniqueHashes(links);
+          var panel = document.createElement("div");
+          panel.className = "demo-panel";
+          panel.setAttribute("data-demo-panel", "1");
+
+          var toolbar = document.createElement("div");
+          toolbar.className = "demo-toolbar";
+
+          var label = document.createElement("span");
+          label.className = "demo-label";
+          label.textContent = "🖥️ " + t.demo;
+          toolbar.appendChild(label);
+
+          var frameWrap = document.createElement("div");
+          frameWrap.className = "demo-frame-wrap";
+
+          var activeHash = null;
+
+          function closeFrame() {
+            activeHash = null;
+            frameWrap.classList.remove("is-open");
+            frameWrap.replaceChildren();
+            toolbar.querySelectorAll("button[data-hash]").forEach(function (btn) {
+              btn.setAttribute("aria-pressed", "false");
+              btn.textContent = "🖥️ " + labelForHash(btn.getAttribute("data-hash"), lang);
+            });
+          }
+
+          function openFrame(hash) {
+            activeHash = hash;
+            frameWrap.classList.add("is-open");
+            var iframe = document.createElement("iframe");
+            iframe.title = "Lap demo";
+            iframe.src = demoLoadUrl(hash, lang);
+            iframe.loading = "lazy";
+            frameWrap.replaceChildren(iframe);
+            toolbar.querySelectorAll("button[data-hash]").forEach(function (btn) {
+              var pressed = btn.getAttribute("data-hash") === hash;
+              btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+              btn.textContent =
+                (pressed ? "✓ " : "🖥️ ") + labelForHash(btn.getAttribute("data-hash"), lang);
+            });
+            frameWrap.scrollIntoView({ block: "nearest", behavior: "smooth" });
+          }
+
+          items.forEach(function (item) {
+            var name = labelForHash(item.hash, lang);
+            var clean = demoUrl(item.hash, lang);
+
+            // Desktop: toggle iframe
+            var btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "desktop-only";
+            btn.setAttribute("data-hash", item.hash);
+            btn.textContent = "🖥️ " + name;
+            btn.addEventListener("click", function () {
+              if (isMobile()) {
+                window.open(clean, "_blank", "noopener");
+                return;
+              }
+              if (activeHash === item.hash) closeFrame();
+              else openFrame(item.hash);
+            });
+            toolbar.appendChild(btn);
+
+            // Mobile: external link only
+            var ext = document.createElement("a");
+            ext.className = "demo-ext mobile-only";
+            ext.href = clean;
+            ext.target = "_blank";
+            ext.rel = "noopener noreferrer";
+            ext.textContent = "🖥️ " + name + " · " + t.external;
+            toolbar.appendChild(ext);
+
+            // Rewrite original markdown links so language always matches the guide.
+            item.anchor.href = clean;
+            item.anchor.target = "_blank";
+            item.anchor.rel = "noopener noreferrer";
+          });
+
+          panel.appendChild(toolbar);
+          panel.appendChild(frameWrap);
+          bq.insertAdjacentElement("afterend", panel);
         });
       }
 
-      buttons.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          setDemo(btn.getAttribute("data-hash"));
+      function collapseFaq() {
+        // Turn "**Question?** Answer" paragraphs into <details>, only under chapter 9.
+        var h2s = Array.prototype.slice.call(contentEl.querySelectorAll("h2"));
+        var faqH2 = h2s.find(function (h) {
+          return /^9[\.\s]/.test(h.textContent.trim());
         });
+        if (!faqH2) return;
+
+        var node = faqH2.nextElementSibling;
+        while (node && node.tagName !== "H2") {
+          var next = node.nextElementSibling;
+          if (node.tagName === "P") {
+            var strong = node.querySelector(":scope > strong:first-child");
+            if (strong) {
+              var q = strong.textContent.trim();
+              if (/\?$/.test(q) || /\?$/.test(q.replace(/\s+$/, ""))) {
+                var details = document.createElement("details");
+                details.className = "faq";
+                var summary = document.createElement("summary");
+                summary.textContent = q;
+                details.appendChild(summary);
+                strong.remove();
+                var body = document.createElement("div");
+                body.innerHTML = node.innerHTML.replace(/^\s*/, "");
+                details.appendChild(body);
+                node.replaceWith(details);
+              }
+            }
+          }
+          node = next;
+        }
+      }
+
+      function retargetGuideLinks() {
+        // Replace GitHub branch links to the other language with in-page language flip.
+        contentEl.querySelectorAll("a").forEach(function (a) {
+          var href = a.getAttribute("href") || "";
+          if (/github\.com\/OPGERUIMD97\/lap\/tree\/guide-en/.test(href)) {
+            a.href = "#";
+            a.addEventListener("click", function (e) {
+              e.preventDefault();
+              if (lang !== "en") loadGuide("en");
+            });
+          }
+          if (/github\.com\/OPGERUIMD97\/lap\/tree\/handleiding-nl/.test(href)) {
+            a.href = "#";
+            a.addEventListener("click", function (e) {
+              e.preventDefault();
+              if (lang !== "nl") loadGuide("nl");
+            });
+          }
+        });
+      }
+
+      async function loadGuide(nextLang) {
+        lang = nextLang;
+        localStorage.setItem("lap-guide-lang", lang);
+        setLangButtons();
+        statusEl.hidden = false;
+        statusEl.textContent = LABELS[lang].loading;
+        contentEl.hidden = true;
+        contentEl.innerHTML = "";
+
+        try {
+          var res = await fetch(SOURCES[lang] + "?t=" + Date.now());
+          if (!res.ok) throw new Error(String(res.status));
+          var md = await res.text();
+          if (typeof marked === "undefined") throw new Error("marked missing");
+          marked.setOptions({ gfm: true, breaks: false });
+          contentEl.innerHTML = marked.parse(md);
+          enhanceDemoBlocks();
+          collapseFaq();
+          retargetGuideLinks();
+          contentEl.hidden = false;
+          statusEl.hidden = true;
+          if (location.hash) {
+            var target = document.getElementById(location.hash.slice(1));
+            if (target) target.scrollIntoView();
+          }
+        } catch (err) {
+          statusEl.hidden = false;
+          statusEl.textContent = LABELS[lang].error;
+          console.error(err);
+        }
+      }
+
+      document.getElementById("lang-nl").addEventListener("click", function () {
+        if (lang !== "nl") loadGuide("nl");
       });
+      document.getElementById("lang-en").addEventListener("click", function () {
+        if (lang !== "en") loadGuide("en");
+      });
+      document.getElementById("theme-light").addEventListener("click", function () {
+        setTheme("light");
+      });
+      document.getElementById("theme-dark").addEventListener("click", function () {
+        setTheme("dark");
+      });
+
+      window.addEventListener("resize", function () {
+        if (isMobile()) {
+          document.querySelectorAll(".demo-frame-wrap.is-open").forEach(function (wrap) {
+            wrap.classList.remove("is-open");
+            wrap.replaceChildren();
+          });
+          document.querySelectorAll(".demo-panel button[data-hash]").forEach(function (btn) {
+            btn.setAttribute("aria-pressed", "false");
+            btn.textContent = "🖥️ " + labelForHash(btn.getAttribute("data-hash"), lang);
+          });
+        }
+      });
+
+      setTheme(theme);
+      setLangButtons();
+
+      function boot() {
+        if (typeof marked === "undefined") {
+          setTimeout(boot, 30);
+          return;
+        }
+        loadGuide(lang);
+      }
+      boot();
     })();
   </script>
 </body>
