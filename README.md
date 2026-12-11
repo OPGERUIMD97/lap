@@ -34,7 +34,7 @@ In Lap is een **album** gewoon een map op je computer, externe schijf of NAS. La
 
 ### Taal kiezen
 
-Bij de eerste start kiest Lap automatisch de taal van je computer; staat die op Nederlands, dan start Lap meteen in het Nederlands. Een andere taal kies je op het welkomstscherm, of later via **Instellingen → Algemeen → Taal en regio** (*Settings → General → Language & region*). Daar stel je ook de **Datum- en tijdnotatie** in: **Systeem volgen** (standaard, volgt de regio-instelling van je computer, op Windows ook je eigen datumnotatie) of **App-taal volgen**.
+Bij de eerste start kiest Lap automatisch de taal van je computer; staat die op Nederlands, dan start Lap meteen in het Nederlands. Een andere taal kies je op het welkomstscherm, of later via **Instellingen → Algemeen → Taal en regio** (*Settings → General → Language & region*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=general&lang=nl). Daar stel je ook de **Datum- en tijdnotatie** in: **Systeem volgen** (standaard, volgt de regio-instelling van je computer, op Windows ook je eigen datumnotatie) of **App-taal volgen**.
 
 ### Licht of donker
 
@@ -70,15 +70,15 @@ Na het toevoegen scant Lap het album op de achtergrond, in drie stappen: bestand
 
 | Onderdeel | Wat je ziet |
 | --- | --- |
-| **Bibliotheek** (*Library*) | Alle bestanden, Op deze dag, favorieten, beoordelingen, schiften, onderwerpen |
-| **Albums** | Je albums met hun echte mappenstructuur |
-| **Slimme albums** (*Smart albums*) | Opgeslagen weergaven op basis van regels |
+| **Bibliotheek** (*Library*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&lang=nl) | Alle bestanden, Op deze dag, favorieten, beoordelingen, schiften, onderwerpen |
+| **Albums** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=albums&lang=nl) | Je albums met hun echte mappenstructuur |
+| **Slimme albums** (*Smart albums*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums&lang=nl) | Opgeslagen weergaven op basis van regels |
 | **Zoeken** (*Search*) | Zoeken op tekst en beschrijving |
-| **Kalender** (*Calendar*) | Foto's per jaar, maand en dag |
-| **Tags** | Je tags, als boom met subtags |
-| **Personen** (*People*) | Herkende gezichten, alleen als gezichtsherkenning aanstaat |
-| **Locaties** (*Locations*) | Foto's per plaats, op basis van GPS |
-| **Camera's** (*Cameras*) | Foto's per camera en objectief |
+| **Kalender** (*Calendar*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=calendar&lang=nl) | Foto's per jaar, maand en dag |
+| **Tags** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags&lang=nl) | Je tags, als boom met subtags |
+| **Personen** (*People*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=people&lang=nl) | Herkende gezichten, alleen als gezichtsherkenning aanstaat |
+| **Locaties** (*Locations*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=location&lang=nl) | Foto's per plaats, op basis van GPS |
+| **Camera's** (*Cameras*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=camera&lang=nl) | Foto's per camera en objectief |
 
 Bovenaan de zijbalk staat de naam van je **bibliotheek**, met het aantal bestanden erin. Klik erop om te wisselen of om **Bibliotheken beheren…** te openen. De meeste mensen hebben er maar één nodig.
 
@@ -133,11 +133,11 @@ In de werkbalk boven de miniaturen kun je:
 - **groeperen** op map, dag, maand, jaar, beoordeling, locatie, camera, objectief, bestandstype of schiftstatus;
 - **sorteren** op opnamedatum, aanmaakdatum, wijzigingsdatum, naam, grootte, afmetingen, duur, willekeurig of **Toegevoegd** (de volgorde waarin bestanden aan Lap zijn toegevoegd);
 - de **Selectie** openen (zie Selecteren hieronder);
-- **Duplicaten** en vergelijkbare foto's zoeken (hoofdstuk 6);
-- de **Kaart** tonen;
+- **Duplicaten** en vergelijkbare foto's zoeken (hoofdstuk 6) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&view=duplicates&lang=nl);
+- de **Kaart** tonen [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#view=map&lang=nl);
 - **Info** tonen of verbergen voor het infopaneel rechts.
 
-Miniaturen maak je groter of kleiner met **=** en **-**. Stijl, schaling en labels onder de miniaturen stel je in via **Instellingen → Indeling** (*Layout*). Grote bibliotheken bladeren sinds 0.4.0 een stuk sneller: Lap laadt eerst de miniaturen die in beeld zijn.
+Miniaturen maak je groter of kleiner met **=** en **-**. Stijl, schaling en labels onder de miniaturen stel je in via **Instellingen → Indeling** (*Layout*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=grid&lang=nl). Grote bibliotheken bladeren sinds 0.4.0 een stuk sneller: Lap laadt eerst de miniaturen die in beeld zijn.
 
 Toont een map onder **Albums** geen bestanden terwijl er wel submappen met foto's zijn? Open dan het **⋯**-menu bovenaan **Albums** in de zijbalk en zet **Bestanden uit submappen tonen** aan (*Show files from subfolders*). In hetzelfde menu stel je de **Mapvolgorde** in.
 
@@ -173,7 +173,7 @@ Alleen het pad nodig, bijvoorbeeld om in een ander programma te plakken? Druk op
 2. Met **←** en **→** ga je naar het vorige of volgende bestand, met **Esc** sluit je.
 3. Zoom met **=** en **-** of het muiswiel; **Z** wisselt tussen passend in venster en ware grootte.
 4. Bij een video pauzeert of hervat **spatie** het afspelen.
-5. Start een diavoorstelling met de knop **Diavoorstelling** in de werkbalk van de viewer. Interval en overgang staan bij **Instellingen → Viewer**.
+5. Start een diavoorstelling met de knop **Diavoorstelling** in de werkbalk van de viewer. Interval en overgang staan bij **Instellingen → Viewer** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=image-view&lang=nl).
 6. **F11** (Mac: **⌃⌘F**) schakelt volledig scherm in of uit. Ook dan zie je labels met de belangrijkste gegevens, zoals sterren en favoriet.
 
 Houd **Ctrl** of **Shift** ingedrukt tijdens het dubbelklikken om een apart venster te openen. Live Photos en Motion Photos hebben een label *LIVE* of *MOTION* en spelen hun beweging af. Als je de muis boven een knop houdt, zie je ook de sneltoets ervan.
@@ -192,7 +192,7 @@ Druk op **I** om het infopaneel (**Informatie**) te tonen of te verbergen. Het i
 
 ### Kaart
 
-1. Klik in de werkbalk op **Kaart** (*Map*). De kaart toont de foto's en video's met locatie uit de huidige weergave, inclusief je filters.
+1. Klik in de werkbalk op **Kaart** (*Map*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#view=map&lang=nl). De kaart toont de foto's en video's met locatie uit de huidige weergave, inclusief je filters.
 2. Klik op een groep om de foto's van die plek te bekijken.
 3. Wissel tussen **Standaard**, **Satelliet** en **Hittekaart**.
 
@@ -204,7 +204,7 @@ Zet **Instellingen → Viewer → Scherpteraster in de navigator** aan. De navig
 
 ### RAW-foto's
 
-Lap kan van een RAW-bestand het **ingesloten voorbeeld** van de camera tonen (snel) of de RAW zelf **renderen** (nauwkeuriger). De instellingen staan bij **Instellingen → RAW**:
+Lap kan van een RAW-bestand het **ingesloten voorbeeld** van de camera tonen (snel) of de RAW zelf **renderen** (nauwkeuriger). De instellingen staan bij **Instellingen → RAW** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=raw&lang=nl):
 
 | Instelling | Keuzes |
 | --- | --- |
@@ -218,7 +218,7 @@ Met **RAW-paren groeperen** aan gedraagt een paar zich overal als één foto: bi
 
 ### Handige sneltoetsen
 
-Alle sneltoetsen staan in **Instellingen → Sneltoetsen** (*Shortcuts*). Sinds 0.4.0 werken ze op de letter die op de toets staat, dus ook op een AZERTY-, Dvorak- of Colemak-toetsenbord. Een aantal sneltoetsen is in 0.4.0 veranderd; die zijn in de tabel **vet** gezet.
+Alle sneltoetsen staan in **Instellingen → Sneltoetsen** (*Shortcuts*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=shortcuts&lang=nl). Sinds 0.4.0 werken ze op de letter die op de toets staat, dus ook op een AZERTY-, Dvorak- of Colemak-toetsenbord. Een aantal sneltoetsen is in 0.4.0 veranderd; die zijn in de tabel **vet** gezet.
 
 | Actie | Toets | Op een Mac |
 | --- | --- | --- |
@@ -277,7 +277,7 @@ Hiermee ga je snel door een fotoserie en bepaal je wat je bewaart.
 
 1. Selecteer een of meer bestanden en druk op **T** (of rechtsklik → **Tags…**).
 2. Vink bestaande tags aan of typ een nieuwe naam. Met **Alleen geselecteerde tags tonen** zie je in een lange lijst alleen wat al is aangevinkt.
-3. Bekijk je tags onder **Tags** in de zijbalk.
+3. Bekijk je tags onder **Tags** in de zijbalk [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags&lang=nl).
 
 Sinds 0.4.0 staan tags in een **boom** in plaats van in groepen. Een tag kan subtags hebben, bijvoorbeeld *Familie → Opa en oma* of *Vakanties → 2025 → Frankrijk*.
 
@@ -312,7 +312,7 @@ Andere volgorde? Open het **⋯**-menu bovenaan **Collecties**, kies **Volgorde 
 
 Een slim album is een opgeslagen zoekopdracht die zichzelf bijwerkt, bijvoorbeeld *5 sterren, dit jaar gemaakt, met GPS*.
 
-1. Open **Slimme albums** in de zijbalk en klik op **+** (**Nieuw slim album**).
+1. Open **Slimme albums** in de zijbalk [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums&lang=nl) en klik op **+** (**Nieuw slim album**).
 2. Geef een naam en kies of bestanden aan **Alle regels** of **Een van de regels** moeten voldoen.
 3. Voeg regels toe met **Regel toevoegen**: **Mapnaam**, **Bestandsnaam**, bestandstype, beoordeling, favoriet, schiften, datums, grootte, afmetingen, oriëntatie, GPS, tag, persoon, album, collectie, camera, objectief of locatie. Bij lange lijsten (tags, personen, camera's, objectieven…) typ je in het vak **Filteren…** om snel de juiste waarde te vinden.
 4. Stel eventueel **Groeperen**, **Sorteren** en **Volgorde** in en sla op.
@@ -365,7 +365,7 @@ Tip: beschrijf bij **Zoeken** wat er op de foto te zien is, zoals `people cyclin
 
 Het standaardmodel begrijpt **alleen Engels**. Zo zoek je in het Nederlands of een van de 50+ andere talen:
 
-1. Open **Instellingen → Zoeken** (*Settings → Search*).
+1. Open **Instellingen → Zoeken** (*Settings → Search*) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=search&lang=nl).
 2. Kies bij **Kies model** voor **Meertalig** (*Multilingual*).
 3. Bevestig de download; dat is eenmalig een paar honderd megabyte. Valt je verbinding weg of sluit je Lap, dan gaat de download later verder waar hij gebleven was.
 4. Start Lap opnieuw zodra het model klaar is.
@@ -382,8 +382,8 @@ Selecteer een foto en druk op **S** (of rechtsklik → **Verwante foto's zoeken*
 
 Gezichtsherkenning staat **standaard uit** en is nog in bèta.
 
-1. Open **Instellingen → Zoeken** en zet onder **Personen zoeken** de optie **Gezichtsherkenning inschakelen** aan (*People search → Enable face recognition*). **Personen** verschijnt nu in de zijbalk.
-2. Open **Personen**, klik bovenaan op het **⋯**-menu en kies **Gezichten indexeren** (*Index faces*). Bij grote bibliotheken duurt dat even; je kunt gewoon doorwerken.
+1. Open **Instellingen → Zoeken** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=search&lang=nl) en zet onder **Personen zoeken** de optie **Gezichtsherkenning inschakelen** aan (*People search → Enable face recognition*). **Personen** verschijnt nu in de zijbalk.
+2. Open **Personen** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=people&lang=nl), klik bovenaan op het **⋯**-menu en kies **Gezichten indexeren** (*Index faces*). Bij grote bibliotheken duurt dat even; je kunt gewoon doorwerken.
 3. Klik op een persoon om zijn of haar foto's te zien. Via het **⋯**-menu bij een persoon geef je een naam.
 
 Worden verschillende mensen samengevoegd, of één persoon over meerdere groepen verdeeld? Pas dan **Groeperingsdrempel** aan onder **Personen zoeken** en begin opnieuw met **Index resetten** en daarna **Gezichten indexeren**.
@@ -415,7 +415,7 @@ De twee helften van een RAW+JPEG-paar worden nooit als elkaars duplicaat behande
 
 ### Duplicaten opruimen
 
-1. Open de weergave en klik in de werkbalk op **Duplicaten**.
+1. Open de weergave en klik in de werkbalk op **Duplicaten** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&view=duplicates&lang=nl).
 2. Blijf op het tabblad **Duplicaten** en wacht tot de scan klaar is. Je ziet de duplicaatsets en hoeveel ruimte **vrij te maken** is.
 3. Klik op een set. In elke set is één bestand gemarkeerd als **Behouden** (het slotje), volgens je bewaarregels.
 4. Liever een andere kopie? Klik op het slotje bij dat bestand. Met **Vergelijken** zie je de kopieën naast elkaar.
@@ -445,7 +445,7 @@ Overschrijven kan niet ongedaan worden gemaakt. Twijfel je, sla dan op als nieuw
 
 ### Openen in een ander programma
 
-1. Kies bij **Instellingen → Geavanceerd → Externe apps** een programma voor **Foto openen in** en **Video openen in**. Via **Externe apps beheren** voeg je er meer toe en kies je een standaard.
+1. Kies bij **Instellingen → Geavanceerd → Externe apps** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=advanced&lang=nl) een programma voor **Foto openen in** en **Video openen in**. Via **Externe apps beheren** voeg je er meer toe en kies je een standaard.
 2. Selecteer een of meer bestanden en druk op **Ctrl+Shift+E** (Mac: **⇧⌘E**), of rechtsklik → **Openen in externe app…**.
 
 Worden miniatuur of gegevens niet bijgewerkt nadat je een bestand in een ander programma hebt bewerkt? Klik er met rechts op en kies **Bestandsinfo vernieuwen**. Dat werkt ook voor meerdere geselecteerde bestanden tegelijk.
@@ -488,7 +488,7 @@ Je foto's en video's blijven altijd gewone bestanden in hun eigen mappen. Daarna
 
 Lap leest bij elke scan en vernieuwing de metadata die al in je bestanden zit (EXIF en IPTC) en in XMP-sidecars ernaast: favorieten, sterren, tags, schiftmarkeringen, GPS, opnamedatum, titel, koptekst, beschrijving, maker en copyright. Staat iets zowel in het bestand als in de sidecar, dan wint de sidecar. Wat je zelf in Lap hebt aangepast, blijft behouden.
 
-Dit staat standaard aan. Je zet het uit bij **Instellingen → Metagegevens → Metagegevens importeren → Uit EXIF, IPTC en XMP**.
+Dit staat standaard aan. Je zet het uit bij **Instellingen → Metagegevens → Metagegevens importeren → Uit EXIF, IPTC en XMP** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=metadata&lang=nl).
 
 Dat betekent:
 
@@ -498,7 +498,7 @@ Dat betekent:
 
 ### Back-up maken
 
-1. Open **Instellingen → Geavanceerd** en klik onder **Onderhoud bibliotheekgegevens** op **Back-up**.
+1. Open **Instellingen → Geavanceerd** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=advanced&lang=nl) en klik onder **Onderhoud bibliotheekgegevens** op **Back-up**.
 2. Kies de bibliotheken en bewaar het ZIP-bestand, bijvoorbeeld op je back-upschijf of NAS.
 
 Terugzetten gaat via **Terugzetten** op dezelfde plek. Bibliotheken met een bestaande naam worden hernoemd; bestaande gegevens worden niet overschreven.
@@ -640,7 +640,7 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 ### Kom je er niet uit?
 
-Zoek in de [bestaande issues](https://github.com/julyx10/lap/issues) of maak een nieuwe aan (in het Engels). Vermeld je besturingssysteem, je Lap-versie (**Instellingen → Over**) en de stappen om het probleem na te doen.
+Zoek in de [bestaande issues](https://github.com/julyx10/lap/issues) of maak een nieuwe aan (in het Engels). Vermeld je besturingssysteem, je Lap-versie (**Instellingen → Over** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=about&lang=nl)) en de stappen om het probleem na te doen.
 
 ---
 
