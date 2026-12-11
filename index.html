@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Lap-handleiding — demotest</title>
+  <style>
+    :root {
+      --bg: #f4f5f7;
+      --surface: #ffffff;
+      --text: #1b1f24;
+      --muted: #5b6570;
+      --line: #d8dde3;
+      --accent: #1f6feb;
+      --accent-text: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 20px 48px;
+    }
+    h1 {
+      font-size: 1.6rem;
+      font-weight: 650;
+      margin: 0 0 8px;
+    }
+    .lead, .hint {
+      color: var(--muted);
+      margin: 0 0 16px;
+      max-width: 62ch;
+    }
+    .hint { font-size: 0.92rem; }
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+      margin: 0 0 20px;
+      font-size: 0.95rem;
+    }
+    .links a { color: var(--accent); }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0 0 12px;
+    }
+    button {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 8px 12px;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:hover { border-color: #afb7c0; }
+    button[aria-pressed="true"] {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 0 0 10px;
+      word-break: break-all;
+    }
+    .meta code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.84em;
+    }
+    .frame-wrap {
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--surface);
+      min-height: 720px;
+    }
+    iframe {
+      width: 100%;
+      height: 720px;
+      border: 0;
+      display: block;
+      background: #fff;
+    }
+    footer {
+      margin-top: 18px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Lap-demo in een pagina</h1>
+    <p class="lead">
+      Startpagina op de fork om knoppen + iframe te testen (canvas-voorbeeld 2),
+      vóór we dat in de handleidingen zetten. De echte handleidingen blijven op
+      de branches <code>handleiding-nl</code> en <code>guide-en</code>.
+    </p>
+
+    <div class="links">
+      <a href="https://github.com/OPGERUIMD97/lap/tree/handleiding-nl">Handleiding NL</a>
+      <a href="https://github.com/OPGERUIMD97/lap/tree/guide-en">Handleiding EN</a>
+      <a href="https://github.com/julyx10/lap/discussions/639">Discussie #639</a>
+    </div>
+
+    <p class="hint">
+      Deep links gelden alleen bij laden. Elke knop herlaadt de demo in het kader.
+      Op GitHub-README’s mag zo’n iframe niet; hier op Pages wel.
+    </p>
+
+    <div class="toolbar" role="toolbar" aria-label="Demoknoppen">
+      <button type="button" data-hash="panel=albums&amp;lang=nl" aria-pressed="true">Albums</button>
+      <button type="button" data-hash="panel=smart-albums&amp;lang=nl">Slimme albums</button>
+      <button type="button" data-hash="panel=tags&amp;lang=nl">Tags</button>
+      <button type="button" data-hash="panel=people&amp;lang=nl">Personen</button>
+      <button type="button" data-hash="settings=search&amp;lang=nl">Zoekinstellingen</button>
+      <button type="button" data-hash="panel=library&amp;view=duplicates&amp;lang=nl">Duplicaten</button>
+    </div>
+
+    <p class="meta">Actief: <code id="hash-label">#panel=albums&amp;lang=nl</code>
+      · <a id="open-external" href="https://julyx10.github.io/lap/demos/lap/index.html#panel=albums&amp;lang=nl" target="_blank" rel="noopener">open buiten het kader</a>
+    </p>
+
+    <div class="frame-wrap">
+      <iframe
+        id="demo-frame"
+        title="Lap interactieve demo"
+        src="https://julyx10.github.io/lap/demos/lap/index.html#panel=albums&amp;lang=nl"
+      ></iframe>
+    </div>
+
+    <footer>
+      Onofficiële demotest · Mc5 · demo van
+      <a href="https://github.com/julyx10/lap">julyx10/lap</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var base = "https://julyx10.github.io/lap/demos/lap/index.html";
+      var frame = document.getElementById("demo-frame");
+      var label = document.getElementById("hash-label");
+      var external = document.getElementById("open-external");
+      var buttons = document.querySelectorAll(".toolbar button");
+
+      function setDemo(hash) {
+        var url = base + "#" + hash;
+        // Herladen verplicht: de demo leest de hash alleen bij start.
+        frame.src = url;
+        label.textContent = "#" + hash;
+        external.href = url;
+        buttons.forEach(function (btn) {
+          btn.setAttribute(
+            "aria-pressed",
+            btn.getAttribute("data-hash") === hash ? "true" : "false"
+          );
+        });
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          setDemo(btn.getAttribute("data-hash"));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
