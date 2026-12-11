@@ -91,9 +91,13 @@
       color: #0b1220;
     }
     main {
-      max-width: min(1400px, 96vw);
-      margin: 0 auto;
-      padding: 16px 18px 48px;
+      width: 100%;
+      max-width: none;
+      margin: 0;
+      padding: 16px 28px 48px;
+    }
+    @media (min-width: 1100px) {
+      main { padding-left: 40px; padding-right: 40px; }
     }
     #status {
       color: var(--muted);
@@ -252,7 +256,7 @@
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">Lap <span class="full">· handleiding</span></div>
+    <div class="brand">Lap <span class="full">· handleiding</span> <span class="full" style="opacity:0.55;font-weight:500">· v3</span></div>
     <div class="controls">
       <div class="seg" role="group" aria-label="Taal">
         <button type="button" id="lang-nl" aria-pressed="true">NL</button>
