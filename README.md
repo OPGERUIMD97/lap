@@ -60,7 +60,7 @@ Albums mogen elkaar niet overlappen. Heb je `Afbeeldingen` als album, dan kun je
 
 ### Lap laten scannen
 
-Na het toevoegen scant Lap het album op de achtergrond, in drie stappen: bestanden zoeken, miniaturen maken en zoeken voorbereiden. Alles gebeurt op je eigen computer. Lap leest daarbij ook de metadata die al in je bestanden of in XMP-sidecars staat, zoals sterren, tags en beschrijvingen uit een ander fotoprogramma (zie hoofdstuk 8).
+Na het toevoegen scant Lap het album op de achtergrond, in drie stappen: bestanden zoeken, miniaturen maken en zoeken voorbereiden. Alles gebeurt op je eigen computer. Lap leest daarbij ook de metadata die al in je bestanden of in XMP-sidecars staat, zoals sterren, tags en beschrijvingen uit een ander fotoprogramma ([zie hoofdstuk 8](#metadata-van-andere-programmas)).
 
 - Je kunt meteen beginnen met bladeren. De eerste scan van een groot album kan even duren; daarna verwerkt Lap alleen wijzigingen.
 - Pauzeren of hervatten: klik met rechts op het album en kies **Scannen pauzeren** of **Album scannen** (*Pause scanning / Scan album*).
@@ -119,7 +119,7 @@ Lap kopieert de bestanden met hun originele naam en slaat bestanden over waarvan
 
 ### D. Foto's op een nieuwe plek
 
-Staan de foto's in een map die nog bij geen enkel album hoort, bijvoorbeeld op een nieuwe schijf? Voeg die map dan toe als **Nieuw album** (zie hoofdstuk 1).
+Staan de foto's in een map die nog bij geen enkel album hoort, bijvoorbeeld op een nieuwe schijf? Voeg die map dan toe als **Nieuw album** ([zie hoofdstuk 1](#je-eerste-album-toevoegen)).
 
 ## 3. Bladeren en bekijken
 
@@ -187,7 +187,7 @@ Houd **Ctrl** of **Shift** ingedrukt tijdens het dubbelklikken om een apart vens
 Druk op **I** om het infopaneel (**Informatie**) te tonen of te verbergen. Het is ingedeeld in blokken, zoals **Organisatie** (sterren, tags, titel, beschrijving, maker, copyright), **Bestand**, **Opname** (camera, objectief en **Belichting**), **Locatie** en **Overige informatie** (de oorspronkelijke metadata uit het bestand). Klik op een camera, objectief of plaats om alle foto's te zien die dat delen.
 
 - Bepaal zelf wat je ziet via **Velden aanpassen**: kies bij **Zichtbare velden** voor **Standaard**, **Alles tonen** of **Aangepast**, en zet eventueel **Lege velden automatisch verbergen** aan.
-- Druk op **M** (of klik op **Metadata bewerken**) om titel, koptekst, beschrijving, maker en copyright in te vullen. Zie hoofdstuk 4.
+- Druk op **M** (of klik op **Metadata bewerken**) om titel, koptekst, beschrijving, maker en copyright in te vullen. [Zie hoofdstuk 4](#beschrijving-titel-en-andere-metadata).
 - Bij een video klik je op **Miniatuur wijzigen** om een ander beeld uit de video als miniatuur te gebruiken; klik nog eens voor het volgende beeld.
 
 ### Kaart
@@ -214,7 +214,7 @@ Lap kan van een RAW-bestand het **ingesloten voorbeeld** van de camera tonen (sn
 
 In de viewer wissel je per foto van voorbeeldmodus via het RAW-label of met **Alt+R** (Mac: **⌥R**), of toon je de gekoppelde JPEG/HEIC. Bij inzoomen rendert Lap de RAW op volle resolutie.
 
-Met **RAW-paren groeperen** aan gedraagt een paar zich overal als één foto: bij bladeren, selecteren, importeren, slepen, kopiëren en bij duplicaten. Bij verwijderen kies je wat er weg moet (zie hoofdstuk 4).
+Met **RAW-paren groeperen** aan gedraagt een paar zich overal als één foto: bij bladeren, selecteren, importeren, slepen, kopiëren en bij duplicaten. Bij verwijderen kies je wat er weg moet ([zie hoofdstuk 4](#bestanden-hernoemen-verplaatsen-en-verwijderen)).
 
 ### Handige sneltoetsen
 
@@ -255,7 +255,7 @@ Let op bij oude gewoontes: **C** (opmerking) bestaat niet meer, gebruik **M** vo
 
 > **Probeer het in de [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums&lang=nl):** die opent **Slimme albums** met de voorbeelden *Five-star photos* en *Favorite photos*; maak er zelf een met **+**. Selecteer een paar foto's en gebruik het **Selectie**-paneel voor favorieten, sterren, tags en collecties; druk op **M** om een foto een titel te geven. De [tagboom](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags&lang=nl) en **Wijzig naam** werken ook. Wijzigingen blijven alleen in je browser bewaard.
 
-Alles in dit hoofdstuk — favorieten, sterren, schiften, tags, beschrijvingen, collecties en slimme albums — bewaart Lap in zijn eigen bibliotheek. Favorieten, sterren, schiftmarkeringen, tags en beschrijvingen kun je daarnaast zelf naar XMP-sidecars schrijven, zodat andere programma's ze ook zien (zie hoofdstuk 7 en 8).
+Alles in dit hoofdstuk — favorieten, sterren, schiften, tags, beschrijvingen, collecties en slimme albums — bewaart Lap in zijn eigen bibliotheek. Favorieten, sterren, schiftmarkeringen, tags en beschrijvingen kun je daarnaast zelf naar XMP-sidecars schrijven, zodat andere programma's ze ook zien ([zie hoofdstuk 7](#metadata-opslaan-in-xmp) en [8](#8-bibliotheekgegevens-en-back-ups)).
 
 ### Favorieten en sterren
 
@@ -558,9 +558,9 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 ### Foto's en albums
 
-**Ik heb foto's toegevoegd, maar ze verschijnen niet.** Klik op **Vernieuwen** of kies met rechts op het album **Album scannen**. Voor een nieuwe submap: rechtsklik op de bovenliggende map → **Mappen vernieuwen**. Zie hoofdstuk 2.
+**Ik heb foto's toegevoegd, maar ze verschijnen niet.** Klik op **Vernieuwen** of kies met rechts op het album **Album scannen**. Voor een nieuwe submap: rechtsklik op de bovenliggende map → **Mappen vernieuwen**. [Zie hoofdstuk 2](#2-fotos-later-toevoegen).
 
-**Moet ik voor nieuwe foto's steeds een nieuw album maken?** Nee, alleen voor foto's op een compleet nieuwe plek. Zie hoofdstuk 2 voor de andere manieren.
+**Moet ik voor nieuwe foto's steeds een nieuw album maken?** Nee, alleen voor foto's op een compleet nieuwe plek. [Zie hoofdstuk 2](#2-fotos-later-toevoegen) voor de andere manieren.
 
 **Ik kan een map niet als album toevoegen.** Albums mogen elkaar niet overlappen. Bekijk de map binnen het album waar hij al in zit.
 
@@ -570,11 +570,11 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 **De scan is onderbroken.** Kies bij de volgende start **Doorgaan**. Blijft één bestand vastlopen, kies dan **Dit bestand overslaan en doorgaan**.
 
-**Mijn album op een externe schijf of NAS is niet bereikbaar.** Je kunt gewoon blijven bladeren door de opgeslagen miniaturen. Voor bewerken, slepen en andere acties met het origineel koppel je de schijf opnieuw, met dezelfde stationsletter of koppeling. Zie hoofdstuk 8.
+**Mijn album op een externe schijf of NAS is niet bereikbaar.** Je kunt gewoon blijven bladeren door de opgeslagen miniaturen. Voor bewerken, slepen en andere acties met het origineel koppel je de schijf opnieuw, met dezelfde stationsletter of koppeling. [Zie hoofdstuk 8](#externe-schijven-en-nas).
 
 **Een album staat als ontbrekend, terwijl de foto's er nog zijn.** Controleer of de schijf is aangesloten met dezelfde stationsletter of koppeling. Is de map verplaatst of hernoemd, dan kun je het album nog niet opnieuw koppelen: verwijder het album en voeg de map opnieuw toe. Tags, sterren en beschrijvingen die alleen in Lap stonden, kunnen daarbij verloren gaan. Schrijf ze daarom regelmatig weg met **Metadata opslaan in XMP**: bij het opnieuw toevoegen leest Lap ze weer in.
 
-**Kan ik foto's gebruiken die alleen online in iCloud of OneDrive staan?** Ja, sinds 0.4.0 toont Lap ze met het label **Alleen online beschikbaar**, zonder ze te downloaden. Om ze te openen, te bewerken of te slepen moet je ze eerst in je cloud-app downloaden. Bij het zoeken naar duplicaten slaat Lap ze over. Zie hoofdstuk 8.
+**Kan ik foto's gebruiken die alleen online in iCloud of OneDrive staan?** Ja, sinds 0.4.0 toont Lap ze met het label **Alleen online beschikbaar**, zonder ze te downloaden. Om ze te openen, te bewerken of te slepen moet je ze eerst in je cloud-app downloaden. Bij het zoeken naar duplicaten slaat Lap ze over. [Zie hoofdstuk 8](#bestanden-in-icloud-of-onedrive).
 
 **Kan ik Lap vanaf een USB-stick op verschillende computers gebruiken?** Nog niet. Lap bewaart volledige paden, dus een bibliotheek verhuist niet mee naar een andere computer of stationsletter.
 
@@ -586,9 +586,9 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 **Bijsnijden of bewerken van een foto mislukt.** Vaak past de inhoud van het bestand niet bij de extensie, bijvoorbeeld een PNG die als `.jpg` is opgeslagen. Werk bij naar 0.4.1: Lap herkent dan het echte formaat.
 
-**Ik wil alleen de JPEG van een RAW-paar weggooien.** Druk op **Delete** en kies **Alleen JPEG / HEIC**. Zie hoofdstuk 4.
+**Ik wil alleen de JPEG van een RAW-paar weggooien.** Druk op **Delete** en kies **Alleen JPEG / HEIC**. [Zie hoofdstuk 4](#bestanden-hernoemen-verplaatsen-en-verwijderen).
 
-**Hoe zie ik RAW en JPEG van dezelfde foto als één item?** Zet **Instellingen → RAW → RAW-paren groeperen** aan. Zie hoofdstuk 3.
+**Hoe zie ik RAW en JPEG van dezelfde foto als één item?** Zet **Instellingen → RAW → RAW-paren groeperen** aan. [Zie hoofdstuk 3](#raw-fotos).
 
 **Sneltoetsen doen niets of iets anders op mijn AZERTY-toetsenbord.** Werk bij naar 0.4.0: sneltoetsen volgen nu de letter op de toets. Let op: een paar sneltoetsen zijn veranderd, zoals **Ctrl+E** voor bewerken en **Z** voor zoomen (zie de tabel in hoofdstuk 3).
 
@@ -604,19 +604,19 @@ Deze vragen komen uit de [GitHub-issues](https://github.com/julyx10/lap/issues) 
 
 ### Tags en gegevens
 
-**Andere programma's zien mijn tags en sterren niet.** Die staan in de bibliotheek van Lap. Selecteer de foto's en kies rechtsklik → **Metadata opslaan in XMP**. Zie hoofdstuk 7.
+**Andere programma's zien mijn tags en sterren niet.** Die staan in de bibliotheek van Lap. Selecteer de foto's en kies rechtsklik → **Metadata opslaan in XMP**. [Zie hoofdstuk 7](#metadata-opslaan-in-xmp).
 
 **Mijn tags en sterren uit een ander programma verschijnen niet in Lap.** Controleer of **Instellingen → Metagegevens → Uit EXIF, IPTC en XMP** aanstaat en kies **Album scannen**. Na een update naar 0.4.0 leest Lap alle bestanden één keer opnieuw in; dat kan bij een grote bibliotheek even duren.
 
-**Kan Lap foto's automatisch taggen?** Nee, Lap maakt zelf geen tags. Foto's zonder tags vind je wel via **Onderwerpen**, **Personen** en zoeken op beschrijving. Zie hoofdstuk 5.
+**Kan Lap foto's automatisch taggen?** Nee, Lap maakt zelf geen tags. Foto's zonder tags vind je wel via **Onderwerpen**, **Personen** en zoeken op beschrijving. [Zie hoofdstuk 5](#5-zoeken-en-personen).
 
-**Waar zijn mijn taggroepen gebleven?** Sinds 0.4.0 staan tags in een boom met subtags. Zie hoofdstuk 4.
+**Waar zijn mijn taggroepen gebleven?** Sinds 0.4.0 staan tags in een boom met subtags. [Zie hoofdstuk 4](#tags).
 
 **Waar is de opmerking (C) gebleven?** Die heet nu **Beschrijving**: rechtsklik → **Beschrijving…** of **M** voor **Metadata bewerken**.
 
-**Kan ik een metadata-sjabloon gebruiken voor maker en copyright?** Nee. Selecteer de foto's en druk op **M**. Alleen de velden die je invult, worden aangepast. **Naamsvermelding**, **Bron**, **Gebruiksvoorwaarden** en **Copyright-URL** kun je in Lap niet bewerken. Zie hoofdstuk 4.
+**Kan ik een metadata-sjabloon gebruiken voor maker en copyright?** Nee. Selecteer de foto's en druk op **M**. Alleen de velden die je invult, worden aangepast. **Naamsvermelding**, **Bron**, **Gebruiksvoorwaarden** en **Copyright-URL** kun je in Lap niet bewerken. [Zie hoofdstuk 4](#beschrijving-titel-en-andere-metadata).
 
-**Waar is Ongebruikte cache opschonen gebleven?** Sinds 0.4.1 staat het niet meer in **Bibliotheken beheren**, maar bij **Instellingen → Geavanceerd → Miniaturencache** (nog als **Clean unused cache**). Zie hoofdstuk 8.
+**Waar is Ongebruikte cache opschonen gebleven?** Sinds 0.4.1 staat het niet meer in **Bibliotheken beheren**, maar bij **Instellingen → Geavanceerd → Miniaturencache** (nog als **Clean unused cache**). [Zie hoofdstuk 8](#ongebruikte-miniaturen-opruimen).
 
 **Ik heb een eigen opslaglocatie gekozen, maar de oude map bestaat nog.** Sinds versie 0.3.3 meldt Lap na het verplaatsen welke oude bestanden niet konden worden verwijderd. Controleer eerst of Lap goed werkt met de nieuwe locatie en maak een back-up. Verwijder de genoemde oude bestanden pas daarna, met Lap afgesloten.
 
