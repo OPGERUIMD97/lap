@@ -337,117 +337,117 @@
         var panel = p.get("panel");
         var settings = p.get("settings");
         var view = p.get("view");
-        if (guideLang === "nl") {
-          if (panel === "albums") return "Albums";
-          if (panel === "smart-albums") return "Slimme albums";
-          if (panel === "tags") return "Tags";
-          if (panel === "people") return "Personen";
-          if (panel === "library" && view === "duplicates") return "Duplicaten";
-          if (panel === "library") return "Bibliotheek";
-          if (settings === "search") return "Zoekinstellingen";
-          if (view === "duplicates") return "Duplicaten";
-          if (view === "map") return "Kaart";
-          if (view === "filmstrip") return "Filmstrip";
-          return "Demo";
-        }
+        var nl = guideLang === "nl";
+        if (panel === "library" && view === "duplicates") return nl ? "Duplicaten" : "Duplicates";
+        if (panel === "library") return nl ? "Bibliotheek" : "Library";
         if (panel === "albums") return "Albums";
-        if (panel === "smart-albums") return "Smart albums";
+        if (panel === "smart-albums") return nl ? "Slimme albums" : "Smart albums";
+        if (panel === "calendar") return nl ? "Kalender" : "Calendar";
         if (panel === "tags") return "Tags";
-        if (panel === "people") return "People";
-        if (panel === "library" && view === "duplicates") return "Duplicates";
-        if (panel === "library") return "Library";
-        if (settings === "search") return "Search settings";
-        if (view === "duplicates") return "Duplicates";
-        if (view === "map") return "Map";
+        if (panel === "people") return nl ? "Personen" : "People";
+        if (panel === "location") return nl ? "Locaties" : "Locations";
+        if (panel === "camera") return nl ? "Camera's" : "Cameras";
+        if (settings === "general") return nl ? "Algemeen" : "General";
+        if (settings === "grid") return nl ? "Indeling" : "Layout";
+        if (settings === "image-view") return "Viewer";
+        if (settings === "raw") return "RAW";
+        if (settings === "metadata") return nl ? "Metagegevens" : "Metadata";
+        if (settings === "search") return nl ? "Zoeken" : "Search";
+        if (settings === "advanced") return nl ? "Geavanceerd" : "Advanced";
+        if (settings === "shortcuts") return nl ? "Sneltoetsen" : "Shortcuts";
+        if (settings === "about") return nl ? "Over" : "About";
+        if (view === "duplicates") return nl ? "Duplicaten" : "Duplicates";
+        if (view === "map") return nl ? "Kaart" : "Map";
         if (view === "filmstrip") return "Filmstrip";
         return "Demo";
       }
 
-      function uniqueHashes(links) {
-        var seen = {};
-        var out = [];
-        links.forEach(function (a) {
-          var hash = hashFromHref(a.href);
-          var key = withLang(hash, lang);
-          if (seen[key]) return;
-          seen[key] = true;
-          out.push({ hash: hash, anchor: a });
-        });
-        return out;
-      }
-
       function enhanceDemoBlocks() {
         var t = LABELS[lang];
-        contentEl.querySelectorAll("blockquote").forEach(function (bq) {
-          var links = Array.prototype.slice.call(
-            bq.querySelectorAll('a[href*="julyx10.github.io/lap/demos"]')
-          );
-          if (!links.length) return;
+        var links = Array.prototype.slice.call(
+          contentEl.querySelectorAll('a[href*="julyx10.github.io/lap/demos"]')
+        );
+        if (!links.length) return;
 
-          var items = uniqueHashes(links);
-          var frameWrap = document.createElement("div");
-          frameWrap.className = "demo-frame-wrap";
-          frameWrap.setAttribute("data-demo-panel", "1");
+        var frameWrap = document.createElement("div");
+        frameWrap.className = "demo-frame-wrap";
+        frameWrap.setAttribute("data-demo-panel", "1");
 
-          var activeHash = null;
-          var buttons = [];
+        var activeHash = null;
+        var buttons = [];
 
-          function setButtonLabel(btn, pressed) {
-            var name = labelForHash(btn.getAttribute("data-hash"), lang);
-            btn.textContent = (pressed ? "✓ " : "🖥️ ") + name;
-            btn.setAttribute("aria-pressed", pressed ? "true" : "false");
-          }
+        function setButtonLabel(btn, pressed) {
+          var name = labelForHash(btn.getAttribute("data-hash"), lang);
+          btn.textContent = (pressed ? "✓ " : "🖥️ ") + name;
+          btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+        }
 
-          function closeFrame() {
-            activeHash = null;
-            frameWrap.classList.remove("is-open");
-            frameWrap.replaceChildren();
-            buttons.forEach(function (btn) {
-              setButtonLabel(btn, false);
-            });
-          }
-
-          function openFrame(hash) {
-            activeHash = hash;
-            frameWrap.classList.add("is-open");
-            var iframe = document.createElement("iframe");
-            iframe.title = "Lap demo";
-            iframe.src = demoLoadUrl(hash, lang);
-            iframe.loading = "lazy";
-            frameWrap.replaceChildren(iframe);
-            buttons.forEach(function (btn) {
-              setButtonLabel(btn, btn.getAttribute("data-hash") === hash);
-            });
-            frameWrap.scrollIntoView({ block: "nearest", behavior: "smooth" });
-          }
-
-          items.forEach(function (item) {
-            var clean = demoUrl(item.hash, lang);
-            var btn = document.createElement("button");
-            btn.type = "button";
-            btn.className = "demo-inline";
-            btn.setAttribute("data-hash", item.hash);
+        function closeFrame() {
+          activeHash = null;
+          frameWrap.classList.remove("is-open");
+          frameWrap.replaceChildren();
+          buttons.forEach(function (btn) {
             setButtonLabel(btn, false);
-            btn.title =
-              lang === "nl"
-                ? "Toon dit paneel in de demo hieronder"
-                : "Show this panel in the demo below";
-            btn.addEventListener("click", function () {
-              if (isMobile()) {
-                window.open(clean, "_blank", "noopener");
-                return;
-              }
-              if (activeHash === item.hash) closeFrame();
-              else openFrame(item.hash);
-            });
-            item.anchor.replaceWith(btn);
-            buttons.push(btn);
           });
+        }
 
-          // Clear external source link at the end of the callout.
+        function hostFor(btn) {
+          var host = btn.closest("blockquote, li, p, table");
+          return host || btn.parentElement;
+        }
+
+        function openFrame(hash, btn) {
+          activeHash = hash;
+          var host = hostFor(btn);
+          if (host && frameWrap.previousElementSibling !== host) {
+            host.insertAdjacentElement("afterend", frameWrap);
+          }
+          frameWrap.classList.add("is-open");
+          var iframe = document.createElement("iframe");
+          iframe.title = "Lap demo";
+          iframe.src = demoLoadUrl(hash, lang);
+          iframe.loading = "lazy";
+          frameWrap.replaceChildren(iframe);
+          buttons.forEach(function (b) {
+            setButtonLabel(b, b.getAttribute("data-hash") === hash);
+          });
+          frameWrap.scrollIntoView({ block: "nearest", behavior: "smooth" });
+        }
+
+        links.forEach(function (anchor) {
+          var hash = hashFromHref(anchor.href);
+          var clean = demoUrl(hash, lang);
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "demo-inline";
+          btn.setAttribute("data-hash", hash);
+          setButtonLabel(btn, false);
+          btn.title =
+            lang === "nl"
+              ? "Toon dit in de demo hieronder"
+              : "Show this in the demo below";
+          btn.addEventListener("click", function () {
+            if (isMobile()) {
+              window.open(clean, "_blank", "noopener");
+              return;
+            }
+            if (activeHash === hash && frameWrap.classList.contains("is-open") && hostFor(btn) === frameWrap.previousElementSibling) {
+              closeFrame();
+            } else {
+              openFrame(hash, btn);
+            }
+          });
+          anchor.replaceWith(btn);
+          buttons.push(btn);
+        });
+
+        // Only the chapter callouts get an explicit link to julyx10's site.
+        contentEl.querySelectorAll("blockquote").forEach(function (bq) {
+          var firstBtn = bq.querySelector("button.demo-inline[data-hash]");
+          if (!firstBtn || bq.querySelector("a.demo-source")) return;
           var source = document.createElement("a");
           source.className = "demo-source";
-          source.href = demoUrl(items[0].hash, lang);
+          source.href = demoUrl(firstBtn.getAttribute("data-hash"), lang);
           source.target = "_blank";
           source.rel = "noopener noreferrer";
           source.title =
@@ -459,12 +459,9 @@
           host.className = "demo-source-host";
           host.textContent = t.sourceHost;
           source.appendChild(host);
-
           var lastP = bq.querySelector("p:last-of-type") || bq;
           lastP.appendChild(document.createTextNode(" "));
           lastP.appendChild(source);
-
-          bq.insertAdjacentElement("afterend", frameWrap);
         });
       }
 
