@@ -149,17 +149,23 @@
   <script>
     (function () {
       var base = "https://julyx10.github.io/lap/demos/lap/index.html";
-      var frame = document.getElementById("demo-frame");
+      var wrap = document.querySelector(".frame-wrap");
       var label = document.getElementById("hash-label");
       var external = document.getElementById("open-external");
       var buttons = document.querySelectorAll(".toolbar button");
 
       function setDemo(hash) {
-        var url = base + "#" + hash;
-        // Herladen verplicht: de demo leest de hash alleen bij start.
-        frame.src = url;
+        // Alleen # wijzigen herlaadt het iframe niet. Nieuw element + unieke
+        // query dwingt een verse start, zodat de demo de hash opnieuw leest.
+        var clean = base + "#" + hash;
+        var load = base + "?t=" + Date.now() + "#" + hash;
+        var frame = document.createElement("iframe");
+        frame.id = "demo-frame";
+        frame.title = "Lap interactieve demo";
+        frame.src = load;
+        wrap.replaceChildren(frame);
         label.textContent = "#" + hash;
-        external.href = url;
+        external.href = clean;
         buttons.forEach(function (btn) {
           btn.setAttribute(
             "aria-pressed",
