@@ -251,8 +251,9 @@
         <button type="button" id="lang-en" aria-pressed="false">EN</button>
       </div>
       <div class="seg" role="group" aria-label="Thema">
-        <button type="button" id="theme-light" aria-pressed="true">Light</button>
+        <button type="button" id="theme-light" aria-pressed="false">Light</button>
         <button type="button" id="theme-dark" aria-pressed="false">Dark</button>
+        <button type="button" id="theme-system" aria-pressed="true">System</button>
       </div>
     </div>
   </header>
@@ -286,19 +287,43 @@
 
       var statusEl = document.getElementById("status");
       var contentEl = document.getElementById("content");
-      var lang = localStorage.getItem("lap-guide-lang") || "nl";
-      var theme = localStorage.getItem("lap-guide-theme") || "light";
+
+      function browserLang() {
+        var codes = [];
+        if (Array.isArray(navigator.languages)) codes = codes.concat(navigator.languages);
+        if (navigator.language) codes.push(navigator.language);
+        for (var i = 0; i < codes.length; i++) {
+          var code = String(codes[i] || "").toLowerCase();
+          if (code === "nl" || code.indexOf("nl-") === 0) return "nl";
+          if (code === "en" || code.indexOf("en-") === 0) return "en";
+        }
+        return "en";
+      }
+
+      var lang = localStorage.getItem("lap-guide-lang") || browserLang();
+      var theme = localStorage.getItem("lap-guide-theme") || "system";
+      var systemDark = window.matchMedia("(prefers-color-scheme: dark)");
 
       function isMobile() {
         return window.matchMedia("(max-width: 800px)").matches;
       }
 
+      function resolvedTheme() {
+        if (theme === "system") return systemDark.matches ? "dark" : "light";
+        return theme === "dark" ? "dark" : "light";
+      }
+
+      function applyTheme() {
+        document.documentElement.setAttribute("data-theme", resolvedTheme());
+        document.getElementById("theme-light").setAttribute("aria-pressed", theme === "light" ? "true" : "false");
+        document.getElementById("theme-dark").setAttribute("aria-pressed", theme === "dark" ? "true" : "false");
+        document.getElementById("theme-system").setAttribute("aria-pressed", theme === "system" ? "true" : "false");
+      }
+
       function setTheme(next) {
-        theme = next;
-        document.documentElement.setAttribute("data-theme", next);
-        localStorage.setItem("lap-guide-theme", next);
-        document.getElementById("theme-light").setAttribute("aria-pressed", next === "light" ? "true" : "false");
-        document.getElementById("theme-dark").setAttribute("aria-pressed", next === "dark" ? "true" : "false");
+        theme = next === "dark" || next === "light" || next === "system" ? next : "system";
+        localStorage.setItem("lap-guide-theme", theme);
+        applyTheme();
       }
 
       function setLangButtons() {
@@ -614,6 +639,18 @@
       document.getElementById("theme-dark").addEventListener("click", function () {
         setTheme("dark");
       });
+      document.getElementById("theme-system").addEventListener("click", function () {
+        setTheme("system");
+      });
+      if (systemDark.addEventListener) {
+        systemDark.addEventListener("change", function () {
+          if (theme === "system") applyTheme();
+        });
+      } else if (systemDark.addListener) {
+        systemDark.addListener(function () {
+          if (theme === "system") applyTheme();
+        });
+      }
 
       window.addEventListener("resize", function () {
         if (isMobile()) {
