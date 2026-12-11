@@ -106,6 +106,9 @@
       margin-top: 12px;
     }
     #content > :first-child { margin-top: 0; }
+    #content h1, #content h2, #content h3, #content h4 {
+      scroll-margin-top: calc(var(--top-h) + 12px);
+    }
     #content h1 {
       font-size: 1.55rem;
       margin: 0 0 10px;
@@ -481,7 +484,8 @@
       }
 
       function collapseFaq() {
-        // Turn "**Question?** Answer" paragraphs into <details>, only under chapter 9.
+        // All FAQ items are "**Lead.** Answer" (question mark or period). Collapse every
+        // such paragraph under chapter 9, not only those ending with "?".
         var h2s = Array.prototype.slice.call(contentEl.querySelectorAll("h2"));
         var faqH2 = h2s.find(function (h) {
           return /^9[\.\s]/.test(h.textContent.trim());
@@ -492,16 +496,19 @@
         while (node && node.tagName !== "H2") {
           var next = node.nextElementSibling;
           if (node.tagName === "P") {
-            var strong = node.querySelector(":scope > strong:first-child");
-            if (strong) {
-              var q = strong.textContent.trim();
-              if (/\?$/.test(q) || /\?$/.test(q.replace(/\s+$/, ""))) {
+            var first = node.firstChild;
+            while (first && first.nodeType === 3 && !first.textContent.trim()) {
+              first = first.nextSibling;
+            }
+            if (first && first.nodeType === 1 && first.tagName === "STRONG") {
+              var q = first.textContent.trim();
+              if (q) {
                 var details = document.createElement("details");
                 details.className = "faq";
                 var summary = document.createElement("summary");
                 summary.textContent = q;
                 details.appendChild(summary);
-                strong.remove();
+                first.remove();
                 var body = document.createElement("div");
                 body.innerHTML = node.innerHTML.replace(/^\s*/, "");
                 details.appendChild(body);
@@ -511,6 +518,52 @@
           }
           node = next;
         }
+      }
+
+      // Same rules as GitHub heading anchors used in the README table of contents.
+      function githubSlug(text) {
+        return text
+          .trim()
+          .toLowerCase()
+          .replace(/[^\p{L}\p{N}\s-]/gu, "")
+          .replace(/\s+/g, "-");
+      }
+
+      function assignHeadingIds() {
+        var used = {};
+        contentEl.querySelectorAll("h1, h2, h3, h4, h5, h6").forEach(function (heading) {
+          var base = githubSlug(heading.textContent || "");
+          if (!base) return;
+          var id = base;
+          var n = 1;
+          while (used[id] || document.getElementById(id)) {
+            id = base + "-" + n;
+            n += 1;
+          }
+          used[id] = true;
+          heading.id = id;
+        });
+      }
+
+      function scrollToId(id) {
+        if (!id) return false;
+        var target = document.getElementById(id);
+        if (!target) return false;
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+        return true;
+      }
+
+      function wireInPageLinks() {
+        contentEl.querySelectorAll('a[href^="#"]').forEach(function (a) {
+          a.addEventListener("click", function (e) {
+            var id = (a.getAttribute("href") || "").slice(1);
+            if (!id) return;
+            if (scrollToId(decodeURIComponent(id))) {
+              e.preventDefault();
+              history.pushState(null, "", "#" + id);
+            }
+          });
+        });
       }
 
       function retargetGuideLinks() {
@@ -550,14 +603,15 @@
           if (typeof marked === "undefined") throw new Error("marked missing");
           marked.setOptions({ gfm: true, breaks: false });
           contentEl.innerHTML = marked.parse(md);
+          assignHeadingIds();
           enhanceDemoBlocks();
           collapseFaq();
           retargetGuideLinks();
+          wireInPageLinks();
           contentEl.hidden = false;
           statusEl.hidden = true;
           if (location.hash) {
-            var target = document.getElementById(location.hash.slice(1));
-            if (target) target.scrollIntoView();
+            scrollToId(decodeURIComponent(location.hash.slice(1)));
           }
         } catch (err) {
           statusEl.hidden = false;
