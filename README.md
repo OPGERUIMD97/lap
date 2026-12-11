@@ -60,7 +60,7 @@ Albums can't overlap. If `Pictures` is an album, you can't add `Pictures/2024` s
 
 ### Letting Lap scan
 
-After you add an album, Lap scans it in the background in three steps: finding files, generating thumbnails and preparing search. Everything happens on your own computer. Lap also reads metadata that is already in your files or in XMP sidecars, such as ratings, tags and descriptions from another photo program (see chapter 8).
+After you add an album, Lap scans it in the background in three steps: finding files, generating thumbnails and preparing search. Everything happens on your own computer. Lap also reads metadata that is already in your files or in XMP sidecars, such as ratings, tags and descriptions from another photo program ([see chapter 8](#metadata-from-other-programs)).
 
 - You can start browsing right away. The first scan of a large album can take a while; after that, Lap only processes changes.
 - Pause or resume: right-click the album and choose **Pause scanning** or **Scan album**.
@@ -119,7 +119,7 @@ Lap copies the files with their original names and skips files whose content is 
 
 ### D. Photos in a new location
 
-Are the photos in a folder that doesn't belong to any album yet, for example on a new drive? Then add that folder as a **New album** (see chapter 1).
+Are the photos in a folder that doesn't belong to any album yet, for example on a new drive? Then add that folder as a **New album** ([see chapter 1](#adding-your-first-album)).
 
 ## 3. Browsing and viewing
 
@@ -187,7 +187,7 @@ Hold **Ctrl** or **Shift** while double-clicking to open a separate window. Live
 Press **I** to show or hide the info panel (**Information**). It is divided into blocks, such as **Organization** (rating, tags, title, description, creator, copyright), **File**, **Capture** (camera, lens and **Exposure**), **Location** and **Other Details** (the original metadata from the file). Click a camera, lens or place to see all photos that share it.
 
 - Choose what you see with **Customize fields**: under **Visible fields**, choose **Default**, **Show all** or **Custom**, and optionally turn on **Automatically hide empty fields**.
-- Press **M** (or click **Edit metadata**) to fill in title, headline, description, creator and copyright. See chapter 4.
+- Press **M** (or click **Edit metadata**) to fill in title, headline, description, creator and copyright. [See chapter 4](#description-title-and-other-metadata).
 - For a video, click **Change thumbnail** to use a different frame of the video as its thumbnail; click again for the next frame.
 
 ### Map
@@ -214,7 +214,7 @@ For a RAW file, Lap can show the camera's **embedded preview** (fast) or **rende
 
 In the viewer, switch the preview mode per photo with the RAW label or **Alt+R** (Mac: **⌥R**), or show the paired JPEG/HEIC. When you zoom in, Lap renders the RAW at full resolution.
 
-With **Group RAW Pairs** on, a pair behaves as one photo everywhere: when browsing, selecting, importing, dragging, copying and finding duplicates. When deleting, you choose what to remove (see chapter 4).
+With **Group RAW Pairs** on, a pair behaves as one photo everywhere: when browsing, selecting, importing, dragging, copying and finding duplicates. When deleting, you choose what to remove ([see chapter 4](#renaming-moving-and-deleting-files)).
 
 ### Useful keyboard shortcuts
 
@@ -255,7 +255,7 @@ Watch out for old habits: **C** (comment) no longer exists; use **M** for the de
 
 > **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums):** it opens **Smart albums** with the samples *Five-star photos* and *Favorite photos*; make your own with **+**. Select a few photos and use the **Selection** panel for favorites, ratings, tags and collections; press **M** to give a photo a title. The [tag tree](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags) and **Rename…** work too. Changes are only kept in your browser.
 
-Everything in this chapter — favorites, ratings, culling, tags, descriptions, collections and smart albums — is stored by Lap in its own library. You can also write favorites, ratings, culling marks, tags and descriptions to XMP sidecars yourself, so other programs can see them too (see chapters 7 and 8).
+Everything in this chapter — favorites, ratings, culling, tags, descriptions, collections and smart albums — is stored by Lap in its own library. You can also write favorites, ratings, culling marks, tags and descriptions to XMP sidecars yourself, so other programs can see them too ([see chapter 7](#saving-metadata-to-xmp) and [8](#8-library-data-and-backups)).
 
 ### Favorites and ratings
 
@@ -558,9 +558,9 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 ### Photos and albums
 
-**I added photos, but they don't show up.** Click **Refresh**, or right-click the album and choose **Scan album**. For a new subfolder: right-click the parent folder → **Refresh folders**. See chapter 2.
+**I added photos, but they don't show up.** Click **Refresh**, or right-click the album and choose **Scan album**. For a new subfolder: right-click the parent folder → **Refresh folders**. [See chapter 2](#2-adding-photos-later).
 
-**Do I need to create a new album for new photos every time?** No, only for photos in a completely new location. See chapter 2 for the other ways.
+**Do I need to create a new album for new photos every time?** No, only for photos in a completely new location. [See chapter 2](#2-adding-photos-later) for the other ways.
 
 **I can't add a folder as an album.** Albums can't overlap. Browse the folder inside the album it already belongs to.
 
@@ -570,11 +570,11 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 **The scan was interrupted.** Choose **Continue** on the next launch. If one file keeps getting stuck, choose **Skip this file and continue**.
 
-**My album on an external drive or NAS isn't reachable.** You can keep browsing the stored thumbnails. For editing, dragging and other actions on the original, reconnect the drive with the same drive letter or mount point. See chapter 8.
+**My album on an external drive or NAS isn't reachable.** You can keep browsing the stored thumbnails. For editing, dragging and other actions on the original, reconnect the drive with the same drive letter or mount point. [See chapter 8](#external-drives-and-nas).
 
 **An album shows as missing, but the photos are still there.** Check that the drive is connected with the same drive letter or mount point. If the folder was moved or renamed, you can't relink the album yet: remove the album and add the folder again. Tags, ratings and descriptions that were only stored in Lap may be lost. So write them out regularly with **Save Metadata to XMP**: when you add the folder again, Lap reads them back in.
 
-**Can I use photos that are only stored online in iCloud or OneDrive?** Yes. Since 0.4.0, Lap shows them with the label **Available online only**, without downloading them. To open, edit or drag them, download them in your cloud app first. When finding duplicates, Lap skips them. See chapter 8.
+**Can I use photos that are only stored online in iCloud or OneDrive?** Yes. Since 0.4.0, Lap shows them with the label **Available online only**, without downloading them. To open, edit or drag them, download them in your cloud app first. When finding duplicates, Lap skips them. [See chapter 8](#files-in-icloud-or-onedrive).
 
 **Can I run Lap from a USB stick on different computers?** Not yet. Lap stores full paths, so a library doesn't move along to another computer or drive letter.
 
@@ -586,9 +586,9 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 **Cropping or editing a photo fails.** Often the file's content doesn't match its extension, for example a PNG saved as `.jpg`. Update to 0.4.1: Lap then recognizes the real format.
 
-**I only want to throw away the JPEG of a RAW pair.** Press **Delete** and choose **JPEG / HEIC only**. See chapter 4.
+**I only want to throw away the JPEG of a RAW pair.** Press **Delete** and choose **JPEG / HEIC only**. [See chapter 4](#renaming-moving-and-deleting-files).
 
-**How do I see the RAW and JPEG of the same photo as one item?** Turn on **Settings → RAW → Group RAW Pairs**. See chapter 3.
+**How do I see the RAW and JPEG of the same photo as one item?** Turn on **Settings → RAW → Group RAW Pairs**. [See chapter 3](#raw-photos).
 
 **Shortcuts do nothing, or something else, on my AZERTY keyboard.** Update to 0.4.0: shortcuts now follow the letter on the key. Note that a few shortcuts have changed, such as **Ctrl+E** for editing and **Z** for zooming (see the table in chapter 3).
 
@@ -604,19 +604,19 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 ### Tags and data
 
-**Other programs don't see my tags and ratings.** They are stored in Lap's library. Select the photos and choose right-click → **Save Metadata to XMP**. See chapter 7.
+**Other programs don't see my tags and ratings.** They are stored in Lap's library. Select the photos and choose right-click → **Save Metadata to XMP**. [See chapter 7](#saving-metadata-to-xmp).
 
 **My tags and ratings from another program don't appear in Lap.** Check that **Settings → Metadata → From EXIF, IPTC and XMP** is on and choose **Scan album**. After updating to 0.4.0, Lap re-reads all files once; with a large library this can take a while.
 
-**Can Lap tag photos automatically?** No, Lap doesn't create tags by itself. You can still find untagged photos with **Subjects**, **People** and searching by description. See chapter 5.
+**Can Lap tag photos automatically?** No, Lap doesn't create tags by itself. You can still find untagged photos with **Subjects**, **People** and searching by description. [See chapter 5](#5-search-and-people).
 
-**Where did my tag groups go?** Since 0.4.0, tags are arranged in a tree with child tags. See chapter 4.
+**Where did my tag groups go?** Since 0.4.0, tags are arranged in a tree with child tags. [See chapter 4](#tags).
 
 **Where did the comment (C) go?** It is now called **Description**: right-click → **Description…**, or **M** for **Edit metadata**.
 
-**Can I use a metadata template for creator and copyright?** No. Select the photos and press **M**. Only the fields you fill in are changed. You cannot edit **Credit**, **Source**, **Usage terms** or **Copyright URL** in Lap. See chapter 4.
+**Can I use a metadata template for creator and copyright?** No. Select the photos and press **M**. Only the fields you fill in are changed. You cannot edit **Credit**, **Source**, **Usage terms** or **Copyright URL** in Lap. [See chapter 4](#description-title-and-other-metadata).
 
-**Where did "Clean unused cache" go?** Since 0.4.1 it is no longer in **Manage libraries**, but under **Settings → Advanced → Thumbnail cache**. See chapter 8.
+**Where did "Clean unused cache" go?** Since 0.4.1 it is no longer in **Manage libraries**, but under **Settings → Advanced → Thumbnail cache**. [See chapter 8](#cleaning-up-unused-thumbnails).
 
 **I chose a custom storage location, but the old folder still exists.** Since version 0.3.3, Lap tells you after moving which old files couldn't be removed. First check that Lap works properly with the new location and make a backup. Only then delete the old files it listed, with Lap closed.
 
