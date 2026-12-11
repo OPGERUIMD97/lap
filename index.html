@@ -167,49 +167,46 @@
       border-top: 1px solid var(--line);
       margin: 1.2rem 0;
     }
-    .demo-panel {
-      margin: 0.35rem 0 0.9rem;
-      padding: 10px;
-      background: var(--demo-bg);
-      border: 1px solid var(--line);
-      border-radius: 10px;
-    }
-    .demo-panel .demo-toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-    .demo-panel .demo-label {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-right: 4px;
-    }
-    .demo-panel button, .demo-panel .demo-ext {
+    #content button.demo-inline,
+    #content a.demo-source {
       appearance: none;
       border: 1px solid var(--line);
       background: var(--surface);
       color: var(--text);
       border-radius: 8px;
-      padding: 7px 11px;
+      padding: 3px 9px;
+      margin: 0 2px;
       font: inherit;
       font-size: 0.88rem;
+      font-weight: 600;
       cursor: pointer;
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 5px;
+      vertical-align: baseline;
+      line-height: 1.35;
+      box-shadow: 0 1px 0 rgba(0, 0, 0, 0.04);
     }
-    .demo-panel button[aria-pressed="true"] {
+    #content button.demo-inline[aria-pressed="true"] {
       background: var(--accent-soft);
       border-color: var(--accent);
       color: var(--accent);
     }
-    .demo-panel .demo-frame-wrap {
+    #content a.demo-source {
+      color: var(--accent);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    #content a.demo-source .demo-source-host {
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .demo-frame-wrap {
       display: none;
-      margin-top: 10px;
+      margin: 0.35rem 0 0.9rem;
       border: 1px solid var(--line);
-      border-radius: 8px;
+      border-radius: 10px;
       overflow: hidden;
       background: #111;
       width: 100%;
@@ -217,8 +214,8 @@
       min-height: 420px;
       max-height: min(72vh, 820px);
     }
-    .demo-panel .demo-frame-wrap.is-open { display: block; }
-    .demo-panel iframe {
+    .demo-frame-wrap.is-open { display: block; }
+    .demo-frame-wrap iframe {
       width: 100%;
       height: 100%;
       border: 0;
@@ -238,12 +235,8 @@
       padding: 0.35rem 0;
     }
     #content details.faq[open] summary { margin-bottom: 0.25rem; }
-    .mobile-only { display: none; }
-    .desktop-only { display: inline-flex; }
     @media (max-width: 800px) {
-      .desktop-only { display: none !important; }
-      .mobile-only { display: inline-flex !important; }
-      .demo-panel .demo-frame-wrap { display: none !important; }
+      .demo-frame-wrap { display: none !important; }
       main { padding: 12px 10px 36px; }
       #content { padding: 14px 12px 22px; }
       .topbar { padding: 0 10px; }
@@ -278,20 +271,14 @@
       };
       var LABELS = {
         nl: {
-          demo: "Demo",
-          open: "Toon in kader",
-          hide: "Verberg kader",
-          external: "Open demo",
-          mobileNote: "Op een smal scherm opent de demo buiten deze pagina.",
+          source: "Open bron-demo",
+          sourceHost: "julyx10.github.io",
           loading: "Handleiding laden…",
           error: "Kon de handleiding niet laden. Probeer later opnieuw of open de README op GitHub.",
         },
         en: {
-          demo: "Demo",
-          open: "Show in frame",
-          hide: "Hide frame",
-          external: "Open demo",
-          mobileNote: "On a narrow screen the demo opens outside this page.",
+          source: "Open source demo",
+          sourceHost: "julyx10.github.io",
           loading: "Loading guide…",
           error: "Could not load the guide. Try again later or open the README on GitHub.",
         },
@@ -398,30 +385,25 @@
           if (!links.length) return;
 
           var items = uniqueHashes(links);
-          var panel = document.createElement("div");
-          panel.className = "demo-panel";
-          panel.setAttribute("data-demo-panel", "1");
-
-          var toolbar = document.createElement("div");
-          toolbar.className = "demo-toolbar";
-
-          var label = document.createElement("span");
-          label.className = "demo-label";
-          label.textContent = "🖥️ " + t.demo;
-          toolbar.appendChild(label);
-
           var frameWrap = document.createElement("div");
           frameWrap.className = "demo-frame-wrap";
+          frameWrap.setAttribute("data-demo-panel", "1");
 
           var activeHash = null;
+          var buttons = [];
+
+          function setButtonLabel(btn, pressed) {
+            var name = labelForHash(btn.getAttribute("data-hash"), lang);
+            btn.textContent = (pressed ? "✓ " : "🖥️ ") + name;
+            btn.setAttribute("aria-pressed", pressed ? "true" : "false");
+          }
 
           function closeFrame() {
             activeHash = null;
             frameWrap.classList.remove("is-open");
             frameWrap.replaceChildren();
-            toolbar.querySelectorAll("button[data-hash]").forEach(function (btn) {
-              btn.setAttribute("aria-pressed", "false");
-              btn.textContent = "🖥️ " + labelForHash(btn.getAttribute("data-hash"), lang);
+            buttons.forEach(function (btn) {
+              setButtonLabel(btn, false);
             });
           }
 
@@ -433,25 +415,23 @@
             iframe.src = demoLoadUrl(hash, lang);
             iframe.loading = "lazy";
             frameWrap.replaceChildren(iframe);
-            toolbar.querySelectorAll("button[data-hash]").forEach(function (btn) {
-              var pressed = btn.getAttribute("data-hash") === hash;
-              btn.setAttribute("aria-pressed", pressed ? "true" : "false");
-              btn.textContent =
-                (pressed ? "✓ " : "🖥️ ") + labelForHash(btn.getAttribute("data-hash"), lang);
+            buttons.forEach(function (btn) {
+              setButtonLabel(btn, btn.getAttribute("data-hash") === hash);
             });
             frameWrap.scrollIntoView({ block: "nearest", behavior: "smooth" });
           }
 
           items.forEach(function (item) {
-            var name = labelForHash(item.hash, lang);
             var clean = demoUrl(item.hash, lang);
-
-            // Desktop: toggle iframe
             var btn = document.createElement("button");
             btn.type = "button";
-            btn.className = "desktop-only";
+            btn.className = "demo-inline";
             btn.setAttribute("data-hash", item.hash);
-            btn.textContent = "🖥️ " + name;
+            setButtonLabel(btn, false);
+            btn.title =
+              lang === "nl"
+                ? "Toon dit paneel in de demo hieronder"
+                : "Show this panel in the demo below";
             btn.addEventListener("click", function () {
               if (isMobile()) {
                 window.open(clean, "_blank", "noopener");
@@ -460,26 +440,31 @@
               if (activeHash === item.hash) closeFrame();
               else openFrame(item.hash);
             });
-            toolbar.appendChild(btn);
-
-            // Mobile: external link only
-            var ext = document.createElement("a");
-            ext.className = "demo-ext mobile-only";
-            ext.href = clean;
-            ext.target = "_blank";
-            ext.rel = "noopener noreferrer";
-            ext.textContent = "🖥️ " + name + " · " + t.external;
-            toolbar.appendChild(ext);
-
-            // Rewrite original markdown links so language always matches the guide.
-            item.anchor.href = clean;
-            item.anchor.target = "_blank";
-            item.anchor.rel = "noopener noreferrer";
+            item.anchor.replaceWith(btn);
+            buttons.push(btn);
           });
 
-          panel.appendChild(toolbar);
-          panel.appendChild(frameWrap);
-          bq.insertAdjacentElement("afterend", panel);
+          // Clear external source link at the end of the callout.
+          var source = document.createElement("a");
+          source.className = "demo-source";
+          source.href = demoUrl(items[0].hash, lang);
+          source.target = "_blank";
+          source.rel = "noopener noreferrer";
+          source.title =
+            lang === "nl"
+              ? "Opent de officiële demo op de site van julyx10"
+              : "Opens the official demo on julyx10's site";
+          source.appendChild(document.createTextNode("🖥️ " + t.source + " · "));
+          var host = document.createElement("span");
+          host.className = "demo-source-host";
+          host.textContent = t.sourceHost;
+          source.appendChild(host);
+
+          var lastP = bq.querySelector("p:last-of-type") || bq;
+          lastP.appendChild(document.createTextNode(" "));
+          lastP.appendChild(source);
+
+          bq.insertAdjacentElement("afterend", frameWrap);
         });
       }
 
@@ -639,7 +624,7 @@
             wrap.classList.remove("is-open");
             wrap.replaceChildren();
           });
-          document.querySelectorAll(".demo-panel button[data-hash]").forEach(function (btn) {
+          document.querySelectorAll("button.demo-inline[data-hash]").forEach(function (btn) {
             btn.setAttribute("aria-pressed", "false");
             btn.textContent = "🖥️ " + labelForHash(btn.getAttribute("data-hash"), lang);
           });
