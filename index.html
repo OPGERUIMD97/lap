@@ -266,9 +266,9 @@
   <script>
     (function () {
       var DEMO_BASE = "https://julyx10.github.io/lap/demos/lap/index.html";
-      var SOURCES = {
-        nl: "https://raw.githubusercontent.com/OPGERUIMD97/lap/handleiding-nl/README.md",
-        en: "https://raw.githubusercontent.com/OPGERUIMD97/lap/guide-en/README.md",
+      var BRANCHES = {
+        nl: "handleiding-nl",
+        en: "guide-en",
       };
       var LABELS = {
         nl: {
@@ -604,7 +604,25 @@
         contentEl.innerHTML = "";
 
         try {
-          var res = await fetch(SOURCES[lang] + "?t=" + Date.now());
+          // Resolve tip SHA so we bypass GitHub raw's branch CDN cache (query strings are ignored).
+          var branch = BRANCHES[lang];
+          var sha = null;
+          try {
+            var metaRes = await fetch(
+              "https://api.github.com/repos/OPGERUIMD97/lap/commits/" +
+                encodeURIComponent(branch) +
+                "?per_page=1"
+            );
+            if (metaRes.ok) {
+              var meta = await metaRes.json();
+              sha = meta.sha || (meta[0] && meta[0].sha) || null;
+            }
+          } catch (e) {}
+          var res = await fetch(
+            sha
+              ? "https://raw.githubusercontent.com/OPGERUIMD97/lap/" + sha + "/README.md"
+              : "https://cdn.jsdelivr.net/gh/OPGERUIMD97/lap@" + branch + "/README.md"
+          );
           if (!res.ok) throw new Error(String(res.status));
           var md = await res.text();
           if (typeof marked === "undefined") throw new Error("marked missing");
