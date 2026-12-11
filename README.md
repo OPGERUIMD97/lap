@@ -4,7 +4,7 @@
 >
 > 🇳🇱 [Nederlandse versie](https://github.com/OPGERUIMD97/lap/tree/handleiding-nl)
 >
-> 🖥️ Try Lap without installing it: [interactive demo](https://julyx10.github.io/lap/demos/lap/index.html). It runs in your browser with sample photos; **Reset samples** starts over.
+> 🖥️ Try Lap without installing it: [interactive demo](https://julyx10.github.io/lap/demos/lap/index.html). It runs in your browser with sample photos; **Reset samples** starts over. Some chapters below link straight to the matching panel; if you only change the part after `#` in an open tab, reload the page.
 >
 > Download Lap: [latest release](https://github.com/julyx10/lap/releases/latest) · Questions or bugs in Lap: [Lap issues](https://github.com/julyx10/lap/issues) · [Lap Q&A](https://github.com/julyx10/lap/discussions)
 
@@ -123,7 +123,7 @@ Are the photos in a folder that doesn't belong to any album yet, for example on 
 
 ## 3. Browsing and viewing
 
-> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html):** open the sample album under **Albums**, try the filter, group and sort options in the toolbar, open a photo with **Space** and browse with **←** and **→**, and press **I** for the info panel (try **Customize fields**).
+> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=albums):** it opens **Albums**. Open the sample album, try the filter, group and sort options in the toolbar, open a photo with **Space** and browse with **←** and **→**, and press **I** for the info panel (try **Customize fields**).
 
 ### The thumbnail grid
 
@@ -253,7 +253,7 @@ Watch out for old habits: **C** (comment) no longer exists; use **M** for the de
 
 ## 4. Organizing
 
-> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html):** select a few photos and use the **Selection** panel for favorites, ratings, tags and collections; press **M** to give a photo a title; open **Smart albums** for the sample albums *Five-star photos* and *Favorite photos*, or make your own with **+**. The tag tree and **Rename…** work too. Changes are only kept in your browser.
+> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums):** it opens **Smart albums** with the samples *Five-star photos* and *Favorite photos*; make your own with **+**. Select a few photos and use the **Selection** panel for favorites, ratings, tags and collections; press **M** to give a photo a title. The [tag tree](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags) and **Rename…** work too. Changes are only kept in your browser.
 
 Everything in this chapter — favorites, ratings, culling, tags, descriptions, collections and smart albums — is stored by Lap in its own library. You can also write favorites, ratings, culling marks, tags and descriptions to XMP sidecars yourself, so other programs can see them too (see chapters 7 and 8).
 
@@ -343,7 +343,7 @@ What the **Delete** key does by default is set under **Settings → Advanced →
 
 ## 5. Search and people
 
-> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html):** type a word in **Search**; the demo shows fixed sample results, because no search model runs there. **People** shows a sample person, and the **Tags** tree works as described below.
+> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=people):** it opens **People** with a sample person. Type a word in **Search**; the demo shows fixed sample results, because no search model runs there. The [**Tags** tree](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags) works as described below; open [search settings](https://julyx10.github.io/lap/demos/lap/index.html#settings=search) this way.
 
 All search features run on your own computer; nothing is sent to an online service.
 
@@ -394,7 +394,7 @@ Right-click a folder under **Albums** and choose **Exclude from search**, for ex
 
 ## 6. Duplicates and similar photos
 
-> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html):** open **Library → All files** and click **Duplicates**. The sample photos include two duplicate pairs: change which copy is marked **Keep** and clean them up (nothing is really deleted). On the **Similar Images** tab, click **Analyze similar images**.
+> **Try it in the [demo](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&view=duplicates):** it opens **Library** with the **Duplicates** pane. The sample photos include two duplicate pairs: change which copy is marked **Keep** and clean them up (nothing is really deleted). On the **Similar Images** tab, click **Analyze similar images**.
 
 Lap finds two kinds of doubles: **duplicates** are exactly the same files, even with a different name or in a different folder; **similar images** look alike, such as a burst of photos taken in quick succession.
 
