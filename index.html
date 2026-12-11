@@ -47,18 +47,12 @@
       height: var(--top-h);
       display: flex;
       align-items: center;
-      justify-content: space-between;
+      justify-content: flex-end;
       gap: 12px;
       padding: 0 14px;
       background: var(--surface);
       border-bottom: 1px solid var(--line);
     }
-    .topbar .brand {
-      font-weight: 650;
-      font-size: 0.95rem;
-      white-space: nowrap;
-    }
-    .topbar .brand span { color: var(--muted); font-weight: 500; }
     .controls {
       display: flex;
       flex-wrap: wrap;
@@ -250,13 +244,11 @@
       main { padding: 12px 10px 36px; }
       #content { padding: 14px 12px 22px; }
       .topbar { padding: 0 10px; }
-      .brand .full { display: none; }
     }
   </style>
 </head>
 <body>
   <header class="topbar">
-    <div class="brand">Lap <span class="full">· handleiding</span> <span class="full" style="opacity:0.55;font-weight:500">· v3</span></div>
     <div class="controls">
       <div class="seg" role="group" aria-label="Taal">
         <button type="button" id="lang-nl" aria-pressed="true">NL</button>
