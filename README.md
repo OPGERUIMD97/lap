@@ -34,7 +34,7 @@ In Lap, an **album** is simply a folder on your computer, external drive or NAS.
 
 ### Choosing a language
 
-On first launch, Lap automatically uses your computer's language. You can pick another language on the welcome screen, or later under **Settings → General → Language & region**. This is also where you set the **Date & time format**: **Follow system** (default; follows your computer's region settings, and on Windows also your own custom date format) or **Follow app language**.
+On first launch, Lap automatically uses your computer's language. You can pick another language on the welcome screen, or later under **Settings → General → Language & region** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=general). This is also where you set the **Date & time format**: **Follow system** (default; follows your computer's region settings, and on Windows also your own custom date format) or **Follow app language**.
 
 ### Light or dark
 
@@ -70,15 +70,15 @@ After you add an album, Lap scans it in the background in three steps: finding f
 
 | Section | What you see |
 | --- | --- |
-| **Library** | All files, On this day, favorites, ratings, culling, subjects |
-| **Albums** | Your albums with their real folder structure |
-| **Smart albums** | Saved views based on rules |
+| **Library** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library) | All files, On this day, favorites, ratings, culling, subjects |
+| **Albums** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=albums) | Your albums with their real folder structure |
+| **Smart albums** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums) | Saved views based on rules |
 | **Search** | Search by text and description |
-| **Calendar** | Photos by year, month and day |
-| **Tags** | Your tags, as a tree with child tags |
-| **People** | Recognized faces, only when face recognition is enabled |
-| **Locations** | Photos by place, based on GPS |
-| **Cameras** | Photos by camera and lens |
+| **Calendar** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=calendar) | Photos by year, month and day |
+| **Tags** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags) | Your tags, as a tree with child tags |
+| **People** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=people) | Recognized faces, only when face recognition is enabled |
+| **Locations** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=location) | Photos by place, based on GPS |
+| **Cameras** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=camera) | Photos by camera and lens |
 
 At the top of the sidebar is the name of your **library**, with the number of files in it. Click it to switch or to open **Manage libraries…**. Most people only need one.
 
@@ -133,11 +133,11 @@ In the toolbar above the thumbnails you can:
 - **group** by folder, day, month, year, rating, location, camera, lens, file type or culling status;
 - **sort** by taken date, created date, modified date, name, size, dimension, duration, random or **Added** (the order in which files were added to Lap);
 - open the **Selection** (see Selecting below);
-- find **Duplicates** and similar photos (chapter 6);
-- show the **Map**;
+- find **Duplicates** and similar photos (chapter 6) [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&view=duplicates);
+- show the **Map** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#view=map);
 - show or hide **Info** for the info panel on the right.
 
-Make thumbnails larger or smaller with **=** and **-**. Thumbnail style, scaling and labels are set under **Settings → Layout**. Since 0.4.0, large libraries browse much faster: Lap loads the visible thumbnails first.
+Make thumbnails larger or smaller with **=** and **-**. Thumbnail style, scaling and labels are set under **Settings → Layout** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=grid). Since 0.4.0, large libraries browse much faster: Lap loads the visible thumbnails first.
 
 Does a folder under **Albums** show no files even though it has subfolders with photos? Open the **⋯** menu at the top of **Albums** in the sidebar and turn on **Show files from subfolders**. The same menu sets the **Folder sorting**.
 
@@ -173,7 +173,7 @@ Only need the path, for example to paste into another program? Press **Ctrl+Shif
 2. **←** and **→** go to the previous or next file, **Esc** closes.
 3. Zoom with **=** and **-** or the mouse wheel; **Z** toggles between fit to window and actual size.
 4. For a video, **Space** pauses or resumes playback.
-5. Start a slideshow with the **Slide show** button in the viewer's toolbar. Interval and transition are under **Settings → Viewer**.
+5. Start a slideshow with the **Slide show** button in the viewer's toolbar. Interval and transition are under **Settings → Viewer** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=image-view).
 6. **F11** (Mac: **⌃⌘F**) toggles fullscreen. Labels with key details, such as rating and favorite, are shown there too.
 
 Hold **Ctrl** or **Shift** while double-clicking to open a separate window. Live Photos and Motion Photos have a *LIVE* or *MOTION* label and play their motion. Hover over a button to see its keyboard shortcut.
@@ -192,7 +192,7 @@ Press **I** to show or hide the info panel (**Information**). It is divided into
 
 ### Map
 
-1. Click **Map** in the toolbar. The map shows the photos and videos with a location from the current view, including your filters.
+1. Click **Map** in the toolbar [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#view=map). The map shows the photos and videos with a location from the current view, including your filters.
 2. Click a cluster to view the photos from that place.
 3. Switch between **Standard**, **Satellite** and **Heatmap**.
 
@@ -204,7 +204,7 @@ Turn on **Settings → Viewer → Navigator sharpness grid**. The navigator (the
 
 ### RAW photos
 
-For a RAW file, Lap can show the camera's **embedded preview** (fast) or **render** the RAW itself (more accurate). The settings are under **Settings → RAW**:
+For a RAW file, Lap can show the camera's **embedded preview** (fast) or **render** the RAW itself (more accurate). The settings are under **Settings → RAW** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=raw):
 
 | Setting | Choices |
 | --- | --- |
@@ -218,7 +218,7 @@ With **Group RAW Pairs** on, a pair behaves as one photo everywhere: when browsi
 
 ### Useful keyboard shortcuts
 
-All shortcuts are listed under **Settings → Shortcuts**. Since 0.4.0 they follow the letter printed on the key, so they also work on AZERTY, Dvorak or Colemak keyboards. Some shortcuts changed in 0.4.0; those are shown in **bold** in the table.
+All shortcuts are listed under **Settings → Shortcuts** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=shortcuts). Since 0.4.0 they follow the letter printed on the key, so they also work on AZERTY, Dvorak or Colemak keyboards. Some shortcuts changed in 0.4.0; those are shown in **bold** in the table.
 
 | Action | Key | On a Mac |
 | --- | --- | --- |
@@ -277,7 +277,7 @@ Culling lets you go through a series of photos quickly and decide what to keep.
 
 1. Select one or more files and press **T** (or right-click → **Tags…**).
 2. Tick existing tags or type a new name. **Show selected tags only** shows just the ticked tags in a long list.
-3. View your tags under **Tags** in the sidebar.
+3. View your tags under **Tags** in the sidebar [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=tags).
 
 Since 0.4.0, tags are arranged in a **tree** instead of groups. A tag can have child tags, for example *Family → Grandparents* or *Holidays → 2025 → France*.
 
@@ -312,7 +312,7 @@ Different order? Open the **⋯** menu at the top of **Collections**, choose **R
 
 A smart album is a saved search that updates itself, for example *5 stars, taken this year, with GPS*.
 
-1. Open **Smart albums** in the sidebar and click **+** (**New smart album**).
+1. Open **Smart albums** in the sidebar [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=smart-albums) and click **+** (**New smart album**).
 2. Enter a name and choose whether files must match **All rules** or **Any rule**.
 3. Add rules with **Add rule**: **Folder name**, **File name**, file type, rating, favorite, culling, dates, size, dimensions, orientation, GPS, tag, person, album, collection, camera, lens or location. For long lists (tags, people, cameras, lenses…), type in the **Filter…** box to find the right value quickly.
 4. Optionally set **Group**, **Sort** and **Order**, and save.
@@ -365,7 +365,7 @@ Tip: in **Search**, describe what's in the photo, such as `people cycling on a r
 
 The default model understands **English only**. To search in one of 50+ other languages:
 
-1. Open **Settings → Search**.
+1. Open **Settings → Search** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=search).
 2. Under **Choose model**, select **Multilingual**.
 3. Confirm the download; this is a one-time download of a few hundred megabytes. If your connection drops or you close Lap, the download resumes later where it left off.
 4. Restart Lap once the model is ready.
@@ -382,8 +382,8 @@ Select a photo and press **S** (or right-click → **Find related photos**) for 
 
 Face recognition is **off by default** and still in beta.
 
-1. Open **Settings → Search** and, under **People search**, turn on **Enable face recognition**. **People** now appears in the sidebar.
-2. Open **People**, click the **⋯** menu at the top and choose **Index faces**. For large libraries this takes a while; you can keep working.
+1. Open **Settings → Search** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=search) and, under **People search**, turn on **Enable face recognition**. **People** now appears in the sidebar.
+2. Open **People** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=people), click the **⋯** menu at the top and choose **Index faces**. For large libraries this takes a while; you can keep working.
 3. Click a person to see their photos. Use the **⋯** menu next to a person to give them a name.
 
 Are different people being merged, or is one person split across several groups? Adjust the **Clustering threshold** under **People search** and start again with **Reset index**, then **Index faces**.
@@ -415,7 +415,7 @@ The two halves of a RAW+JPEG pair are never treated as duplicates of each other.
 
 ### Cleaning up duplicates
 
-1. Open the view and click **Duplicates** in the toolbar.
+1. Open the view and click **Duplicates** in the toolbar [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#panel=library&view=duplicates).
 2. Stay on the **Duplicates** tab and wait for the scan to finish. You'll see the duplicate sets and how much space is **Reclaimable**.
 3. Click a set. In each set, one file is marked **Keep** (the lock icon), according to your keep rules.
 4. Prefer a different copy? Click the lock next to that file. **Compare** shows the copies side by side.
@@ -445,7 +445,7 @@ Overwriting can't be undone. If in doubt, save as a new file. **Rotate view** (*
 
 ### Opening in another program
 
-1. Under **Settings → Advanced → External apps**, choose a program for **Open photo in** and **Open video in**. Use **Manage external apps** to add more and choose a default.
+1. Under **Settings → Advanced → External apps** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=advanced), choose a program for **Open photo in** and **Open video in**. Use **Manage external apps** to add more and choose a default.
 2. Select one or more files and press **Ctrl+Shift+E** (Mac: **⇧⌘E**), or right-click → **Open in external app…**.
 
 Are the thumbnail or details not updated after you edited a file in another program? Right-click it and choose **Refresh file info**. This also works for several selected files at once.
@@ -488,7 +488,7 @@ Your photos and videos always remain ordinary files in their own folders. In add
 
 On every scan and refresh, Lap reads the metadata already in your files (EXIF and IPTC) and in XMP sidecars next to them: favorites, ratings, tags, culling marks, GPS, date taken, title, headline, description, creator and copyright. If something is in both the file and the sidecar, the sidecar wins. Changes you made yourself in Lap are kept.
 
-This is on by default. Turn it off under **Settings → Metadata → Import metadata → From EXIF, IPTC and XMP**.
+This is on by default. Turn it off under **Settings → Metadata → Import metadata → From EXIF, IPTC and XMP** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=metadata).
 
 This means:
 
@@ -498,7 +498,7 @@ This means:
 
 ### Making a backup
 
-1. Open **Settings → Advanced** and, under **Library data maintenance**, click **Backup**.
+1. Open **Settings → Advanced** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=advanced) and, under **Library data maintenance**, click **Backup**.
 2. Choose the libraries and save the ZIP file, for example on your backup drive or NAS.
 
 Restoring is done with **Restore** in the same place. Libraries with an existing name are renamed; existing data is not overwritten.
@@ -640,7 +640,7 @@ These questions come from the [GitHub issues](https://github.com/julyx10/lap/iss
 
 ### Still stuck?
 
-Search the [existing issues](https://github.com/julyx10/lap/issues) or ask in [Lap Q&A](https://github.com/julyx10/lap/discussions). Mention your operating system, your Lap version (**Settings → About**) and the steps to reproduce the problem.
+Search the [existing issues](https://github.com/julyx10/lap/issues) or ask in [Lap Q&A](https://github.com/julyx10/lap/discussions). Mention your operating system, your Lap version (**Settings → About** [🖥️](https://julyx10.github.io/lap/demos/lap/index.html#settings=about)) and the steps to reproduce the problem.
 
 ---
 
